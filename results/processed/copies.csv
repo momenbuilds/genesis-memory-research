@@ -1,0 +1,6 @@
+method,accuracy,brier
+base,0.927409,0.057216
+repeated,0.910645,0.069646
+dedup,0.927409,0.057216
+four_copies,0.833659,0.138083
+independent,0.96403,0.029277
