@@ -1,3 +1,5 @@
+06dfb3b Phase 5: failure analysis, certificate integration, fresh split, dev+confirmatory results, math derivations, handoff
+31aa8c4 Add git log to package
 36074cd Add review package README
 2208f6f Phase 4: results, derivations, references, beginner notes, handoff
 3777e0f Phase 4: LongMemEval-S harness, official-style judge, baselines, analysis, figures
@@ -23,3 +25,4 @@ ea75abb Record paired outcomes and freeze cost and interference study
 e5bb0d8 Freeze independent local reader transfer probe
 3246e36 Freeze secondary protocol, refine stop test, and archive screen
 ba60619 Predefine six mechanisms and development screen
+7e8d6e5 Record initial scope and evidence rules
