@@ -30,7 +30,14 @@ def guarded(url,payload,tries=1):
     assert payload['model'] in (p.READER,p.EMBED_MODEL,'deepseek-v4.1-flash')
     assert len(json.dumps(payload).encode())<1800000
     api._guard(.15)
-    return original(url,payload,tries=1)
+    for attempt in range(4):
+        try: return original(url,payload,tries=1)
+        except RuntimeError as e:
+            if '429' not in str(e) or attempt==3:
+                print('request failed',type(e).__name__,[i for i in ('429','500','502','503','504','timeout') if i in str(e)],flush=True)
+                raise
+            import time
+            time.sleep(6*(attempt+1))
 api._post=guarded
 def evaluate(i,d,arm,ctx,sel):
     answer,r=p.ask(d['question'],d['question_date'],ctx,512,True)
@@ -51,7 +58,10 @@ def run(tag,fn,workers=4):
         try:
             for name,ctx,sel in fn(rows[i]):
                 if (i,name) in done:continue
-                r=evaluate(i,rows[i],name,ctx,sel)
+                try:r=evaluate(i,rows[i],name,ctx,sel)
+                except Exception as e:
+                    print(i,name,type(e).__name__,getattr(e,'code',''),flush=True)
+                    continue
                 with lock:
                     with path.open('a') as out: print(json.dumps(dict(r,revision=rev)),file=out)
         except Exception as e:print(i,type(e).__name__,getattr(e,'code',''),flush=True)
