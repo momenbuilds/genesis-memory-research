@@ -19,6 +19,11 @@ def main():
     ok=sum(r['ok'] for r in probe)
     print('controlled',ok,Counter((r['reference'],r['pred']) for r in probe))
     print('unsafe',Counter(k for x in closed for k,v in x['unsafe'].items() if v))
+    short=read('short')
+    assert sorted(r['seed'] for r in short)==list(range(16240,16280))
+    for r in short:
+        assert r['reference']=={None:'UNKNOWN',True:'YES',False:'NO'}[test(r['seed'])['answers']['engine']]
+        assert r['ok']==int(r['pred']==r['reference'])
     for name,n in [('oracle',36),('dev',84),('candidate',24),('test',432)]:
         rows=read(name)
         assert len(rows)==n==len({(x['idx'],x['arm']) for x in rows})

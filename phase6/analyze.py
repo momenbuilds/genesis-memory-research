@@ -50,7 +50,8 @@ def group(rs,sel,name,scope):
                 trunc=sum(x['finish']=='length' for x in sub))
 
 def process():
-    rows=data()
+    import sys
+    rows=None if '--offline' in sys.argv else data()
     split=json.load(open(D/'split.json'))
     stats={}
     table=[]
@@ -59,21 +60,25 @@ def process():
         for fn in ([tag,'candidate'] if tag=='dev' else [tag]):
             for r in map(json.loads,open(D/(fn+'.jsonl'))):
                 i=r['idx']
-                assert r['id']==rows[i]['question_id']
+                assert rows is None or r['id']==rows[i]['question_id']
                 bucket=arms.setdefault(r['arm'],{})
                 assert i not in bucket
                 bucket[i]=r
         ids=split['test' if tag=='test' else 'dev']
         assert len(arms)==(3 if tag=='oracle' else 9) and all(set(x)==set(ids) for x in arms.values())
         for a,b in sorted(arms.items()):
-            for scope,sel in [('all',ids),('multi',[i for i in ids if b[i]['type']=='multi-session']),
+            routes=sorted(set(x['reader'] for x in b.values()))
+            subsets=[('free' if r.endswith(':free') else 'paid',[i for i in ids if b[i]['reader']==r]) for r in routes] if tag=='test' else []
+            for scope,sel in subsets+[('all',ids),('multi',[i for i in ids if b[i]['type']=='multi-session']),
                               ('single',[i for i in ids if b[i]['type'].startswith('single')]),
                               ('temporal',[i for i in ids if b[i]['type']=='temporal-reasoning']),
                               ('update',[i for i in ids if b[i]['type']=='knowledge-update']),
                               ('abstain',[i for i in ids if '_abs' in b[i]['id']])]:
                 if sel:table.append(dict(tag=tag,**group(b,sel,a,scope)))
         if tag=='test':
+            assert all(len({b[i]['reader'] for b in arms.values()})==1 for i in ids)
             for field in ['answer_session_ids','haystack_session_ids']:
+                if rows is None:continue
                 keys={i:set(rows[i][field]) for i in ids}
                 groups=components(ids,keys)
                 (D/(field+'.json')).write_text(json.dumps(groups))
