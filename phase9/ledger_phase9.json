@@ -1,0 +1,33 @@
+{
+ "phase9_start_ledger_usd": 3.986,
+ "phase9_start_reconciled_usd": 4.1158,
+ "ledger_now_usd": 4.2193,
+ "phase9_spend_ledger_usd": 0.2333,
+ "reconciled_estimate_usd": 4.3491,
+ "budget_usd": 5.0,
+ "remaining_reconciled_usd": 0.6509,
+ "guard": "proxy LEDGER_CAP=4.70 (ledger) => reconciled <= 4.83; direct scripts BUDGET_USD=4.70",
+ "by_model": {
+  "text-embedding-3-small": {
+   "calls": 1104,
+   "cost_usd": 0.5872
+  },
+  "deepseek-v4.1-flash-1214-uncensored:free": {
+   "calls": 3015,
+   "cost_usd": 0.0214
+  },
+  "deepseek-v4.1-flash": {
+   "calls": 2008,
+   "cost_usd": 0.6356
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 1045,
+   "cost_usd": 2.9728
+  },
+  "text-embedding-3-large": {
+   "calls": 21,
+   "cost_usd": 0.0023
+  }
+ },
+ "note": "/responses path now accounted by proxy (verified: recent sm_proxy entries include the paid reader model)"
+}

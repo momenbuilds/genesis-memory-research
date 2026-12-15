@@ -1,0 +1,95 @@
+# Final architecture (Genesis v7) — what survived, what was retired
+
+## Genesis v7 (deployable core) = **compact dense turn memory**
+
+1. **Index** — one document per conversation turn: `[YYYY-MM-DD] Speaker: text`,
+   provenance kept as (sessionId, chunkIndex).  (Turn-level indexing: retained
+   from v5/v6.)
+2. **Retrieve** — **pure dense** cosine over turn embeddings
+   (`text-embedding-3-small`), top-k = the benchmark's searchLimit (30).
+   **BM25 is removed from the ranking**: at turn level with a question-only
+   query, lexical overlap on the question's surface words drowns the semantic
+   matches (gold-turn recall@30: dense 0.65 vs hybrid 0.35, multi-hop, dev).
+3. **Render** — compact `[date] speaker: text` lines (no scores/metadata JSON);
+   original evidence text unchanged; provenance recoverable.
+4. **Answer** — the benchmark's standard reader prompt (LoCoMo/Mem0 prompt;
+   LongMemEval CoT prompt on that benchmark) with the unchanged reader model.
+
+No certificate layer, no ledger, no neighbour expansion, no session cap, no
+chronological reordering, no adaptive expansion, no confidence gating in this
+core: each failed to show a measurable benefit and was retired (see
+NEGATIVE_RESULTS.md).
+
+## Evidence (MemoryBench, LoCoMo, same reader/judge/embeddings, searchLimit 30)
+
+| set | system | correct | acc | multi-hop | temporal | avg ctx tok | MemScore |
+|---|---|---|---|---|---|---|---|
+| dev 20 (conv-26 q0-19) | rag (chunked hybrid) | 10/20 | 0.50 | 3/8 | 6/10 | 5,435 | 50%/2935ms/5435 |
+| dev 20 | genesis (hybrid+JSON) | 14/20 | 0.70 | 3/8 | 9/10 | 6,366 | 70%/2814ms/6366 |
+| dev 20 | genesis_c (hybrid+compact) | 14/20 | 0.70 | 3/8 | 9/10 | 1,607 | 70%/2208ms/1607 |
+| dev 20 | genesis6 (v6 select+compact) | 14/20 | 0.70 | 3/8 | 9/10 | 1,632 | 70%/6047ms/1632 |
+| dev 20 | **genesis7 (dense+compact)** | **18/20** | **0.90** | **7/8** | 9/10 | 1,614 | 90%/3990ms/1614 |
+| reserved 20 (conv-30 q20-39) | genesis | 16/20 | 0.80 | 2/6 | 13/13 | 6,421 | 80%/4057ms/6421 |
+| reserved 20 | genesis6 | 15/20 | 0.75 | 2/6 | 12/13 | 1,640 | 75%/2371ms/1640 |
+| reserved 20 | **genesis7** | **18/20** | **0.90** | **4/6** | 13/13 | 1,728 | 90%/3007ms/1728 |
+
+Paired: dev v7 − genesis = +4 wins/0 losses (18 vs 14, sign p=0.125);
+reserved v7 − genesis = +2/0 (18 vs 16, sign p=0.50); pooled 6-0 (sign
+p=0.031 — dev was used to find the change, so the reserved-only number is the
+independent one; suggestive, not strong at n=20).
+
+## Ablations (the missing formatting ablation and the retrieval ablation)
+
+**Formatting vs selection (dev 20, same hybrid ranking):**
+- JSON rendering 6,366 tok → compact rendering 1,607 tok (**−74.7%**), accuracy
+  14/20 both.  ⇒ **the entire token win is the compact rendering.**
+- Adding the v6 selection (session cap 2 + neighbour turns + chronological):
+  1,632 tok, 14/20 — **no accuracy and no token gain** → retired.
+
+**Retrieval component (dev 20):** 0.5/0.5 hybrid 14/20 → pure dense 18/20
+(multi-hop 3/8→7/8).  Retrieval probe (conv-26, 419 turns, dev questions):
+| ranker | all rec@30 | multi-hop rec@30 | multi-hop all-gold@30 | multi-hop MRR |
+|---|---|---|---|---|
+| hybrid 0.5/0.5 (small) | 0.61 | 0.35 | 1/8 | 0.18 |
+| pure dense (small) | 0.77 | 0.65 | 4/8 | 0.29 |
+| hybrid 0.5/0.5 (large) | 0.65 | 0.41 | 2/8 | 0.19 |
+| pure dense (large) | 0.71 | 0.65 | 4/8 | 0.47 |
+
+## Reasoning diagnostics (dev 20, same retrieved 30 turns or gold turns)
+
+| arm | all 20 | multi-hop 8 | temporal 10 | what it tests |
+|---|---|---|---|---|
+| full (30 retrieved turns, compact) | 13/20 | 3/8 | 9/10 | baseline |
+| **gold (annotated evidence turns only)** | **17/20** | **8/8** | 8/10 | oracle ceiling |
+| two_pass (extract statements → answer) | 12/20 | 4/8 | 7/10 | hierarchical aggregation |
+| ledger (decompose → fill {value,evidence} → answer) | 14/20 | 4/8 | 9/10 | evidence ledger |
+| ledger_det (ledger + deterministic union/count) | 14/19 | 4/7 | 9/10 | + deterministic combine |
+
+Reading: the reader answers **8/8 multi-hop given gold turns** → competence is
+not the limit; turn-level evidence recall is (gold turns present in 30 returned:
+5/17 = 29%; all present 1/8). The ledger and two-pass layers do **not** beat
+full context (they add calls/tokens) → not adopted. With dense-only retrieval
+(v7) multi-hop rises to 7/8 on dev and 4/6 reserved — consistent with the
+recall diagnosis.
+
+## Retired mechanisms (with evidence)
+
+- certificate-gated stopping / adaptive context expansion on LongMemEval (no
+  accuracy or token gain; Phase 4/5), confidence-gated expansion, v6
+  coverage/neighbour/chronological selection (Phase 8/9 ablation), executable
+  "conditional" memory lookups (6/18 pilot; Phase 7), adaptive interaction
+  bonuses (Phase 6), executable-memory checks vs decision file (Phase 7),
+  BM25 in turn-level ranking (Phase 9 recall probe).
+
+## What remains open / honest limits
+
+- n = 20 dev + 20 reserved, one reader, one judge, one run; verdicts suggestive
+  not definitive; reserved-only paired result p=0.5.
+- v7 is a **retrieval/format fix**, not a new memory-formation mechanism;
+  the ledger/aggregation idea did not produce measurable gains here.
+- Supermemory local remains a strong comparator (18/18 on the 18-question
+  temporal pilot after full extraction); a matched v7-vs-Supermemory comparison
+  on the same 20+20 questions using the existing Supermemory DB was not run
+  (budget: reader calls and judge calls for a matched run would be ~$0.03; the
+  Supermemory DB covers conv-26 and conv-30 so it is feasible with the existing
+  store — recommended next step).

@@ -1,0 +1,31 @@
+# Negative results register (preserved across all phases)
+
+| # | Phase | Negative result | Evidence |
+|---|---|---|---|
+| 1 | 1 | Posterior probability is a better correctness signal than worst-case robustness (certification depth): concordance 0.76–0.90 (conf) vs 0.47–0.65 (depth), confounded with cold start | `results/raw/margin.jsonl` |
+| 2 | 1 | Full robustness envelope has ~2^{Kt} vertices → no polynomial forward summary | Phase 1 counts |
+| 3 | 2 | Minimality (shortest suffix) fails for the paired alphabet: rectangular min 5 vs paired 4 | `mathematics_review` counterexample; `tests/test_bounds.py` |
+| 4 | 2 | Naive triangle bound with fixed-point influences is unsound in general (multi-affine cross terms) | `src/context/robust.py` `naive_triangle` rejected |
+| 5 | 2 | Lazy edit policy pays up to 3n−1 reads (not 2n) | Phase 2 protocol 06 |
+| 6 | 2 | Batch majority shortcut fails adoption (certifies < needed, speedup criterion missed) | protocol 07 |
+| 7 | 2 | Affine/interval/influence bounds certify 0% for multi-edit at K=8 (m≥2) | `results/raw/editcert.jsonl` |
+| 8 | 2 | Consolidation droppability is workload-relative; shrinks with query diversity (91→86% at 64 queries drift) | `results/raw/consolidate.jsonl` |
+| 9 | 2 | No sublinear incremental update for the O(K) point state (refined: O(K²) matrix state + segment tree gives log-time matvec query only) | Phase 4 matrix analysis |
+| 10 | 2 | 82% of decisions certifiable? no: certificate-gated adaptive context = 1.0000 agreement but accuracy ceiling = filter accuracy | protocol 12 |
+| 11 | 4 | LongMemEval held-out: no system beats hybrid retrieval; adaptive expansion/confidence gating not better than plain hybrid | `results/raw/lmeval_heldout*.jsonl` |
+| 12 | 5 | Confirmation: CoT prompt effect (95.0%) is not a Genesis contribution; certificate system (0.85) below hybrid (0.867) | p5conf |
+| 13 | 5 | Confidence-gated stopping reduces accuracy (0.74 vs 0.867); INSUFFICIENT signal rarely fires / weak | p5dev/p5conf |
+| 14 | 5 | Turn-level retrieval underperforms session hybrid on LongMemEval (0.775 vs 0.90) | p5dev |
+| 15 | 5 | More context (hybrid_20) hurts (0.825 < 0.90) | p5dev |
+| 16 | 5 | Paid reader (deepseek-v4.1-flash) not better than free uncensored model (0.85 vs 0.90) | p5dev |
+| 17 | 6 | Adaptive interaction bonuses: zero net correct vs ablation, +37% input tokens | `phase6/HANDOFF` |
+| 18 | 7 | Executable memory checks (coding study) add nothing over a strong revision-aware decision file: identical 93.62%, 0/0/32 | `phase7/coding/results/raw.jsonl` |
+| 19 | 7 | Typed "conditional" execution on temporal QA: 6/18; fallback=route-to-turn | `phase7/qa_*.json` |
+| 20 | 7 | Supermemory mid-extraction measurement (12/18) was a confound: partial memory agents → corrected to 18/18 | `phase7/sm_qa_partial/` |
+| 21 | 8 | v6 coverage-aware selection + neighbours + chronological: no accuracy or token gain over compact-only | `mb-genesis6-20` vs `mb-genesis-c-20` |
+| 22 | 8 | Multi-hop failures are NOT reasoning-limited: gold-evidence oracle 8/8; gold-turn recall only 5/17 (29%) in returned 30 | `phase9/reason_diag.jsonl` |
+| 23 | 8/9 | Two-pass extraction (12/20) and evidence ledger (14/20) do not beat full context (13/20 dev); ledger adds calls | `phase9/reason_diag.jsonl` |
+| 24 | 9 | BM25 in turn-level hybrid hurts recall vs pure dense (multi-hop rec@30 0.35 vs 0.65) — the 0.5/0.5 hybrid was the culprit | `phase9/recall_probe.py` |
+| 25 | 9 | Supermemory entity loss: 38% mid-sentence proper-noun coverage; literal gold answer in 3/18 memories; no provenance pointers | `phase8/sm_memories.json` |
+| 26 | 9 | Original identity held-out seed unrecoverable (only sha256 committed) — blocked; replaced by fresh v2 protocol | `phase7/seed.sha256`, `phase8/seed_v2.*` |
+| 27 | 9 | Accounting gap: MemoryBench `/responses` calls were forwarded but not logged; estimated $0.130 unlogged; guard added | `phase8/ledger_phase8.json` |

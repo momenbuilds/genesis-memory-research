@@ -1,0 +1,178 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Project Genesis — verified proofs and counterexamples (Phases 1--9)}
+\author{DeepSeek consolidation}
+\begin{document}
+\maketitle
+
+\section{Setup}
+$K$ procedures; unnormalised state $p_i = T D_i p_{i-1}$, $p_0=\mathbf1$,
+$D_i=\operatorname{diag}(e_i)$ positive, $T$ a nonnegative transition
+($T=(1-1/r)I+\frac1{Kr}\mathbf1\mathbf1^\top$ for fixed share in unscaled
+integer form $v\mapsto K(r-1)v+(\sum_jv_j)\mathbf1$). Score
+$s=d^\top T D_t\cdots T D_1\mathbf1$, $d=2x-\mathbf1$. Decision
+$\mathbf1\{s\ge0\}$. Backward scan: $b\leftarrow d$; for $i=t,\dots,1$:
+$b\leftarrow T_i^\top b$; if $\min_j b_j\ge0$ return 1; if $\max_jb_j<0$
+return 0; else $b\leftarrow D_i b$; at exhaustion return
+$\mathbf1\{\sum_jb_j\ge0\}$.
+
+\begin{proposition}[Backward certificate, any nonnegative transitions]
+For any nonnegative matrices $T_1,\dots,T_t$ and positive diagonals $D_i$,
+the backward scan returns $\mathbf1\{s\ge0\}$.
+\end{proposition}
+\begin{proof}
+Let $R_i = D_i T_{i-1}\cdots D_1\mathbf1$ (the unread prefix product) and let
+$b$ be the current backward vector at step $i$, with
+$s = b^\top D_i R_{i-1}$ (invariant by associativity: after
+$b\leftarrow T_i^\top b$ and before $b\leftarrow D_i b$, the product
+$b^\top D_i T_{i-1}\cdots D_1\mathbf1 = s$). If $b\ge0$ then $D_ib\ge0$ and
+all remaining factors are nonnegative, so $b^\top D_iR_{i-1}\ge0$, whatever
+the unread rows; symmetrically if $b<0$ then $b^\top D_iR_{i-1}<0$. In both
+cases the decision is independent of unread evidence. Otherwise the invariant
+holds and we continue. At exhaustion $b^\top p_0=\sum_j b_j$ and
+$p_0=\mathbf1$.
+\end{proof}
+
+\begin{proposition}[Shortest contiguous suffix under independent rectangular
+intervals]
+If unread emissions range independently over $[1,R]^K$ (per coordinate), the
+envelope with lower/upper maps $\ell_j\leftarrow\min(v_j,Rv_j)$,
+$u_j\leftarrow\max(v_j,Rv_j)$ and nonnegative transitions attains the exact
+extrema; scanning suffixes in order yields the shortest certifying contiguous
+suffix for this information restriction.
+\end{proposition}
+\begin{proof}
+Extrema of a multi-affine function over a box are attained at vertices, and the
+independent coordinate choice makes the extremal endpoints jointly attainable;
+nonnegative maps preserve the order and map attained extrema to attained
+extrema (induction). The first suffix whose exact range lies one side of zero
+is the shortest by order.
+\end{proof}
+
+\noindent\textbf{Negative (minimality fails for the paired alphabet).} For
+$K=4$, $r=32$, the tail
+$((9,1,9,9,1,9,1,1),(9,1,1,1,1,9,9,9),(1,9,9,1,9,1,1,9),(1,9,1,1,9,1,9,9))$:
+all 16 paired completions of a 4-row suffix give 0, but unrestricted endpoints
+already give both outcomes with 4 rows known, so rectangular minimum is 5 and
+paired minimum 4.  ($\mathrm{paired}$ alphabet couples $1$/$9$ complements.)
+
+\begin{proposition}[Majority]
+If some rule has weight $>1/2$ of the total, its vote determines the decision
+for every binary query.
+\end{proposition}
+\begin{proof}
+Total opposing mass $<p_j$ for either vote; sign test with contrast
+$2e^{(j)}-\mathbf1$ is strict.
+\end{proof}
+
+\begin{proposition}[Exact single-edit influence]
+$s$ is exactly linear in each emission: $\partial s/\partial e_{j,k}=
+c_{j,k}a_{j-1,k}$ where $a_{j-1}=T_{j-1}\cdots D_1\mathbf1$ and
+$c_j^\top=d^\top T_t\cdots D_{j+1}T_j$; hence
+$s(e_j)=\sum_kc_{j,k}a_{j-1,k}e_{j,k}$ exactly, and the range over a box for
+the coordinate is $\sum_k I_{j,k}[\text{endpoint}]$ in $O(K)$.
+\end{proposition}
+\begin{proof}
+Each scalar $e_{j,k}$ appears in exactly one factor $D_j$; the map is affine
+in that scalar. The coefficient is the product of the left co-vector and right
+state.
+\end{proof}
+
+\begin{proposition}[Multi-edit bounds]
+Interval arithmetic and the symmetric influence bound
+$(hi-lo)\sum_{j,k}|c_{j,k}|a^{(hi)}_{j-1,k}$ (with earlier uncertain events
+raised to $hi$ for the forward state) are sound; the affine (zonotope) domain
+is sound; the naive triangle bound using influences at the original point is
+unsound in general (cross terms; counterexample $f(x,y)=xy$ at $(0,0)$).
+\end{proposition}
+\begin{proof}
+Soundness of the first two by monotone envelope induction; affinity of
+$T(\alpha)$. Rejection: the generic counterexample; exhaustive search found no
+violation for fixed-share up to $K=2,n=4$ but no proof exists.
+\end{proof}
+
+\begin{proposition}[Matrix calculus and complexity]
+$M_i=T D_i=aD_i+\mathbf1d_i^\top$ (diagonal + rank one). The product
+$M^{(i)}=aD_iM^{(i-1)}+d_i(\mathbf1^\top M^{(i-1)})$ is diagonal plus rank
+$\le i$, i.e.\ dense for $i\ge K$. Sequential materialisation is $O(K^2t)$;
+segment tree build $O(K^3t)$ (dense nodes), sub-range matrix--vector query
+$O(K^2\log t)$, full sub-range matrix $O(K^3\log t)$, replay $O(Kt)$.
+\end{proposition}
+\begin{proof}
+Rank-one recursion; dense products cost $O(K^3)$; count tree nodes.
+\end{proof}
+
+\begin{proposition}[Adaptive transitions]
+(i) The certificate is exact for any nonnegative schedule $T_i$ that is
+precomputable from data independent of the emissions (e.g.\ timestamps).
+(ii) If $T_i$ depends on $e_{<i}$ (unread at backward step $i$), the backward
+scan cannot evaluate $T_i^\top b$; using a nominal $T$ can change the decision.
+(iii) If $T_i\in\mathcal T$ is only known to lie in a family, the sign test is
+sound if it holds for all $T\in\mathcal T$ (for the affine family
+$(1-\alpha)I+\alpha\mathbf1\mathbf1^\top/K$, endpoints suffice by affinity);
+also a sign-fixed $b$ before $T^\top$ is preserved by any nonnegative $T$.
+\end{proposition}
+\begin{proof}
+(i) Prop.~1 with the realised nonnegative sequence. (iii) affinity and
+nonnegativity. (ii) Counterexample: $K=2$, $r=32$, $d=(1,-1)$,
+$\log=((1,1),(1,9))$; fixed share gives decision $0$, adaptive
+$\alpha=(1/32,1)$ gives $1$.
+\end{proof}
+
+\begin{proposition}[Non-composability and the sufficient state]
+The filter state $p_t$ ($O(K)$ numbers) determines every sign query and every
+future update. A suffix certified for one $d$ is not in general sufficient
+for another $d'$ or for future updates; the union of suffixes over a finite
+family $D$ is sufficient for $D$.
+\end{proposition}
+\begin{proof}
+State sufficiency: sign$(d^\top p_t)$ and $p_{t+1}=T D_{t+1}p_t$. Suffix
+non-composability by the adaptive counterexample and the construction of two
+logs with equal suffix and different prefix states. Union: apply each scan.
+\end{proof}
+
+\begin{proposition}[Memory formation: impossibility and task-aware sufficiency]
+Let $\mathcal X$ finite with all point tests $\mathbf1\{X=x\}$. Any
+finite-valued $F$ with zero error for all tests is injective on $\mathcal X$,
+so $\mathbb E|F(X)|\ge\log_2|\mathcal X|$. For a fixed finite family
+$\mathcal Q_K$ of binary queries with answers $Y$, the answer vector $Y$ ($K$
+bits) is sufficient; and for a reader with error $\varepsilon_i$ per query,
+$I(X;M)\ge H(Y\mid M)\ge H(Y)-K-\sum_i h(\varepsilon_i)$ (Fano + chain rule).
+\end{proposition}
+\begin{proof}
+As in MEMORY\_FORMATION\_MATHEMATICS.tex: pigeonhole for injectivity; data
+processing + Fano for the bound; sufficiency trivial.
+\end{proof}
+
+\begin{proposition}[Identity: exact possible-world extrema]
+For a bipartite constraint (row $i$ chooses a candidate identity in a set,
+distinct identities, additive value in a subset $G$, threshold $t$), the
+possible-world sum range is the pair of optimal assignment costs (min/max),
+computed exactly by Hungarian shortest augmenting paths in $O(n^3)$; interval
+relaxation (drop distinctness) gives a superset; decision $=1$ if $\min\ge t$,
+$=0$ if $\max<t$, else unresolved; under the contract every returned answer is
+correct (zero wrong verified on exhaustive permutations in dev and in the
+Phase-8 independent replication).
+\end{proposition}
+\begin{proof}
+The distinct assignment is a permutation; extrema of a linear objective over
+permutations are assignment problems; Hungarian returns exact optima (primal
+witness plus dual certificate checked in code). Soundness w.r.t.\ truth: the
+real world is one of the worlds enumerated by the constraints, so it lies in
+the range.
+\end{proof}
+
+\section{Counterexamples (all executable/verified in code)}
+\begin{enumerate}
+\item paired-alphabet minimality: rectangular min 5 vs paired min 4 (test).
+\item naive triangle bound: unsound in general (multi-affine cross terms).
+\item adaptive evidence-dependent transition: fixed 0 vs adaptive 1.
+\item nested non-composable suffix vs state.
+\item lock+code (diminishing returns fails; additive utility invalid).
+\item same-decision probability/depth does not beat posterior probability for
+correctness prediction (Phase-1 margin study).
+\end{enumerate}
+\end{document}

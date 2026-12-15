@@ -1,3 +1,5 @@
+cd4c4b3 Phase 8: account /responses path in proxy and add hard spending guard
+b73454a Refresh git log
 953e2a2 Phase 8: Supermemory DB analysis, failure taxonomy, Genesis v6, memory-formation mathematics, deliverables
 74f201c Phase 8: reveal seed and run fresh independent identity replication (120 n=6 cases + scale)
 1296fb3 Phase 8: precommit fresh independent identity seed hash (identity v2)

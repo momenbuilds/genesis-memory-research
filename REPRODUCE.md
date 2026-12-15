@@ -1,0 +1,68 @@
+# Reproduce — commands for every key result
+
+Environment: Python 3.15 (stdlib only for tests), Bun 1.3 + Node for
+MemoryBench, matplotlib in `../.genesis-cache/env` for figures. All LLM calls use
+Experiential Labs (`EXPLABS_API_KEY` in env); caches live in
+`../.genesis-cache/llm-cache/` by SHA-256 of the request so repeats are free.
+Budget guard: `GENESIS_BUDGET_USD=4.70`, proxy `GENESIS_LEDGER_CAP=4.70`
+(reconciled estimate = ledger + $0.1298 unlogged historical MemoryBench runs).
+
+## Tests (offline, free)
+```
+python3 -B -m unittest discover -s tests          # 20 tests
+python3 -B phase8/identity_v2.py                  # identity replication (120 n=6 + scale)
+```
+
+## Recompute the analyses from archived raw data (offline, free)
+```
+python3 -B -m experiments.scripts.lmeval_analyze heldout
+python3 -B -m experiments.scripts.lmeval_analyze p5conf
+python3 -B -m experiments.scripts.lmeval_analyze p5dev
+python3 -B phase9/reason_diag.py ...   # needs reader calls (cached after first run)
+python3 -B -m phase9.recall_probe       # embeddings only (cached)
+```
+
+## LongMemEval-S (Phases 4–5)
+```
+python3 -B -m experiments.scripts.lmeval_run heldout full,bm25_5,...   # cached
+python3 -B -m experiments.scripts.lmeval_eval heldout
+```
+
+## LoCoMo temporal pilot + Supermemory local (Phase 7)
+```
+python3 -B -m phase7.qa                    # 18 q × 7 arms (frozen protocol)
+# start local Supermemory (binary in ../.genesis-cache/sm-bin) read-only/write
+python3 -B -m phase7.sm_proxy              # accounting proxy (start first)
+python3 -B -m phase7.sm_compare            # ingest + 18 q via /ns/locomo{0,1,2}
+python3 -B phase8/sm_dump.py               # memory DB dump (read-only API)
+```
+
+## MemoryBench (Phases 7–9)
+```
+cd ../memorybench && bun install
+OPENAI_API_KEY=$EXPLABS_API_KEY OPENAI_BASE_URL=http://127.0.0.1:8799/v1 \
+  bun run src/index.ts run -p genesis  -b locomo -m deepseek-v4.1-flash-1214-uncensored -j deepseek-v4.1-flash -l 20 -r mb-genesis-20
+# providers: genesis (hybrid+JSON), genesis_c (compact), genesis6 (selection+compact),
+#            genesis7 (dense+compact), rag, supermemory, …
+# reserved set: temporarily replace data/benchmarks/locomo/locomo10.json with conv-30 qa[20:40]
+#   (backup/restore; see phase9/make script), same command with -r mb-res-<provider>
+```
+Note: MemoryBench answer calls use the OpenAI `/responses` path; the local proxy
+accounts that path (patched Phase 8) — without the proxy they bypass the ledger.
+
+## Figures
+```
+../.genesis-cache/env/bin/python -B phase9/figures_phase9.py
+```
+
+## Provenance / checksums
+- LoCoMo: `../.genesis-cache/locomo7.json` sha256
+  `79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4`.
+- LongMemEval-S cleaned: sha256 `d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442`,
+  repo commit `9e0b455f4ef0e2ab8f2e582289761153549043fc`.
+- MemoryBench repo cloned at Phase 7; Supermemory local binary `server-v0.0.9`
+  darwin-x64 sha256 `c1e6f60ddcee243dece33d8888f49c3daf3401429e89f16b9d1b0cdd2bf403a3`.
+- Seeds: `phase7/seed.sha256` (original, blocked); `phase8/seed_v2.sha256`
+  precommitted, `phase8/seed_v2.txt` revealed.
+- Split manifests: `results/statistics/lmeval_split.json`,
+  `lmeval_split_p5.json`; protocol `lmeval_protocol.json`.

@@ -72,3 +72,26 @@ genesis on the same questions yet fewer correct answers.
    relative-date reasoning and abstention.
 4. Not statistically powered: 20 dev / 20 reserved questions, single run,
    single judge; no leaderboard claim.
+
+---
+
+## Phase-9 correction (added after the turn-level diagnostic; supersedes §2 above)
+
+§2's statement that "retrieval is not the main bottleneck" was based on
+**session-level** presence of evidence. A turn-level check shows that the
+answer-bearing *turns* were mostly **missing** from the 30 returned turns:
+
+- Gold-turn recall in the returned 30 (genesis, 0.5/0.5 hybrid): only **5 of
+  17 gold turns (29%)**; all gold turns present for just **1 of 8** multi-hop
+  questions (conv-26 q3).
+- Oracle: giving the reader **only the gold evidence turns** yields **8/8
+  multi-hop (17/20 overall)** — the reader can answer when the right turns are
+  shown.
+- Retrieval probe (dev, conv-26, 419 turns): pure dense at turn level gives
+  gold rec@30 **0.65** (multi-hop) vs **0.35** for the 0.5/0.5 hybrid;
+  `text-embedding-3-large` pure dense has the best multi-hop MRR (0.47).
+
+So the failure is **turn-level evidence recall** (BM25 on a question-only
+query drowns semantic matches), not reader reasoning. Genesis v7 = compact
+context + **dense-only** turn retrieval: dev 18/20 (multi-hop 7/8), reserved
+18/20 (multi-hop 4/6, temporal 13/13) vs genesis 14/20 and 16/20.

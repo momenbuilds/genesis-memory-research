@@ -14,6 +14,7 @@ from src.llm.explabs import PRICES, EMBED_PRICES
 UP = "https://api.experientiallabs.ai"
 LOG = os.path.join(cache.CACHE_DIR, "sm_calls.jsonl")
 BUDGET = float(os.environ.get("GENESIS_BUDGET_USD", "5.0"))
+LEDGER_CAP = float(os.environ.get("GENESIS_LEDGER_CAP", "4.70"))  # conservative: ledger 4.70 + $0.13 unlogged est = 4.83 < 5.00
 
 
 def _cost(model, usage):
@@ -37,7 +38,7 @@ class H(BaseHTTPRequestHandler):
 
     def _forward(self, method):
         # Hard spending guard: refuse any new paid request once ledger is near the cap.
-        if cache.ledger_total().get("cost_usd", 0.0) >= BUDGET - 0.02:
+        if cache.ledger_total().get("cost_usd", 0.0) >= LEDGER_CAP:
             body = json.dumps({"error": "genesis spending guard: budget reached"}).encode()
             self.send_response(429); self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
