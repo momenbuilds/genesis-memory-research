@@ -132,9 +132,18 @@ exactly whether *any* edit to event j within [ℓ,u]^K reverses the decision.
 
 Verified exhaustively (`tests/test_influence.py`, 4 tests): influence identity,
 exact min/max over the box, robustness == {single mutated action}, and the
-multi-edit triangle-inequality bound is sound (sufficient, not necessary).
-Multiple simultaneous edits are multi-affine, so the exact range needs a vertex
-scan; a conservative sufficient certificate is provided.
+multi-edit vertex-scan certificate is sound.
+
+**Correction note (recorded for transparency).** My first version of
+`multi_edit_bound` used a triangle-inequality bound over per-coordinate
+derivatives at the original point. That bound is *not generally sound* for
+multi-affine functions (counterexample: f(x,y)=xy at (0,0) has zero derivatives
+but max change 1). An exhaustive search over K=2, n∈{2,3}, all votes and all
+edit subsets found no violation for the specific fixed-share structure, but I
+could not prove soundness, so I replaced it with an **exact vertex enumeration**
+(extrema of a multi-affine map lie at box vertices), sound by construction, with
+a cap that declines to certify when the space exceeds 2^16. Whether a cheap
+sound bound for the fixed-share structure exists is left as an open question.
 
 This directly targets RESEARCH_GAPS.md item 2 (edits / cold reconstruction) and
 the adversarial review's "lazy edit pays 3t−1 reads" observation: an edit's

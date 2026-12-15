@@ -67,17 +67,20 @@ class TestInfluence(unittest.TestCase):
 
     def test_multi_edit_bound_sound(self):
         # A certified multi-edit robustness must imply no combined flip.
-        log = [(9, 1), (9, 1), (9, 1), (1, 9)]
-        v = (1, 0)
-        edits = {0: (1, 9), 1: (1, 9)}
-        cert, (score, slack) = multi_edit_bound(log, v, edits)
-        worst = set()
-        for e0, e1 in product(product((1, 9), repeat=2), repeat=2):
-            m = list(log)
-            m[0], m[1] = e0, e1
-            worst.add(action_of(unnormalized_score(m, v)))
-        if cert:
-            self.assertEqual(worst, {action_of(score)})
+        for log in ([(9, 1), (9, 1), (9, 1), (1, 9)], [(9, 1), (1, 9), (9, 1)]):
+            for v in ((1, 0), (0, 1)):
+                edits = {0: (1, 9), 1: (1, 9)}
+                cert = multi_edit_bound(log, v, edits)
+                worst = set()
+                for e0, e1 in product(product((1, 9), repeat=2), repeat=2):
+                    m = list(log)
+                    m[0], m[1] = e0, e1
+                    worst.add(action_of(unnormalized_score(m, v)))
+                if cert is not None:
+                    self.assertEqual(cert, worst == {action_of(unnormalized_score(log, v))})
+                else:
+                    # declined to certify due to cap; brute force still sound
+                    pass
 
 
 if __name__ == '__main__':

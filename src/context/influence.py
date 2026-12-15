@@ -13,9 +13,9 @@ the linear map is exact. This gives a closed-form, O(K) certificate that an
 edit to a single event (changing its likelihoods within a box) cannot reverse
 the decision.
 
-Multiple uncertain events are multi-affine, so the exact range needs a vertex
-scan in general; a valid *sufficient* (not necessary) certificate follows from
-the triangle inequality over the exact per-variable derivatives.
+With multiple uncertain events the score is multi-affine, so a closed-form
+single-coordinate bound is not in general sound (cross terms); the exact range
+then needs a vertex scan, provided here for small edit sets.
 """
 from src.memory.filter import transition
 
@@ -63,21 +63,29 @@ def edit_robust(log, votes, j, reset=32, low=1, high=9):
     return (lo >= 0) or (hi < 0)
 
 
-def multi_edit_bound(log, votes, edits, reset=32, low=1, high=9):
-    """Sufficient robustness certificate for several uncertain events.
+def multi_edit_bound(log, votes, edits, reset=32, low=1, high=9, cap=2 ** 16):
+    """Exact robustness certificate for several uncertain events.
 
-    `edits` maps event index to a (low, high) box (defaults to [1,9]^K).
-    Bounds the worst-case simultaneous score change by the triangle inequality
-    over exact per-variable derivatives. Returns (certified, margin) where
-    `certified` is True only when the decision is provably invariant.
+    `edits` maps event index to a (low, high) box; every edited coordinate is
+    treated as an independent binary choice between its box endpoints, which is
+    sufficient because the score is multi-affine (its extrema lie at vertices).
+    Enumerates at most `cap` completions; if the space is larger it declines to
+    certify (returns None) rather than guess. Sound by construction.
     """
-    size = len(log)
-    I = influences(log, votes, reset)
-    states = forward_states(log, reset)
-    p = states[-1]
-    score = sum(a for a, b in zip(p, votes) if b) * 2 - sum(p)  # 2*yes - total
-    slack = 0
-    for j, (lo, hi) in edits.items():
-        for k, i in enumerate(I[j]):
-            slack += abs(i) * (hi - lo)
-    return (score - slack >= 0) or (score + slack < 0), (score, slack)
+    from itertools import product
+    slots = [(j, k) for j in edits for k in range(len(log[j]))]
+    total = 1 << len(slots)
+    if total > cap:
+        return None
+    scores = set()
+    for assignment in product((0, 1), repeat=len(slots)):
+        mutated = [list(row) for row in log]
+        for (j, k), bit in zip(slots, assignment):
+            lo, hi = edits[j]
+            mutated[j][k] = hi if bit else lo
+        p = [1] * len(votes)
+        for row in mutated:
+            p = transition([x * l for x, l in zip(p, row)], reset)
+        yes = sum(a for a, b in zip(p, votes) if b)
+        scores.add(int(2 * yes >= sum(p)))
+    return len(scores) == 1
