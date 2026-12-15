@@ -188,6 +188,25 @@ provably decision-preserving. Improving accuracy requires escalating to a
 implemented. This is exactly the Phase-1 negative calibration result restated:
 the certificate guarantees *stability*, not *correctness*.
 
+### Hierarchical memory (consolidation) — protocol 13
+`experiments/scripts/consolidate.py` measures *permanent* reduction: for a
+workload of q queries at a fixed snapshot, how many rows are provably droppable
+(the certificate never reads them for any query). Dropping them cannot change
+any decision (verified agreement 1.0000).
+
+| corpus | q=1 | q=4 | q=16 | q=64 |
+|---|---|---|---|---|
+| drift | 91.1% | 87.0% | 86.6% | 86.0% |
+| stable | 92.6% | 89.2% | 88.3% | 88.3% |
+| xor | 86.6% | 83.2% | 78.3% | 75.1% |
+
+So a hierarchical store can **permanently compress/ignore 75–93% of memories**
+with a guaranteed zero decision impact for the workload, and the certificate
+identifies exactly which rows these are (the "ignore/consolidate" decision,
+item 6). xor consolidates least because its decisions are knife-edge. Caveat:
+droppability is workload-relative — a genuinely new query can need a row that
+all prior queries skipped.
+
 ---
 
 ## 5. Novelty and prior art (literature)
