@@ -36,6 +36,12 @@ class H(BaseHTTPRequestHandler):
         pass
 
     def _forward(self, method):
+        # Hard spending guard: refuse any new paid request once ledger is near the cap.
+        if cache.ledger_total().get("cost_usd", 0.0) >= BUDGET - 0.02:
+            body = json.dumps({"error": "genesis spending guard: budget reached"}).encode()
+            self.send_response(429); self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+            return
         n = int(self.headers.get("Content-Length", "0") or 0)
         body = self.rfile.read(n) if n else None
         hdrs = {"Content-Type": self.headers.get("Content-Type", "application/json"),
@@ -56,11 +62,15 @@ class H(BaseHTTPRequestHandler):
             ctype = "application/json"
             data = json.dumps({"error": str(e)}).encode()
         # accounting
-        if body and b"/chat/completions" in self.path.encode() or b"/embeddings" in (self.path or "").encode():
+        if body and (b"/chat/completions" in self.path.encode() or b"/responses" in self.path.encode() or b"/embeddings" in (self.path or "").encode()):
             try:
                 p = json.loads(body.decode())
                 j = json.loads(data.decode())
                 usage = j.get("usage", {}) or {}
+                if "input_tokens" in usage and "prompt_tokens" not in usage:
+                    usage = {"prompt_tokens": usage.get("input_tokens", 0),
+                             "completion_tokens": usage.get("output_tokens", 0),
+                             "total_tokens": usage.get("total_tokens", 0)}
                 model = p.get("model", "?")
                 pt, ct, c = _cost(model, usage)
                 rec = {"kind": "sm_proxy", "model": model, "prompt_tokens": pt,
