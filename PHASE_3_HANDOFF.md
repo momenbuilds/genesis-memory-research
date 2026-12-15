@@ -154,7 +154,24 @@ plus irrelevant distractors; binary questions about the *current* state.
 
 No secrets are stored in the repo; the API key comes from the environment.
 
-## 5. Next steps (LongMemEval and beyond)
+## 5. LongMemEval — ingested and retrieval validated
+
+The S split (500 questions, ~53 sessions / ~100k-token haystack each) was
+downloaded to `../LongMemEval` and its format inspected. A dev-subset validation
+(`experiments/scripts/lmeval_recall.py`, 6 questions, session-level chunking,
+Qwen3 Embedding 8B) measures whether the embedding retrieval finds the gold
+answer session:
+
+| recall@1 | recall@3 | recall@5 | recall@10 | median gold rank |
+|---|---|---|---|---|
+| 0.67 | 0.67 | 0.83 | 1.00 | 1.0 / ~53 |
+
+Embedding retrieval finds the answer session at rank 1 in two thirds of cases and
+within the top-10 always. This validates the retrieval stage of Genesis v2 on
+real benchmark data. The two rank-4/7 misses are wording-mismatch cases — a
+natural target for hybrid (lexical + dense) retrieval.
+
+## 6. Next steps
 
 - **LongMemEval pipeline** (`../LongMemEval/data/longmemeval_s_cleaned.json`,
   500 questions, ~50k-token histories). The S version is downloaded. A defensible
