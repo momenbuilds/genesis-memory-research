@@ -81,6 +81,9 @@ def process():
             clusters['question']=[[i] for i in ids]
             for a,b in [('v4','h10'),('v4','unary'),('turn20','h10'),('hier20','turn20'),('aggregate','h10')]:
                 stats[a+'-'+b]=compare(arms[a],arms[b],ids,clusters)
+    for contrast in ('v4-h10','v4-unary'):
+        entry=stats[contrast]
+        entry['bonferroni_p']=min(1,2*entry['sign_p'])
     with open(D/'summary.csv','w') as f:
         w=csv.DictWriter(f,fieldnames=table[0])
         w.writeheader()
