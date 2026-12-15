@@ -8,7 +8,7 @@ tip) · 2026-12-16
 | item | USD |
 |---|---|
 | Phase-9 reconciled end | 4.3491 |
-| Phase-10 ledger spend (40 reader + judge calls) | +0.1252 |
+| Phase-10 ledger spend (125 logged calls: 44 reader, 81 judge) | +0.1252 |
 | **ledger now** | **4.3445** |
 | historical unlogged MemoryBench estimate (fixed) | +0.1298 |
 | **reconciled estimate** | **4.4743** |

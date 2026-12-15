@@ -30,5 +30,5 @@
   }
  },
  "calls_delta": 125,
- "note": "40-question matched run: 40 reader + judge calls; search used local embeddings, no reader embedding cost. No re-ingestion."
+ "note": "40-question matched run: 125 logged calls (44 reader, 81 judge); search used local embeddings, no reader embedding cost. No re-ingestion."
 }
