@@ -63,7 +63,7 @@ def edit_robust(log, votes, j, reset=32, low=1, high=9):
     return (lo >= 0) or (hi < 0)
 
 
-def multi_edit_bound(log, votes, edits, reset=32, low=1, high=9, cap=2 ** 16):
+def multi_edit_bound(log, votes, edits, reset=32, cap=2 ** 16):
     """Exact robustness certificate for several uncertain events.
 
     `edits` maps event index to a (low, high) box; every edited coordinate is
