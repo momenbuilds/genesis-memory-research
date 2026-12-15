@@ -1,0 +1,25 @@
+36074cd Add review package README
+2208f6f Phase 4: results, derivations, references, beginner notes, handoff
+3777e0f Phase 4: LongMemEval-S harness, official-style judge, baselines, analysis, figures
+81ca88f Phase 4: corrected segment-tree complexity (matvec apply), cached Experiential Labs client, BM25/dense/hybrid retrieval
+720d00e LongMemEval dev-subset retrieval validation
+944bc38 Add PHASE_3_HANDOFF: model resolution, math reassessment, Genesis v2, LongMemEval plan
+cca3ac4 Genesis v2: LLM-integrated certified adaptive memory (Jev decision + embedding retrieval + filter + certificate)
+ba640e6 Reassess incremental update: rank-one matrix composition + segment tree (O(K^2 log t) edit reconstruction)
+270f50b Record consolidation results in handoff
+2cc1536 Add certificate-driven memory consolidation benchmark
+25d252a Add PHASE_2_HANDOFF with multi-edit certification, escalation, LM assessment
+60783dd Add certified-adaptive-context escalation layer and benchmark
+218a4b6 Add scalable multi-edit certificates: exact vertex, interval, influence, affine; reject naive triangle
+0a1ca92 Drop unused low/high params from multi_edit_bound
+0ee0b1f Replace multi-edit triangle bound with exact vertex scan for soundness
+600ec80 Add edit-influence certificate, margin calibration, and handoff
+c18486a Record library ablation and freeze recurrence challenge
+7880bee Record batch rejection and freeze unique-input skill transfer study
+33d8a43 Record edit study and freeze batch majority test
+a6ce704 Reject expensive lookahead and predefine correction workloads
+35968d5 Test rectangular likelihood envelope after review counterexample
+ea75abb Record paired outcomes and freeze cost and interference study
+e5bb0d8 Freeze independent local reader transfer probe
+3246e36 Freeze secondary protocol, refine stop test, and archive screen
+ba60619 Predefine six mechanisms and development screen
