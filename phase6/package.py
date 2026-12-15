@@ -5,7 +5,7 @@ def git(*args):return subprocess.check_output(['git',*args])
 assert not git('status','--porcelain')
 assert git('branch','--show-current').strip()==b'codex-phase6'
 files=git('ls-files','-z').decode().strip('\0').split('\0')
-blocked=re.compile(rb'(sk-[A-Za-z0-9_-]{20,}|[Bb]earer +[A-Za-z0-9_-]{20,}|PRIVATE KEY-----|EXPLABS_API_KEY=[^ ]+)')
+blocked=re.compile(rb'(sk-[A-Za-z0-9_-]{20,}|[Bb]earer +[A-Za-z0-9_-]{20,}|PRIVATE[ ]KEY-----|EXPLABS_API_KEY[=][^ ]+)')
 path=Path('../genesis_phase6_review.zip')
 digests={}
 with zipfile.ZipFile(path,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as z:
