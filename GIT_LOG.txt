@@ -1,3 +1,8 @@
+953e2a2 Phase 8: Supermemory DB analysis, failure taxonomy, Genesis v6, memory-formation mathematics, deliverables
+74f201c Phase 8: reveal seed and run fresh independent identity replication (120 n=6 cases + scale)
+1296fb3 Phase 8: precommit fresh independent identity seed hash (identity v2)
+150ef39 Correct Supermemory arm to full-extraction result (18/18); record partial-extraction confound
+d0e9ce2 Refresh git log
 8f23f5a Phase 7: complete LoCoMo temporal pilot, local Supermemory comparison, MemoryBench genesis provider, coding/identity analyses
 b75a06d Precommit identity uncertainty study, randomness digest and matching solver
 d6ebe48 Freeze seven temporal arms and conditional execution before QA
