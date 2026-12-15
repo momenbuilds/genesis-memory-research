@@ -1,0 +1,296 @@
+[
+  {
+    "key": "arXiv261133005",
+    "source": "https://arxiv.org/abs/2611.33005",
+    "version": "1",
+    "pdf_sha256": "c27d1dd2aa9349a72125d99c3d5e396e320fd115f67c09aeb569fce9e793855b"
+  },
+  {
+    "key": "arXiv261115600",
+    "source": "https://arxiv.org/abs/2611.15600",
+    "version": "1",
+    "pdf_sha256": "f042cff310e5ff8d736c81843d9588effe4e9bca1ed0a33c70410845ee92b64f"
+  },
+  {
+    "key": "arXiv260103192",
+    "source": "https://arxiv.org/abs/2601.03192",
+    "version": "2",
+    "pdf_sha256": "4567d8e740a56d72d242e0038f54c20db76dee5716876b8c4afd5cc91d469571"
+  },
+  {
+    "key": "arXiv260506527",
+    "source": "https://arxiv.org/abs/2605.06527",
+    "version": "1",
+    "pdf_sha256": "388f71f1eb952e7d7e7b19c2f25bfc744c47efa8ee00a548093b949432495109"
+  },
+  {
+    "key": "arXiv251225052",
+    "source": "https://arxiv.org/abs/2512.25052",
+    "version": "1",
+    "pdf_sha256": "f14692e5708322f4ded57d8a6739d3406f5b57871bcea89964e5e32d9245e24e"
+  },
+  {
+    "key": "arXiv231008560",
+    "source": "https://arxiv.org/abs/2310.08560",
+    "version": "2",
+    "pdf_sha256": "9f674bcff69c86f11c813dcfad613d8841f5f8ed17979e3c4df06a91df7762e0"
+  },
+  {
+    "key": "arXiv250419413",
+    "source": "https://arxiv.org/abs/2504.19413",
+    "version": "1",
+    "pdf_sha256": "bec870b657aa73405275a6d8fe27bcd4271799e028bc62986ab9c4cd27a3712d"
+  },
+  {
+    "key": "arXiv250113956",
+    "source": "https://arxiv.org/abs/2501.13956",
+    "version": "1",
+    "pdf_sha256": "d26f7eb599540e8b14d75e7efda58a07661abbb1b864e58323b5768475a15d42"
+  },
+  {
+    "key": "arXiv250212110",
+    "source": "https://arxiv.org/abs/2502.12110",
+    "version": "11",
+    "pdf_sha256": "fec32b521c4a1f793442bf1aeb26139c583078350d1cd4ab8f4eccc54a0694f0"
+  },
+  {
+    "key": "arXiv250606326",
+    "source": "https://arxiv.org/abs/2506.06326",
+    "version": "1",
+    "pdf_sha256": "550f4c4df9453de94b95a76a4b26ecd30b81c80be28541d3ddedb39bd9b01fbe"
+  },
+  {
+    "key": "arXiv250703724",
+    "source": "https://arxiv.org/abs/2507.03724",
+    "version": "4",
+    "pdf_sha256": "9b9b71b61487ce9f01d2de014b80201d9a30c4fd43effa33e84ef7d2db824977"
+  },
+  {
+    "key": "arXiv230510250",
+    "source": "https://arxiv.org/abs/2305.10250",
+    "version": "3",
+    "pdf_sha256": "6c60f7f95a872de85179b770edaba584da7a30da37490522394a3e4888aa0059"
+  },
+  {
+    "key": "arXiv250615841",
+    "source": "https://arxiv.org/abs/2506.15841",
+    "version": "2",
+    "pdf_sha256": "8f7ae8d32753ebba8a3e289586d7b56abcbf9bb997b06f990888395f00809183"
+  },
+  {
+    "key": "arXiv250819828",
+    "source": "https://arxiv.org/abs/2508.19828",
+    "version": "5",
+    "pdf_sha256": "c206af4e792e9550f2aaec8a6c4d9b141d1ddcb587e781d7866870c8f3e4dd4f"
+  },
+  {
+    "key": "arXiv251018866",
+    "source": "https://arxiv.org/abs/2510.18866",
+    "version": "4",
+    "pdf_sha256": "7e9a8e9f39c616528d543ce8520606d47d56032eb004b55d452d0dce5725c23e"
+  },
+  {
+    "key": "arXiv230607174",
+    "source": "https://arxiv.org/abs/2306.07174",
+    "version": "1",
+    "pdf_sha256": "6036d59b87763ef304b2bef4e6bc1ee295abf83604b88fd5b854d46ba2ca4f61"
+  },
+  {
+    "key": "arXiv240514831",
+    "source": "https://arxiv.org/abs/2405.14831",
+    "version": "3",
+    "pdf_sha256": "14671c78fc7de99d83bb9e52e2d5b335d4756066925e67df1a25c0e272133aad"
+  },
+  {
+    "key": "arXiv230403442",
+    "source": "https://arxiv.org/abs/2304.03442",
+    "version": "2",
+    "pdf_sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139"
+  },
+  {
+    "key": "arXiv250100663",
+    "source": "https://arxiv.org/abs/2501.00663",
+    "version": "1",
+    "pdf_sha256": "a65e4a7d02784df1a040b487127e6dd09fff4474e5caf94d93263af3d50cfbc2"
+  },
+  {
+    "key": "arXiv250413173",
+    "source": "https://arxiv.org/abs/2504.13173",
+    "version": "1",
+    "pdf_sha256": "faceb861d46d65fd7098cbdb97aa400081c7b5cb7e048ac8d010f01537915ab2"
+  },
+  {
+    "key": "arXiv14105401",
+    "source": "https://arxiv.org/abs/1410.5401",
+    "version": "2",
+    "pdf_sha256": "b8d2939cd7c76097f2cc2e5061188ca824ef8cad12de4500dfbd014b60dd16a9"
+  },
+  {
+    "key": "arXiv220308913",
+    "source": "https://arxiv.org/abs/2203.08913",
+    "version": "1",
+    "pdf_sha256": "757462f39eb2b305a30738c6e96c5c3b8fb94a77f67284d900419607f14ae065"
+  },
+  {
+    "key": "arXiv190102860",
+    "source": "https://arxiv.org/abs/1901.02860",
+    "version": "3",
+    "pdf_sha256": "6aa192b22820267309e8e7c501c514a3a3055256d9c8691b106c7f53f9098671"
+  },
+  {
+    "key": "arXiv220706881",
+    "source": "https://arxiv.org/abs/2207.06881",
+    "version": "2",
+    "pdf_sha256": "1d68ae152a85755944574e3a1b0e49407b0133beee558c3d0fa586196c5e91d6"
+  },
+  {
+    "key": "arXiv240407143",
+    "source": "https://arxiv.org/abs/2404.07143",
+    "version": "2",
+    "pdf_sha256": "cb1f8b015192764c859bb25050511307c2d9983e2bedb2fa9ebd8dedbc8f3153"
+  },
+  {
+    "key": "arXiv200802217",
+    "source": "https://arxiv.org/abs/2008.02217",
+    "version": "3",
+    "pdf_sha256": null
+  },
+  {
+    "key": "arXiv231200752",
+    "source": "https://arxiv.org/abs/2312.00752",
+    "version": "2",
+    "pdf_sha256": "adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e"
+  },
+  {
+    "key": "arXiv230703172",
+    "source": "https://arxiv.org/abs/2307.03172",
+    "version": "3",
+    "pdf_sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1"
+  },
+  {
+    "key": "arXiv231005736",
+    "source": "https://arxiv.org/abs/2310.05736",
+    "version": "2",
+    "pdf_sha256": "0cd06ff6bf440d4a560937195c03dc56a1234ede8eec48129164c940262c90d8"
+  },
+  {
+    "key": "arXiv240312968",
+    "source": "https://arxiv.org/abs/2403.12968",
+    "version": "2",
+    "pdf_sha256": "8c0fcd9baa621ef7951c45838eefe841356a8d6e1eb025cecd92373930f536d9"
+  },
+  {
+    "key": "arXiv200511401",
+    "source": "https://arxiv.org/abs/2005.11401",
+    "version": "4",
+    "pdf_sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233"
+  },
+  {
+    "key": "arXiv230311366",
+    "source": "https://arxiv.org/abs/2303.11366",
+    "version": "4",
+    "pdf_sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd"
+  },
+  {
+    "key": "arXiv230516291",
+    "source": "https://arxiv.org/abs/2305.16291",
+    "version": "2",
+    "pdf_sha256": null
+  },
+  {
+    "key": "arXiv230810144",
+    "source": "https://arxiv.org/abs/2308.10144",
+    "version": "3",
+    "pdf_sha256": null
+  },
+  {
+    "key": "arXiv240907429",
+    "source": "https://arxiv.org/abs/2409.07429",
+    "version": "1",
+    "pdf_sha256": "ddc6f6fedec48c88ae743b43a464f7eb4aecaab05acd18c29cfb657ab445ebe4"
+  },
+  {
+    "key": "arXiv161200796",
+    "source": "https://arxiv.org/abs/1612.00796",
+    "version": "2",
+    "pdf_sha256": "5e181839191ab4582da2b5ff9666f5222e40b8b8d2f1cdf4fa7100b3a58d7a29"
+  },
+  {
+    "key": "arXiv0004057",
+    "source": "https://arxiv.org/abs/physics/0004057",
+    "version": "1",
+    "pdf_sha256": "afdbc45366b590086e34faef76ad0570885884489ed32233c8571912ef92ef47"
+  },
+  {
+    "key": "arXiv07103742",
+    "source": "https://arxiv.org/abs/0710.3742",
+    "version": "1",
+    "pdf_sha256": "b88ebb53033d361fe4b1feeca819a1b39a17dfb29f694d6ac2b71ed6a9fcde6f"
+  },
+  {
+    "key": "arXiv230614048",
+    "source": "https://arxiv.org/abs/2306.14048",
+    "version": "3",
+    "pdf_sha256": "f2d699db2c1fe34b53677067ba6f3b903a6f87dbd04e4f6ad5b9fa324cdb36df"
+  },
+  {
+    "key": "arXiv09091776",
+    "source": "https://arxiv.org/abs/0909.1776",
+    "version": "1",
+    "pdf_sha256": "54b1327007d56dbc97ec0e23bbf7fd494ca6e65e51ebfa9117bc31e414ed0232"
+  },
+  {
+    "key": "arXiv260803699",
+    "source": "https://arxiv.org/abs/2608.03699",
+    "version": "6",
+    "pdf_sha256": "28e6de2e6907ae9a14b2203f81ab4eff11574cce2d7781be973342679ebc7723"
+  },
+  {
+    "key": "arXiv07120285",
+    "source": "https://arxiv.org/abs/0712.0285",
+    "version": "1",
+    "pdf_sha256": "497b74e129e35eca0f9db346204614d18cfebd92584dc141453297be62d30838"
+  },
+  {
+    "key": "arXiv0703836",
+    "source": "https://arxiv.org/abs/math/0703836",
+    "version": "1",
+    "pdf_sha256": "a057c48a44f229bd8e625e4032a9dfdc6320e1c5417300d76cea6fea5ba9da8a"
+  },
+  {
+    "key": "arXiv13116536",
+    "source": "https://arxiv.org/abs/1311.6536",
+    "version": "1",
+    "pdf_sha256": "d081d96147af8787917b90013c9e30093aae61a695a68f7e6f419f4c597f85af"
+  },
+  {
+    "key": "arXiv160604460",
+    "source": "https://arxiv.org/abs/1606.04460",
+    "version": "1",
+    "pdf_sha256": "884477a1f81d039228bbe5efd31f0fb4b414a47fa708fb1844c9021436565b6a"
+  },
+  {
+    "key": "arXiv161006258",
+    "source": "https://arxiv.org/abs/1610.06258",
+    "version": "3",
+    "pdf_sha256": "74c101e34295015bdead60f27cb27ff7a8fdbe73da3bf80c65360e0bbaff8278"
+  },
+  {
+    "key": "belief",
+    "source": "https://aclanthology.org/2026.findings-emnlp.576/",
+    "version": "",
+    "pdf_sha256": "b761e903906e918618eeb72bc49db129c9a4d3db94ad1d6c2f32b605f98d1d6a"
+  },
+  {
+    "key": "dnc",
+    "source": "https://doi.org/10.1038/nature20101",
+    "version": "",
+    "pdf_sha256": null
+  },
+  {
+    "key": "cls",
+    "source": "https://doi.org/10.1037/0033-295x.102.3.419",
+    "version": "",
+    "pdf_sha256": "4cece7b9e6804fe88d183a8e26fc19b6c078a7d840a6423a2ab3afa32efa8fb8"
+  }
+]

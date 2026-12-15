@@ -1,0 +1,1 @@
+Read the [three levels](../education/explain_everything.md) with the [glossary](../education/glossary.md). Run the exact numerical example from the project root with python3 -m mathematics.numerical_examples.

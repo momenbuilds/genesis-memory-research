@@ -1,0 +1,39 @@
+\section{A sufficient suffix}
+The contrast $d=2x-\mathbf 1$ has one coordinate for each possible
+rule. For $t$ recorded rows the sign of
+\[
+ p_0^\top D_1 T^\top D_2 T^\top\cdots D_t T^\top d
+\]
+determines the action. Each omitted normalizer is strictly positive.
+The expression follows by transposing the forward recurrence. The
+uniform reset is symmetric, so the backward step first forms
+$b=T d$, then $d\gets D_i b$ for $i=t,t-1,\ldots,1$. In the code
+the matrix is scaled by $Kr$, so a matrix-vector multiplication is
+\[
+ (KrT v)_j=K(r-1)v_j+\sum_h v_h.
+\]
+One sum suffices for all coordinates. The scale cannot affect signs.
+The forward code divides by common integer factors to limit growth.
+
+\paragraph{Two-rule check.}
+At $r=32$, $KrT$ has diagonal 63 and off-diagonal 1.
+With votes $(1,0)$, a latest observation $(9,1)$, and one older row,
+the first projection gives $(62,-62)$, then $(558,-62)$ after
+multiplication. The next projection gives $(35092,-3348)$. Mixed
+signs force a read in the basic method. With an old row $(1,9)$ the
+final sum is $4960$, hence one. This is also the smallest possible
+sum when each old weight belongs to $[1,9]$.
+
+\paragraph{Unseen rows with bounds.}
+Suppose each coordinate at each unknown step independently ranges
+over $[1,R]$, with $R\ge1$. For a projected contrast $b$ the
+componentwise lower and upper updates for an unknown diagonal are
+\[
+ \ell_j=\min(b_j,Rb_j), \qquad u_j=\max(b_j,Rb_j).
+\]
+Propagate the two vectors separately through the next nonnegative
+transition and repeat. If the unknown prefix ends, compare the sums
+to zero because the initial weights are uniform. This is a specialization
+of lower and upper backward inference \cite{debock2017}, with likelihoods
+equivalently scaled into $[1/R,1]$. Stopping early when the signs
+already certify is sufficient and does not return numerical extrema.

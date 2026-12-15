@@ -1,0 +1,1 @@
+[Hamming retrieval](../learning/alternatives.py) and [BM25](../../benchmarks/public/pilot.py) remain next to the pipelines whose raw outputs pin their source. The selected structured reader needs no candidate index.

@@ -1,0 +1,2 @@
+# Optional figures only. Experiments and checks use Python standard library.
+matplotlib==3.10.8

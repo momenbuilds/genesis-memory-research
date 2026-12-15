@@ -1,0 +1,24 @@
+{
+  "base_commit_before_P3": "ea75abb1919436b937dee9d6eed8aca1af07c4e9",
+  "source_sha256": {
+    "study.py": "30da91bbd9349a6e86504943a04c408322f42a61d283433b6014a229b23eea35",
+    "PROTOCOL.md": "99a5f96bfbf103a0fc02819ae58e54f4a44c851a0f592daa14d67fc84ed9b10b",
+    "pilot.py": "c32283f5e95d15795fcfea30304d3c3cc512fdeed029c5cfb22460e0955a0164",
+    "s_cleaned.jsonl": "b7f8be31bf586f6c424109e06b597b32072c7681f90ee53cdbe65c8543b64dbb",
+    "longmemeval_s_cleaned.json": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+  },
+  "dataset_url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/98d7416c24c778c2fee6e6f3006e7a073259d48f/longmemeval_s_cleaned.json",
+  "python": "3.15.2",
+  "methods": [
+    "bm25",
+    "round_robin",
+    "guard",
+    "discount"
+  ],
+  "n": 470,
+  "excluded": 30,
+  "model": null,
+  "seed": 20261215,
+  "cpu_seconds_scoring": 37.73808,
+  "cpu_seconds_total": 40.193678
+}

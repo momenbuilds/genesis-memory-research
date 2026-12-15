@@ -1,0 +1,52 @@
+\section{A fixed sequential reader}
+At time $i$ a task exposes $K$ binary procedure outputs. The agent chooses
+a bit before observing a possibly noisy label $y_i$. Its action cannot
+change later observations. The family of procedures is fixed. For the
+next task write $x\in\{0,1\}^K$ for those outputs. An observation row
+$e_i$ gives weight $R$ to each procedure agreeing with the observed
+label, $1$ to each other procedure. We take $R=9$ and reset denominator
+$r=32$ unless specified. Let $D_i=\operatorname{diag}(e_i)$, let
+$\mathbf 1$ be the all-ones column, and let $I$ be the identity.
+Define
+\[
+ T=(1-1/r)I+\mathbf 1\mathbf 1^\top/(Kr),
+ \qquad p_0=\mathbf 1/K,\qquad
+ p_i=\frac{T D_i p_{i-1}}{\mathbf 1^\top D_i p_{i-1}}.
+\]
+This is a fixed-share filter \cite{arXiv13116536}. Each event updates
+the weights by relative likelihood and then redistributes a fraction
+$1/r$ uniformly, including possible self-transition. It is a Bayesian
+prediction if the active rule has these Markov transitions, the features
+are exogenous, and observations independently flip its output with
+probability $1/(1+R)$ given that state. The experiments deliberately
+violate these assumptions. The algorithm still defines a deterministic
+reader. To predict a clean output under unit reward for a correct bit,
+choose
+\[
+ a(x,p_t)={\bf 1}\{(2x-\mathbf 1)^\top p_t\ge0\}.
+\]
+The quantity in braces compares two expected rewards. A tie selects one.
+A check on a cached $p_t$ requires no log access. Our question concerns
+reconstruction when that cache is absent or invalid.
+
+\section{What memory buys}
+For a fixed question with clean label $y$ and a set $S$ of visible rows,
+replace omitted rows with all ones, retaining every transition. Define
+\[
+ V(S)={\bf 1}\{a(x,p_t(S))=y\},\quad
+ \Delta_i(S)=V(S\cup\{i\})-V(S).
+\]
+These are controlled outcomes on a frozen reader. We can simulate both
+branches because future features and labels do not depend on the
+action. A logged association alone would not identify the effect for
+an interactive agent. A two-row compiler maximizing $V$ with the true
+label is an unattainable oracle. If
+$V(S+i)+V(S+j)<V(S)+V(S+i+j)$ for distinct absent rows $i,j$, where
+$+$ denotes adjoining an item, diminishing returns fails. Checking all
+such squares is sufficient, since inclusion decomposes into single-item
+additions. The study enumerates all $64$ masks for six rows. This is
+$O(Kt2^t)$ arithmetic for $t$ rows, with $O(2^t+K)$ working numbers.
+A contrasting operational objective minimizes the read length $L$
+subject to zero change in this reader's decision for every allowed
+unseen prefix. Its distortion is decision disagreement, not a guarantee
+of accurate beliefs or low future regret.
