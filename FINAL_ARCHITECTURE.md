@@ -20,7 +20,11 @@ chronological reordering, no adaptive expansion, no confidence gating in this
 core: each failed to show a measurable benefit and was retired (see
 NEGATIVE_RESULTS.md).
 
-## Evidence (MemoryBench, LoCoMo, same reader/judge/embeddings, searchLimit 30)
+## Evidence (MemoryBench, LoCoMo, same reader/judge/questions, searchLimit 30)
+
+Supermemory uses its own local `bge-base-en-v1.5` embeddings and extraction;
+Genesis rows use `text-embedding-3-small`. Reader and judge are identical
+across every row.
 
 | set | system | correct | acc | multi-hop | temporal | avg ctx tok | MemScore |
 |---|---|---|---|---|---|---|---|
@@ -32,6 +36,8 @@ NEGATIVE_RESULTS.md).
 | reserved 20 (conv-30 q20-39) | genesis | 16/20 | 0.80 | 2/6 | 13/13 | 6,421 | 80%/4057ms/6421 |
 | reserved 20 | genesis6 | 15/20 | 0.75 | 2/6 | 12/13 | 1,640 | 75%/2371ms/1640 |
 | reserved 20 | **genesis7** | **18/20** | **0.90** | **4/6** | 13/13 | 1,728 | 90%/3007ms/1728 |
+| dev 20 | supermemory (self-hosted, existing DB) | 16/20 | 0.80 | 6/8 | 8/10 | 2,446 | 80%/145ms/2446 |
+| reserved 20 | **supermemory (self-hosted, existing DB)** | **18/20** | **0.90** | 4/6 | 13/13 | 3,089 | 90%/70ms/3089 |
 
 Paired: dev v7 − genesis = +4 wins/0 losses (18 vs 14, sign p=0.125);
 reserved v7 − genesis = +2/0 (18 vs 16, sign p=0.50); pooled 6-0 (sign
@@ -87,9 +93,11 @@ recall diagnosis.
   not definitive; reserved-only paired result p=0.5.
 - v7 is a **retrieval/format fix**, not a new memory-formation mechanism;
   the ledger/aggregation idea did not produce measurable gains here.
-- Supermemory local remains a strong comparator (18/18 on the 18-question
-  temporal pilot after full extraction); a matched v7-vs-Supermemory comparison
-  on the same 20+20 questions using the existing Supermemory DB was not run
-  (budget: reader calls and judge calls for a matched run would be ~$0.03; the
-  Supermemory DB covers conv-26 and conv-30 so it is feasible with the existing
-  store — recommended next step).
+- **Matched Supermemory comparison is now complete (Phase 10).** Same reader,
+  judge, prompts, searchLimit=30 and 40 questions, over the existing self-hosted
+  DB with no re-ingestion. Genesis v7 36/40 (0.90) vs Supermemory 34/40 (0.85);
+  paired dev 3-1 (p=0.625), reserved 0-0 (p=1.000; both 18/20 with the same two
+  multi-hop misses), pooled 3-1 (p=0.625) — **no statistically detectable
+  difference**. Genesis needs 1,614/1,728 context tokens vs 2,446/3,089;
+  Supermemory search is 145/70 ms vs 3,990/3,007 ms (local embeddings).
+  Supermemory local remains a strong comparator, not a beaten baseline.

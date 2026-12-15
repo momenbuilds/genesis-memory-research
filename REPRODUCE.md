@@ -43,12 +43,37 @@ cd ../memorybench && bun install
 OPENAI_API_KEY=$EXPLABS_API_KEY OPENAI_BASE_URL=http://127.0.0.1:8799/v1 \
   bun run src/index.ts run -p genesis  -b locomo -m deepseek-v4.1-flash-1214-uncensored -j deepseek-v4.1-flash -l 20 -r mb-genesis-20
 # providers: genesis (hybrid+JSON), genesis_c (compact), genesis6 (selection+compact),
-#            genesis7 (dense+compact), rag, supermemory, …
+#            genesis7 (dense+compact), rag, supermemory, supermemory_existing, …
 # reserved set: temporarily replace data/benchmarks/locomo/locomo10.json with conv-30 qa[20:40]
-#   (backup/restore; see phase9/make script), same command with -r mb-res-<provider>
+#   (backup/restore; source hash 79fa87e9…698ff4), same command with -r mb-res-<provider>
 ```
 Note: MemoryBench answer calls use the OpenAI `/responses` path; the local proxy
 accounts that path (patched Phase 8) — without the proxy they bypass the ledger.
+
+## Phase 10 — matched Supermemory comparison (existing DB, no re-ingest)
+```
+# start accounting proxy, then the Phase-7 self-hosted store over its existing data
+cd genesis && GENESIS_BUDGET_USD=4.70 GENESIS_LEDGER_CAP=4.70 python3 -B -m phase7.sm_proxy &
+cd .. && SUPERMEMORY_DATA_DIR="$PWD/.genesis-cache/sm-data" SUPERMEMORY_PORT=6767 \
+  SUPERMEMORY_HOST=127.0.0.1 OPENAI_BASE_URL=http://127.0.0.1:8799/v1 \
+  OPENAI_API_KEY="$EXPLABS_API_KEY" OPENAI_MODEL=deepseek-v4.1-flash-1214-uncensored \
+  SUPERMEMORY_DISABLE_TELEMETRY=1 SUPERMEMORY_NO_UPDATE_CHECK=1 SUPERMEMORY_NO_OPEN=1 \
+  .genesis-cache/sm-bin/supermemory-server-darwin-x64 &
+
+cd memorybench
+# dev: full file, -l 20 = conv-26 q0-19
+OPENAI_API_KEY="$EXPLABS_API_KEY" OPENAI_BASE_URL=http://127.0.0.1:8799/v1 \
+  SUPERMEMORY_API_KEY="$(cat ../.genesis-cache/sm-data/api-key)" \
+  SUPERMEMORY_BASE_URL=http://127.0.0.1:6767 \
+  bun run src/index.ts run -p supermemory_existing -b locomo \
+  -m deepseek-v4.1-flash-1214-uncensored -j deepseek-v4.1-flash -l 20 -r mb-p10-sm-dev
+# reserved: swap in genesis/phase10/locomo_res20.json (conv-30 q20-39), run
+#   -r mb-p10-sm-res, then restore locomo10.json and verify sha256.
+cd ../genesis && python3 -B phase10/analyze_matched.py   # offline analysis
+```
+Provider contract and registration copies: `phase10/memorybench/README.md`.
+The provider never posts documents; after the runs locomo0/1/2 still had
+19/19/32 documents. Results: `phase10/MATCHED_SUPERMEMORY.md`.
 
 ## Figures
 ```

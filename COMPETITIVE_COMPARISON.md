@@ -20,6 +20,18 @@ embeddings `text-embedding-3-small`, LoCoMo prompt, `searchLimit=30`.
 | reserved 20 (conv-30 q20-39) | genesis | 16/20 | 0.80 | 13/13 | 2/6 | 6,421 | 80%/4057ms/6421 |
 | reserved 20 | genesis6 | 15/20 | 0.75 | 12/13 | 2/6 | 1,640 | 75%/2371ms/1640 |
 | reserved 20 | **genesis7** | **18/20** | **0.90** | 13/13 | **4/6** | 1,728 | 90%/3007ms/1728 |
+| dev 20 | supermemory (self-hosted, existing DB) | 16/20 | 0.80 | 8/10 | 6/8 | 2,446 | 80%/145ms/2446 |
+| reserved 20 | **supermemory (self-hosted, existing DB)** | **18/20** | **0.90** | 13/13 | 4/6 | 3,089 | 90%/70ms/3089 |
+
+**Matched 40-question comparison (Phase 10).** Same reader, judge, prompts,
+`searchLimit=30`, and questions; Supermemory is the actual Phase-7 self-hosted
+v0.0.9 store read through the existing database (no re-ingestion; document
+counts unchanged). Paired: dev Genesis 3 wins/1 loss (sign p=0.625), reserved
+0/0 (p=1.000; both answer the same 18/20, missing the same two multi-hop
+questions), pooled 3-1 (p=0.625). **No statistically detectable difference.**
+Genesis uses 34–44% fewer reader tokens; Supermemory's search is 21–43× faster
+because its embeddings run locally. This is the matched comparison that was
+open in Phase 9.
 
 ### A2. LoCoMo temporal pilot (18 "when" questions, 3 conversations, frozen)
 
@@ -74,8 +86,10 @@ matching resolves 78/120 vs intervals 23/120; zero wrong; point 105/120.
 | Mem0 / Zep / LangMem / Memobase / MemOS | LoCoMo prompt reused by MemoryBench | prompt source |
 
 **We do not claim to beat Supermemory or to be state of the art.** Direct
-self-hosted comparisons: tie on the 18-question temporal pilot; on MemoryBench
-20+20 our v7 (0.90) vs rag (0.50) is a different provider (RAG baseline), not
-Supermemory. A matched v7-vs-Supermemory run on the 20 dev + 20 reserved
-questions with the existing Supermemory database is feasible (DB covers conv-26
-and conv-30) and is the recommended next step (≈ $0.03 of reader/judge calls).
+self-hosted comparisons: tie on the 18-question temporal pilot; and on the
+matched 40-question MemoryBench set (20 dev + 20 reserved) there is no
+statistically detectable difference (Genesis 36/40 vs Supermemory 34/40;
+pooled discordant 3-1, sign p=0.625; reserved exactly 18/18 both). Genesis uses
+34–44% fewer reader tokens; Supermemory's search is much faster. The earlier
+20+20 v7-vs-rag comparison is a different provider (framework RAG baseline), not
+Supermemory.
