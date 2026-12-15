@@ -1,0 +1,3 @@
+# Independent Phase 6 mathematical checks
+
+This retrospective audit uses all 360 already-scored records in editcert.jsonl. Reconstruct seed draws, verify against every saved nominal score and non-null vertex range, then report exact decision-invariance counts per mode and edit count. No new task score or inference. Check an independent backward envelope against every vertex range for K=2, lengths 2 and 3, all binary votes, all 1/9 emission logs and every nonempty edit subset. Reject on any mismatch. Also test a fixed example of an asymmetric transition, segment-tree hypothetical edits, and preserve selected counterexamples found during source inspection. Budget one CPU minute, no external model.
