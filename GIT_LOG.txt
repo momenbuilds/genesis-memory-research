@@ -1,3 +1,28 @@
+8f23f5a Phase 7: complete LoCoMo temporal pilot, local Supermemory comparison, MemoryBench genesis provider, coding/identity analyses
+b75a06d Precommit identity uncertainty study, randomness digest and matching solver
+d6ebe48 Freeze seven temporal arms and conditional execution before QA
+4cef1c7 Persist all source turns and compile uncertain event times without questions
+19beeff Open Phase 7 and commit temporal QA pilot before viewing labels
+29b210f Avoid self-match of archive scanner expressions
+45d4959 Report negative interaction result, uncertainty, controlled execution and scope
+b1425e9 Record complete 432 paired results, route strata, intervals and execution controls
+fc2b38f Add route comparisons, offline analysis, explanation and audited export
+3ce3b62 Preserve quota interruption and freeze subject-level paid route recovery
+958553b Allow low-concurrency recovery of missing test arms only
+c944b79 Distinguish empty abstention contexts from marked-turn failures
+69ca417 Expose predeclared two-contrast correction and audit commands
+0cb5f5a Register separate label-only execution control on fresh inputs
+2df2169 Archive execution gap probe, proxy proof, controls and validation tooling
+107c6f7 Specify independent program execution probe on new revision logs
+8660854 Audit earlier question exposure, correct robust proof and register analysis
+7132fa7 Freeze triple and pair factors before paired QA evaluation
+8130161 Archive oracle and register independent finite-world checks
+c4ce89e Define local evidence factors and freeze matched ablation
+94b5e10 Isolate failed arms and back off on throttling
+e92f86e Lock matched CoT controls including adaptive and aggregation
+06c9300 Predefine QA-disjoint sample and isolate oracle diagnostics
+61fc2a5 Preserve inherited working tree including historical pilots before Phase 6
+439579f Refresh git log
 06dfb3b Phase 5: failure analysis, certificate integration, fresh split, dev+confirmatory results, math derivations, handoff
 31aa8c4 Add git log to package
 36074cd Add review package README
