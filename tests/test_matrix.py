@@ -50,6 +50,30 @@ class TestMatrix(unittest.TestCase):
                     Mdir = compose(log[lo:hi], 32)
                     self.assertEqual(Mseg, Mdir, (lo, hi))
 
+    def test_segment_tree_apply(self):
+        # matrix-vector apply must equal forward replay for every sub-range
+        for K in (2, 3):
+            log = [tuple((i * 7 + k) % 3 + 1 for k in range(K)) for i in range(6)]
+            st = SegmentTree(log, 32)
+            for lo in range(6):
+                for hi in range(lo + 1, 7):
+                    p = [1] * K
+                    for row in log[lo:hi]:
+                        p = transition([x * l for x, l in zip(p, row)], 32)
+                    self.assertEqual(st.apply(lo, hi, [1] * K), p, (K, lo, hi))
+
+    def test_step_matrix_is_diag_plus_rank1(self):
+        # M_i - a*diag(row) must be rank one (the outer product 1 row^T)
+        for K in (2, 3, 4):
+            row = tuple((i * 7) % 9 + 1 for i in range(K))
+            a = K * (32 - 1)
+            M = step_matrix(row, 32)
+            resid = [[M[i][j] - (a * row[i] if i == j else 0) for j in range(K)]
+                     for i in range(K)]
+            # every column j of resid equals row[j] (constant across rows)
+            for j in range(K):
+                self.assertEqual([resid[i][j] for i in range(K)], [row[j]] * K)
+
 
 if __name__ == '__main__':
     unittest.main()

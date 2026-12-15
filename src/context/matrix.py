@@ -45,6 +45,11 @@ def matmul(A, B):
             for i in range(K)]
 
 
+def matvec(A, v):
+    K = len(A)
+    return [sum(A[i][j] * v[j] for j in range(K)) for i in range(K)]
+
+
 def state_from_matrix(M):
     """w = M 1 (column sums)."""
     return [sum(row) for row in M]
@@ -97,3 +102,21 @@ class SegmentTree:
         if right is None:
             return left
         return matmul(right, left)
+
+    def apply(self, lo, hi, vec):
+        """Apply the product M_{hi-1}...M_{lo} to a vector (O(K^2 log t))."""
+        left_segs, right_segs = [], []
+        l, h = lo + self.size, hi + self.size
+        while l < h:
+            if l & 1:
+                left_segs.append(self.tree[l])
+                l += 1
+            if h & 1:
+                h -= 1
+                right_segs.append(self.tree[h])
+            l >>= 1
+            h >>= 1
+        v = list(vec)
+        for M in left_segs + right_segs[::-1]:
+            v = matvec(M, v)
+        return v
