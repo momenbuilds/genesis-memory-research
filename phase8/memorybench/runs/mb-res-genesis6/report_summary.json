@@ -1,0 +1,274 @@
+{
+ "provider": "genesis6",
+ "benchmark": "locomo",
+ "runId": "mb-res-genesis6",
+ "dataSourceRunId": "mb-res-genesis6",
+ "judge": "deepseek-v4.1-flash",
+ "answeringModel": "deepseek-v4.1-flash-1214-uncensored",
+ "timestamp": "2026-12-15T18:04:34.312Z",
+ "summary": {
+  "totalQuestions": 20,
+  "correctCount": 15,
+  "accuracy": 0.75,
+  "headline": {
+   "excludedTypes": [
+    "adversarial"
+   ],
+   "totalQuestions": 20,
+   "correctCount": 15,
+   "accuracy": 0.75
+  }
+ },
+ "latency": {
+  "ingest": {
+   "min": 83617,
+   "max": 83617,
+   "mean": 83617,
+   "median": 83617,
+   "p95": 83617,
+   "p99": 83617,
+   "stdDev": 0,
+   "count": 20
+  },
+  "indexing": {
+   "min": 0,
+   "max": 0,
+   "mean": 0,
+   "median": 0,
+   "p95": 0,
+   "p99": 0,
+   "stdDev": 0,
+   "count": 0
+  },
+  "search": {
+   "min": 852,
+   "max": 13062,
+   "mean": 2371,
+   "median": 1063,
+   "p95": 13062,
+   "p99": 13062,
+   "stdDev": 3046,
+   "count": 20
+  },
+  "answer": {
+   "min": 2246,
+   "max": 6200,
+   "mean": 3183,
+   "median": 2935,
+   "p95": 6200,
+   "p99": 6200,
+   "stdDev": 881,
+   "count": 20
+  },
+  "evaluate": {
+   "min": 1735,
+   "max": 21875,
+   "mean": 6223,
+   "median": 3176,
+   "p95": 21875,
+   "p99": 21875,
+   "stdDev": 6210,
+   "count": 20
+  },
+  "total": {
+   "min": 88945,
+   "max": 111457,
+   "mean": 95394,
+   "median": 91700,
+   "p95": 111457,
+   "p99": 111457,
+   "stdDev": 6943,
+   "count": 20
+  }
+ },
+ "tokens": {
+  "totalTokens": 41929,
+  "basePromptTokens": 9128,
+  "contextTokens": 32801,
+  "avgTokensPerQuestion": 2096,
+  "avgBasePromptTokens": 456,
+  "avgContextTokens": 1640
+ },
+ "memscore": "75% / 2371ms / 1640tok",
+ "memscoreComponents": {
+  "quality": 75,
+  "latencyMs": 2371,
+  "contextTokens": 1640
+ },
+ "retrieval": {
+  "hitAtK": 0.2,
+  "precisionAtK": 0.035,
+  "recallAtK": 0.2,
+  "f1AtK": 0.05792540792540792,
+  "mrr": 0.125,
+  "ndcg": 0.13708792013763715,
+  "k": 10
+ },
+ "byQuestionType": {
+  "temporal": {
+   "total": 13,
+   "correct": 12,
+   "accuracy": 0.9230769230769231,
+   "latency": {
+    "search": {
+     "min": 852,
+     "max": 13062,
+     "mean": 2718,
+     "median": 1052,
+     "p95": 13062,
+     "p99": 13062,
+     "stdDev": 3576,
+     "count": 13
+    },
+    "answer": {
+     "min": 2246,
+     "max": 6200,
+     "mean": 3189,
+     "median": 2935,
+     "p95": 6200,
+     "p99": 6200,
+     "stdDev": 988,
+     "count": 13
+    },
+    "total": {
+     "min": 88945,
+     "max": 111457,
+     "mean": 95030,
+     "median": 91512,
+     "p95": 111457,
+     "p99": 111457,
+     "stdDev": 7232,
+     "count": 13
+    }
+   },
+   "retrieval": {
+    "hitAtK": 0,
+    "precisionAtK": 0,
+    "recallAtK": 0,
+    "f1AtK": 0,
+    "mrr": 0,
+    "ndcg": 0,
+    "k": 10
+   }
+  },
+  "multi-hop": {
+   "total": 6,
+   "correct": 2,
+   "accuracy": 0.3333333333333333,
+   "latency": {
+    "search": {
+     "min": 1030,
+     "max": 5279,
+     "mean": 1857,
+     "median": 1242,
+     "p95": 5279,
+     "p99": 5279,
+     "stdDev": 1534,
+     "count": 6
+    },
+    "answer": {
+     "min": 2315,
+     "max": 4274,
+     "mean": 3249,
+     "median": 3498,
+     "p95": 4274,
+     "p99": 4274,
+     "stdDev": 654,
+     "count": 6
+    },
+    "total": {
+     "min": 89791,
+     "max": 105378,
+     "mean": 97121,
+     "median": 101763,
+     "p95": 105378,
+     "p99": 105378,
+     "stdDev": 6229,
+     "count": 6
+    }
+   },
+   "retrieval": {
+    "hitAtK": 0.5,
+    "precisionAtK": 0.10000000000000002,
+    "recallAtK": 0.5,
+    "f1AtK": 0.16278166278166276,
+    "mrr": 0.3333333333333333,
+    "ndcg": 0.35180477486354755,
+    "k": 10
+   }
+  },
+  "single-hop": {
+   "total": 1,
+   "correct": 1,
+   "accuracy": 1,
+   "latency": {
+    "search": {
+     "min": 944,
+     "max": 944,
+     "mean": 944,
+     "median": 944,
+     "p95": 944,
+     "p99": 944,
+     "stdDev": 0,
+     "count": 1
+    },
+    "answer": {
+     "min": 2706,
+     "max": 2706,
+     "mean": 2706,
+     "median": 2706,
+     "p95": 2706,
+     "p99": 2706,
+     "stdDev": 0,
+     "count": 1
+    },
+    "total": {
+     "min": 89756,
+     "max": 89756,
+     "mean": 89756,
+     "median": 89756,
+     "p95": 89756,
+     "p99": 89756,
+     "stdDev": 0,
+     "count": 1
+    }
+   },
+   "retrieval": {
+    "hitAtK": 1,
+    "precisionAtK": 0.1,
+    "recallAtK": 1,
+    "f1AtK": 0.18181818181818182,
+    "mrr": 0.5,
+    "ndcg": 0.6309297535714575,
+    "k": 10
+   }
+  }
+ },
+ "questionTypeRegistry": {
+  "multi-hop": {
+   "id": "multi-hop",
+   "alias": "multi",
+   "description": "Multi-hop: answer spread across sessions"
+  },
+  "temporal": {
+   "id": "temporal",
+   "alias": "temporal",
+   "description": "Temporal reasoning"
+  },
+  "open-domain": {
+   "id": "open-domain",
+   "alias": "open",
+   "description": "Open-domain: needs commonsense/world knowledge"
+  },
+  "single-hop": {
+   "id": "single-hop",
+   "alias": "single",
+   "description": "Single-hop fact recall"
+  },
+  "adversarial": {
+   "id": "adversarial",
+   "alias": "adversarial",
+   "description": "Adversarial: premise is false, answer is not in the conversation"
+  }
+ }
+}
