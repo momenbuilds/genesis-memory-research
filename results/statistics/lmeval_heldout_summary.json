@@ -1,0 +1,152 @@
+{
+ "full": {
+  "acc": 0.82,
+  "mean_prompt_tokens": 105041.26,
+  "mean_sessions": 47.36,
+  "gold_in_ctx_rate": 1.0,
+  "cost_usd": 0.0,
+  "by_type": {
+   "temporal": 0.7222222222222222,
+   "multi": 0.6666666666666666,
+   "ss-asst": 1.0,
+   "ss-pref": 1.0,
+   "k-update": 1.0,
+   "ss-user": 1.0
+  }
+ },
+ "bm25_5": {
+  "acc": 0.82,
+  "mean_prompt_tokens": 14653.5,
+  "mean_sessions": 5.0,
+  "gold_in_ctx_rate": 0.98,
+  "cost_usd": 0.0,
+  "by_type": {
+   "temporal": 0.7222222222222222,
+   "ss-asst": 1.0,
+   "multi": 0.75,
+   "ss-pref": 1.0,
+   "k-update": 0.8888888888888888,
+   "ss-user": 1.0
+  }
+ },
+ "dense_5": {
+  "acc": 0.8,
+  "mean_prompt_tokens": 13321.32,
+  "mean_sessions": 5.0,
+  "gold_in_ctx_rate": 0.92,
+  "cost_usd": 0.0,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.7222222222222222,
+   "multi": 0.8333333333333334,
+   "ss-pref": 0.75,
+   "k-update": 0.8888888888888888,
+   "ss-user": 0.5
+  }
+ },
+ "hybrid_3": {
+  "acc": 0.84,
+  "mean_prompt_tokens": 8852.62,
+  "mean_sessions": 3.0,
+  "gold_in_ctx_rate": 0.94,
+  "cost_usd": 0.00264375,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.8333333333333334,
+   "multi": 0.75,
+   "ss-pref": 0.75,
+   "k-update": 0.8888888888888888,
+   "ss-user": 1.0
+  }
+ },
+ "hybrid_5": {
+  "acc": 0.88,
+  "mean_prompt_tokens": 14548.08,
+  "mean_sessions": 5.0,
+  "gold_in_ctx_rate": 0.98,
+  "cost_usd": 0.0,
+  "by_type": {
+   "temporal": 0.8333333333333334,
+   "ss-asst": 1.0,
+   "multi": 0.8333333333333334,
+   "k-update": 1.0,
+   "ss-pref": 0.75,
+   "ss-user": 1.0
+  }
+ },
+ "hybrid_10": {
+  "acc": 0.9,
+  "mean_prompt_tokens": 27192.98,
+  "mean_sessions": 10.0,
+  "gold_in_ctx_rate": 1.0,
+  "cost_usd": 0.0,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.8333333333333334,
+   "multi": 0.8333333333333334,
+   "ss-pref": 1.0,
+   "k-update": 1.0,
+   "ss-user": 1.0
+  }
+ },
+ "temporal_5": {
+  "acc": 0.26,
+  "mean_prompt_tokens": 11087.66,
+  "mean_sessions": 5.0,
+  "gold_in_ctx_rate": 0.22,
+  "cost_usd": 0.0,
+  "by_type": {
+   "temporal": 0.2777777777777778,
+   "ss-asst": 0.2,
+   "multi": 0.25,
+   "ss-pref": 0.0,
+   "k-update": 0.3333333333333333,
+   "ss-user": 0.5
+  }
+ },
+ "genesis": {
+  "acc": 0.88,
+  "mean_prompt_tokens": 22047.12,
+  "mean_sessions": 8.0,
+  "gold_in_ctx_rate": 1.0,
+  "cost_usd": 0.0,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.8333333333333334,
+   "multi": 0.75,
+   "ss-pref": 1.0,
+   "k-update": 1.0,
+   "ss-user": 1.0
+  }
+ },
+ "adaptive": {
+  "acc": 0.82,
+  "mean_prompt_tokens": 18510.96,
+  "mean_sessions": 4.92,
+  "gold_in_ctx_rate": 0.98,
+  "cost_usd": 0.0,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.7777777777777778,
+   "multi": 0.75,
+   "ss-pref": 0.75,
+   "k-update": 0.8888888888888888,
+   "ss-user": 1.0
+  }
+ },
+ "confidence_adaptive": {
+  "acc": 0.74,
+  "mean_prompt_tokens": 9361.64,
+  "mean_sessions": 3.1,
+  "gold_in_ctx_rate": 0.96,
+  "cost_usd": 0.0,
+  "by_type": {
+   "ss-asst": 1.0,
+   "temporal": 0.6111111111111112,
+   "multi": 0.5833333333333334,
+   "ss-pref": 1.0,
+   "k-update": 0.8888888888888888,
+   "ss-user": 1.0
+  }
+ }
+}

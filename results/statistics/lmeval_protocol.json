@@ -1,0 +1,32 @@
+{
+ "split": "results/statistics/lmeval_split.json",
+ "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+ "longmemeval_repo_commit": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+ "reader_model": "deepseek-v4.1-flash-1214-uncensored:free (reasoning=none)",
+ "embed_model": "text-embedding-3-small",
+ "judge_model": "deepseek-v4.1-flash (reasoning=none, official prompt templates)",
+ "prompt": "official LongMemEval non-CoT generation template; sessions formatted with [date] headers",
+ "frozen_systems": [
+  "full",
+  "bm25_5",
+  "dense_5",
+  "hybrid_3",
+  "hybrid_5",
+  "hybrid_10",
+  "temporal_5",
+  "genesis",
+  "adaptive",
+  "confidence_adaptive"
+ ],
+ "dev_systems_seen": [
+  "full",
+  "bm25_5",
+  "dense_5",
+  "hybrid_5",
+  "temporal_5",
+  "genesis",
+  "adaptive",
+  "confidence_adaptive"
+ ],
+ "note": "held-out evaluated once on the frozen systems after dev inspection; no tuning on held-out"
+}
