@@ -48,11 +48,12 @@
  },
  "supermemory_local": {
   "n": 18,
-  "ok": 12,
-  "acc": 0.6666666666666666,
-  "mean_prompt_tokens": 1915.5555555555557,
-  "mean_search_ms": 121.38888888888889,
-  "mean_context_chars": 7996.222222222223
+  "ok": 18,
+  "acc": 1.0,
+  "mean_prompt_tokens": 842.5555555555555,
+  "mean_search_ms": 114.55555555555556,
+  "mean_context_chars": 3353.277777777778,
+  "note": "full memory-agent extraction completed (75/75 agents); intermediate partial-extraction run is kept in sm_qa_partial/ (12/18)"
  },
  "memorybench": {
   "genesis": {
@@ -82,5 +83,10 @@
   "matching_resolved": 22,
   "both_zero_wrong": true,
   "point_correct": 26
+ },
+ "supermemory_local_partial_extraction": {
+  "n": 18,
+  "ok": 12,
+  "acc": 0.6666666666666666
  }
 }

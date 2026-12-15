@@ -18,9 +18,12 @@ were preserved and committed here.)
    (official binary v0.0.9 darwin-x64, sha256 verified; local bge embeddings; LLM
    via Experiential Labs through an accounting proxy; telemetry off; lite
    licence, 10k docs). On the same 18 frozen questions with the same reader
-   prompt and judge: **Supermemory 12/18 (0.667)** vs turn 18/18, hybrid 17/18,
-   aggregate 17/18. (Self-hosted = user-supplied LLM, not the hosted platform's
-   proprietary extraction.)
+   prompt and judge, **after the background memory-agent extraction fully
+   drained (75/75 agents): Supermemory 18/18, tie with turn 18/18 and fallback
+   18/18** (hybrid/aggregate 17/18). An intermediate measurement taken while
+   extraction was still running gave 12/18 — document status "done" does NOT
+   mean the memory agent finished. (Self-hosted = user-supplied LLM, not the
+   hosted platform's proprietary extraction.)
 3. **Genesis integrated into official MemoryBench** (provider `genesis`, turn-level
    hybrid, same 0.5/0.5 fusion). Matched run (20 LoCoMo questions, same reader
    deepseek-v4.1-flash-1214-uncensored, same judge deepseek-v4.1-flash, same
@@ -95,20 +98,32 @@ execution layer adds nothing here. (No claim beyond 3 clusters.)
   extracted `memory` + source `chunk` results; top-10 rendered as context and
   answered with the **same** reader prompt + judge as the pilot.
 
+**Confound found and corrected.** `list/documents` shows status `done` as soon
+as a document is ingested, while its background memory agent keeps running
+(one memory agent per document, ~15–90 s, several LLM calls). An intermediate
+Supermemory run (12/18, 1,916 reader tokens) was taken mid-extraction and is
+kept in `phase7/sm_qa_partial/` for traceability. After all agents drained
+(75 started, 75 completed, 0 failed; memory count 1,194) the arm was re-run on
+the identical 18 questions (new prompt texts → new cache entries; ~$0.002):
+
 | arm (same 18 questions) | correct | acc | mean reader pt |
 |---|---|---|---|
-| turn / fallback | 18/18 | 1.000 | 893 / 861 |
+| turn | 18/18 | 1.000 | 893 |
+| fallback | 18/18 | 1.000 | 861 |
+| **Supermemory self-hosted (full extraction)** | **18/18** | **1.000** | **843** |
 | hybrid / aggregate | 17/18 | 0.944 | 6,627 / 4,008 |
-| **Supermemory self-hosted** | **12/18** | **0.667** | 1,916 |
-| python | 14/18 | 0.778 | 0 |
 | point | 15/18 | 0.833 | 273 |
+| python | 14/18 | 0.778 | 0 |
+| conditional | 6/18 | 0.333 | 273 |
 
-Paired: Supermemory − turn = −6/18, − hybrid = −5/18, − aggregate = −5/18.
-Search latency mean 121 ms; context mean ~8.0k chars. Per conversation
-3/6, 4/6, 5/6. Caveats: self-hosted uses our LLM (not the platform's
-proprietary extraction models); one reader prompt/judge; 3 clusters only; the
-engine's retrieval got the gold content often but the answers were wrong more
-often (temporal/aggregation), consistent with the Phase-5 failure analysis.
+Supermemory full-extraction: search latency mean 121 ms, context 3,353 chars
+per question (extracted memories are compact), reader 843 tokens. So on the
+frozen 18-question temporal pilot, turn-level hybrid, fallback, and the
+self-hosted Supermemory engine are tied at 18/18; Supermemory uses slightly
+fewer reader tokens because its extracted memories are shorter than 20 raw
+turns. Caveats: self-hosted uses our LLM (not the platform's proprietary
+extraction models); one reader prompt/judge; 3 clusters only; extraction cost
+is substantial and background-asynchronous (must wait for memory agents).
 
 ## 4. Genesis in MemoryBench (official framework)
 
@@ -177,10 +192,12 @@ Delayed obsolete replays: 96 in both (its own failure-mode control).
 | Codex Phase-6 end (reported) | 1.5326 |
 | after Codex P7 index (70 calls, $0.032) | 1.5649 |
 | after pilot QA (18 q, 7 arms) | 1.6227 |
-| after Supermemory pilot comparison (install tests + 70 docs extraction + 18 answers) | 2.4521 |
-| after MemoryBench runs (genesis 20 + rag 20 + 1-q test) | **3.2286** |
+| after Supermemory pilot comparison (partial-extraction 18 answers) | 2.4521 |
+| after MemoryBench runs (genesis 20 + rag 20 + 1-q test) | 3.2286 |
+| after Supermemory background memory agents drained + full-store re-run | **3.9847** |
 
-Remaining ≈ **$1.77**. All calls via Experiential Labs only. The free model's
+Remaining ≈ **$1.02**. The background Supermemory memory agents spent ≈$1.3
+after the first QA pass; this is part of the local-engine ingestion cost. All calls via Experiential Labs only. The free model's
 daily quota was exhausted (documented); paid `deepseek-v4.1-flash-1214-uncensored`
 ($0.225/M in, $0.90/M out) used for Supermemory extraction and Phase-7 readers.
 No additional provider, no credential in the repo (key read from env /
@@ -189,8 +206,9 @@ generated local Supermemory key from log, never written to git).
 ## 8. Supported vs unsupported
 
 **Supported (this phase):** pilot arm accuracies and token counts; the
-SuperMemory self-hosted installation + matched 18-question comparison (12/18 vs
-18/18 turn); MemoryBench genesis 14/20 vs rag 10/20 on 20 LoCoMo questions;
+SuperMemory self-hosted installation + matched 18-question comparison (18/18
+full-extraction, tie with turn; 12/18 mid-extraction documented as a
+confound); MemoryBench genesis 14/20 vs rag 10/20 on 20 LoCoMo questions;
 coding primary-outcome tie; identity dev numbers; budget ledger.
 **Unsupported / blocked:** any claim about the hosted Supermemory platform or
 `--preset published`; a held-out identity result (seed missing); statistical
