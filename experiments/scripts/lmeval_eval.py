@@ -83,12 +83,13 @@ def judge(qtype, q, ans, resp, abstention):
 
 
 if __name__ == "__main__":
+    import os, threading
+    from concurrent.futures import ThreadPoolExecutor
     split = sys.argv[1] if len(sys.argv) > 1 else "dev"
     hyp_path = f"results/raw/lmeval_{split}.jsonl"
     data = json.load(open(ROOT))
     by_qid = {q["question_id"]: q for q in data}
     rows = [json.loads(l) for l in open(hyp_path)]
-    # optional: evaluate only one system
     only = sys.argv[2] if len(sys.argv) > 2 else None
     out_path = f"results/raw/lmeval_{split}_eval.jsonl"
     done = set()
@@ -98,14 +99,11 @@ if __name__ == "__main__":
                 r = json.loads(l); done.add((r["question_id"], r["system"]))
             except Exception:
                 pass
+    todo = [r for r in rows if (not only or r["system"] == only)
+            and (r["question_id"], r["system"]) not in done]
+    lock = threading.Lock()
     f = open(out_path, "a")
-    acc = defaultdict(lambda: defaultdict(list))
-    for r in rows:
-        if only and r["system"] != only:
-            continue
-        key = (r["question_id"], r["system"])
-        if key in done:
-            continue
+    def work(r):
         qd = by_qid[r["question_id"]]
         abstention = "_abs" in r["question_id"]
         label, meta = judge(qd["question_type"], qd["question"], qd["answer"],
@@ -113,11 +111,15 @@ if __name__ == "__main__":
         rec = {"question_id": r["question_id"], "question_type": r["question_type"],
                "system": r["system"], "label": label,
                "judge": JUDGE, "judge_cost": meta.get("cost_usd")}
-        print(json.dumps(rec), flush=True)
-        f.write(json.dumps(rec) + "\n"); f.flush()
+        with lock:
+            print(json.dumps(rec), flush=True)
+            f.write(json.dumps(rec) + "\n"); f.flush()
+    workers = int(os.environ.get("WORKERS", "4"))
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        list(ex.map(work, todo))
     f.close()
-    # aggregate over the full out file
     allrows = [json.loads(l) for l in open(out_path)]
+    acc = defaultdict(lambda: defaultdict(list))
     for r in allrows:
         if only and r["system"] != only:
             continue
