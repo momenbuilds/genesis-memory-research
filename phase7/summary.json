@@ -1,0 +1,86 @@
+{
+ "pilot": {
+  "n": 18,
+  "arms": {
+   "hybrid": {
+    "ok": 17,
+    "acc": 0.9444444444444444,
+    "mean_prompt_tokens": 6626.555555555556,
+    "mean_support_hits": 0.9444444444444444
+   },
+   "turn": {
+    "ok": 18,
+    "acc": 1.0,
+    "mean_prompt_tokens": 892.7777777777778,
+    "mean_support_hits": 0.7777777777777778
+   },
+   "aggregate": {
+    "ok": 17,
+    "acc": 0.9444444444444444,
+    "mean_prompt_tokens": 4008.4444444444443,
+    "mean_support_hits": 0.8888888888888888
+   },
+   "python": {
+    "ok": 14,
+    "acc": 0.7777777777777778,
+    "mean_prompt_tokens": 0.0,
+    "mean_support_hits": 0.7222222222222222
+   },
+   "point": {
+    "ok": 15,
+    "acc": 0.8333333333333334,
+    "mean_prompt_tokens": 272.8333333333333,
+    "mean_support_hits": 0.7222222222222222
+   },
+   "conditional": {
+    "ok": 6,
+    "acc": 0.3333333333333333,
+    "mean_prompt_tokens": 272.8333333333333,
+    "mean_support_hits": 0.7777777777777778
+   },
+   "fallback": {
+    "ok": 18,
+    "acc": 1.0,
+    "mean_prompt_tokens": 860.9444444444445,
+    "mean_support_hits": 0.7777777777777778
+   }
+  }
+ },
+ "supermemory_local": {
+  "n": 18,
+  "ok": 12,
+  "acc": 0.6666666666666666,
+  "mean_prompt_tokens": 1915.5555555555557,
+  "mean_search_ms": 121.38888888888889,
+  "mean_context_chars": 7996.222222222223
+ },
+ "memorybench": {
+  "genesis": {
+   "acc": 0.7,
+   "correct": 14,
+   "n": 20,
+   "memscore": "70% / 2814ms / 6366tok",
+   "hitAt10": 0.9
+  },
+  "rag": {
+   "acc": 0.5,
+   "correct": 10,
+   "n": 20,
+   "memscore": "50% / 2935ms / 5435tok",
+   "hitAt10": 0.9
+  }
+ },
+ "coding": {
+  "exec_completion": 0.9362,
+  "file_completion": 0.9362,
+  "n_worlds": 32,
+  "n_tasks_per_world": 48
+ },
+ "identity_dev": {
+  "n": 30,
+  "interval_resolved": 12,
+  "matching_resolved": 22,
+  "both_zero_wrong": true,
+  "point_correct": 26
+ }
+}
