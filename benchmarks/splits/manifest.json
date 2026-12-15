@@ -1,0 +1,1 @@
+{"dev":{"seeds":[10,25],"inclusive":true,"steps":192,"bits":4},"test":{"seeds":[5000,5127],"inclusive":true,"steps":256,"bits":6},"external":"MovieLens 100K all eligible users, no fitting","revision":"stream-v1"}

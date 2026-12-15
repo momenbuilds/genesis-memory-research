@@ -1,3 +1,4 @@
 # Research log
 1. Began in an empty directory. Use local Git for sequence and source traceability. No remote publication. A/C/E independently investigating sources, products and benchmarks.
 2. Switching and memory utility have prior art. Compare six mechanisms in a cheap controlled stream before selecting one. Include a warm filter that can make a cold replay saving irrelevant.
+3. Screen stored in results/raw/screen.jsonl. On drift F ties C32, mean 9.63 logical emissions vs 95.5. W32 slightly higher task accuracy. On XOR, B wins decisively. Keep C32 as the reference for a fidelity study, no general skill claim. F v1 checks signs after the iterator fetches a row. Logical counts understate object fetches by up to one. Preserve v1, add v2 to move the check before indexing and before multiplying by a positive likelihood. Test v1 as a logical ablation only.
