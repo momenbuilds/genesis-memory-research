@@ -1,0 +1,1 @@
+Keep immutable protocols before runs. Append decisions and failures. Use fresh run names. Never tune on held-out data. Record code revision and data provenance. Only public data, local computation and free access. Keep caches, downloaded data and credentials outside the archive. Separate claims about replay fidelity, task success and language models.
