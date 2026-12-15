@@ -60,13 +60,22 @@ def reader():
     episodes=defaultdict(dict)
     for r in load('reader'):
         assert r['correct']==int(r['raw'].strip()==str(r['label']))
+        assert 9000<=r['seed']<9064
+        assert r['condition'] in ('none','all','last8','suffix','sample')
+        assert r['condition'] not in episodes[r['seed']]
+        assert r['valid']==int(r['raw'].strip() in ('0','1'))
         episodes[r['seed']][r['condition']]=r
+    assert sorted(episodes)==list(range(9000,9000+len(episodes)))
+    assert len({r['digest'] for e in episodes.values() for r in e.values()})==1
+    for e in episodes.values():
+        assert len({(r['label'],r['filter'],r['n']) for r in e.values()})==1
     done=[e for e in episodes.values() if len(e)==5]
-    out=dict(complete=len(done),partial=len(episodes)-len(done))
+    out=dict(complete=len(done),partial=len(episodes)-len(done),unattempted=64-len(episodes))
     rng=random.Random(291)
     for k in ('all','suffix','last8','sample','none'):
         diffs=[e[k]['correct']-e['all']['correct'] for e in done]
         out[k]={v:mean(e[k][v] for e in done) for v in ('input','output','correct','valid','chars','ns')}
+        out[k]['predictions']=dict(Counter(e[k]['raw'].strip() for e in done))
         out[k]['changed']=sum(e[k]['raw'].strip()!=e['all']['raw'].strip() for e in done)
         out[k]['delta_ci']=ci([mean(rng.choices(diffs,k=len(done))) for _ in range(4000)])
     out['filter']=mean(int(e['all']['filter']==e['all']['label']) for e in done)
