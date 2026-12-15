@@ -1,0 +1,91 @@
+\section*{Phase 4: corrected complexity and adaptive transitions}
+\subsection*{A. The step matrix is diagonal plus rank one}
+Let $a=K(r-1)$ and $D_i=\operatorname{diag}(d_i)$ with $d_i$ the $i$-th emission
+row. The one-step operator is
+\[
+  T D_i = a D_i + \mathbf 1 d_i^\top,\qquad T=(1-1/r)I+\tfrac{1}{Kr}\mathbf 1\mathbf 1^\top .
+\]
+Indeed $T D_i=(1-1/r)D_i+\tfrac1{Kr}\mathbf 1(\mathbf 1^\top D_i)
+=\tfrac1{Kr}\big(aD_i+\mathbf 1 d_i^\top\big)$; the common scale is irrelevant
+to signs. The off-diagonal residual satisfies
+$\operatorname{rank}(M_i-a\operatorname{diag}(d_i))=1$. Verified in
+\texttt{tests/test\_matrix.py}.
+
+\subsection*{B. The rank-one structure does not survive composition}
+Write $M^{(i)}=M_i\cdots M_1$. Using $M_i=aD_i+\mathbf 1 d_i^\top$,
+\[
+  M^{(i)} = a\,D_i M^{(i-1)} + d_i\big(\mathbf 1^\top M^{(i-1)}\big).
+\]
+The first term scales rows of $M^{(i-1)}$ (rank unchanged); the second adds a
+rank-one matrix. Hence $M^{(i)}$ is ``diagonal plus rank $\le i$'' and becomes a
+full-rank dense $K\times K$ matrix once $i\ge K$ (generically). The special
+structure is therefore exploitable for single steps, not after composition.
+Materials and verification: \texttt{src/context/matrix.py}; rank vs $t$
+measured dense from $t=1$ because the diagonal part alone is full rank.
+
+\subsection*{C. Complexity (corrected)}
+Let $K$ coordinates, $t$ events, $q$ queries/edits.
+\begin{center}
+\begin{tabular}{lccc}
+operation & replay & recurrence & segment tree\\ \hline
+step applied to a vector & $O(K)$ & $O(K)$ & --\\
+full forward state $w_t$ & $O(Kt)$ & $O(Kt)$ & --\\
+materialise $M^{(t)}$ sequentially & -- & $O(K^2t)$ & --\\
+build tree (dense nodes) & -- & -- & $O(K^3t)$ time, $O(K^2t)$ space\\
+sub-range matrix--vector & $O(Kt)$ & -- & $O(K^2\log t)$\\
+sub-range full matrix & $O(K^2t)$ & -- & $O(K^3\log t)$\\
+single edit + query ($w$) & $O(Kt)$ & $O(K^2t)$ & $O(K^3\log t)$
+\end{tabular}
+\end{center}
+The sequential $O(K^2t)$ materialisation uses
+$M^{(i)}=aD_iM^{(i-1)}+d_i(\mathbf 1^\top M^{(i-1)})$ rather than a generic
+$O(K^3)$ matmul. The segment tree stores \emph{dense} node matrices and pays
+$O(K^3)$ per product. Break-even: a matrix--vector sub-range query beats replay
+when $K^2\log t<Kt$, i.e.\ $t>K\log t$; a single edit+query beats replay when
+$t>K^2\log t$; amortising the tree over $q$ queries requires
+$q\gtrsim Kt/\log t$. For $K=12$ the per-query crossover is at large $t$ (empirically
+$0.45$\,ms vs $167$\,ms replay at $t=4096$, but build $O(K^3t)$ dominates for a
+single query). The earlier claim ``$O(K^2\log t)$ edit reconstruction'' in
+PHASE\_3\_HANDOFF must be read as \emph{matrix--vector application on a prebuilt
+tree}; it is not free.
+
+\subsection*{D. Adaptive transitions preserve the certificate}
+Let $\{T_i\}_{i\le t}$ be \emph{any} nonnegative $K\times K$ matrices and
+$\{D_i\}$ positive diagonal matrices, and initial $p_0=\mathbf 1$. The decision
+score is
+\[
+  s = d^\top T_t D_t T_{t-1}D_{t-1}\cdots T_1D_1 p_0,\quad d=2x-\mathbf 1 .
+\]
+Backward scan: set $b\leftarrow d$; for $i=t,t-1,\dots,1$: (i) $b\leftarrow T_i^\top b$;
+(ii) if $\min_j b_j\ge0$ return $1$; if $\max_j b_j<0$ return $0$;
+(iii) $b\leftarrow D_i b$. At exhaustion return $\mathbf 1\{\sum_jb_j\ge0\}$.
+\emph{Proposition.} For every nonnegative $T_i$ and positive $D_i$ this returns
+$\mathbf 1\{s\ge0\}$.
+\emph{Proof.} By associativity,
+$s = d^\top T_t\cdots T_{i+1}\,(T_i^\top b)^\top$ waiting; more precisely at the
+point of test (ii), the unread part is $b^\top D_i T_{i-1}\cdots D_1 p_0$. If
+$b\ge0$ componentwise then $D_i b\ge0$ and every subsequent factor is
+nonnegative, so the remaining scalar is $\ge0$ whichever values the unread
+positive diagonals take. If $b<0$ componentwise, $D_i b<0$ and nonnegativity of
+the remaining operators forces the scalar $<0$. Otherwise multiply by $D_i$ and
+continue; the expression is preserved. At exhaustion $p_0=\mathbf1$ reduces the
+test to the sign of $\sum_j b_j$. ($\square$)
+This is the same induction as Proposition~1 of the original manuscript, with
+``$T=\text{const}$'' replaced by arbitrary nonnegative $T_i$.
+
+\paragraph{Time-aware transition.} With event times $\tau_i$ and gaps
+$\Delta_i=\tau_i-\tau_{i-1}$, model hidden-state changes as a Poisson process of
+rate $\lambda$: $\alpha_i=1-e^{-\lambda\Delta_i}$ and
+\[
+  T_i=(1-\alpha_i)I+\alpha_i\,\tfrac1K\mathbf 1\mathbf 1^\top,\qquad \alpha_i\in[0,1].
+\]
+$T_i$ is nonnegative, so the proposition applies and the certificate is exact.
+A contradiction flag (new evidence disagrees with the current leader) or source
+reliability can likewise enter $\alpha_i$. Fixed share is the special case
+$\alpha_i\equiv 1/r$.
+
+\subsection*{E. What remains unproved}
+No end-to-end guarantee links the filter certificate to a free-text LM answer;
+retrieval error, evidence-extraction error, missing hypotheses and generation
+error are separate (see PHASE\_4\_HANDOFF §6). The certificate is a statement
+about a fixed numerical decision function only.
