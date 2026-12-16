@@ -1,0 +1,98 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\title{Project Genesis --- Coverage-Oriented Retrieval:\\ a note for Phase 13}
+\author{Phase 13}
+\begin{document}
+\maketitle
+
+\section{Why top-$k$ ranking is the wrong objective for list questions}
+
+Let a question $q$ have a finite set of \emph{evidence atoms} $E(q)$: the
+distinct turns (or facts) that a correct answer must consult.  A retriever
+returns a set $S$ of turns under a budget $B$ (characters or tokens).  For a
+list question, all atoms are required; for a single-fact question, one atom
+suffices.
+
+\begin{definition}[Coverage]
+$C(S)=\sum_{a\in E(q)} w_a\,\mathbf 1[a\in S]$, with $w_a\ge 0$; the
+\emph{full-coverage event} is $E(q)\subseteq S$.
+\end{definition}
+
+Ranking by query--turn similarity maximises the expected similarity of the
+returned turns, not $C(S)$.  The two objectives coincide only when each
+evidence atom occupies a distinct top rank, which fails whenever one answer
+item is spread over several sessions or shares few surface terms with the
+question.
+
+\begin{proposition}[Greedy coverage guarantee]
+$C$ is monotone and submodular.  Under a cardinality or knapsack budget, the
+greedy selection that repeatedly adds the turn with the largest marginal
+coverage satisfies
+\[
+C(S_{\text{greedy}})\ \ge\ \Bigl(1-\frac1e\Bigr)\,C(S^\star),
+\]
+and no polynomial-time algorithm can do better in general unless
+$\mathrm P=\mathrm{NP}$.
+\end{proposition}
+\begin{proof}[Sketch]
+Monotonicity and diminishing returns are immediate from the indicator
+definition.  The $(1-1/e)$ bound is the classical Nemhauser--Wolsey--Fisher
+result; the inapproximability is the standard max-coverage reduction.
+\end{proof}
+
+\begin{proposition}[Full-coverage decay]
+If, under an i.i.d.\ top-$k$ retriever, each atom is covered independently
+with probability $p$, then
+\[
+\Pr[E(q)\subseteq S]=p^{|E(q)|},
+\qquad
+\mathbb E[\text{draws to cover }E(q)]=|E(q)|\,H_{|E(q)|}.
+\]
+Thus for a list of $m=5$ atoms and per-atom recall $p=0.8$, full coverage is
+only $0.33$; the coupon-collector term shows that enumerating all items needs
+roughly $m\log m$ independent draws, not $m$.
+\end{proposition}
+
+\paragraph{Consequence.}
+A retriever evaluated by hit@$k$ (at least one evidence turn) can look strong
+while failing list questions systematically.  Phase 13's frozen protocol
+shows exactly this: of 34 v7 errors, 12 are list/count questions, and in all
+12 the retrieved context contains only a strict subset of the gold items
+(average 1.7 of 3.4).  Hit@$k$ on those same questions is not the relevant
+statistic; coverage is.
+
+\section{A coverage-complete selection rule}
+
+For a query with entity terms $T(q)$ (persons, places, objects), select
+\[
+S \;=\; \underbrace{\operatorname{top}\text{-}k}_{\text{relevance}}\;\cup\;
+\underbrace{\bigcup_{r\in \operatorname{top}\text{-}k}\ \text{window}_{\pm2}(r)}_{\text{local context}}\;\cup\;
+\underbrace{\operatorname{BM25}(T(q))}_{\text{lexical sweep}},
+\]
+deduplicated and truncated by marginal coverage under $B$.  The first term
+preserves precision, the second recovers adjacent turns that carry the rest of
+an enumeration, and the third recovers atoms that share an entity but not the
+question's wording.  Greedy truncation inherits the
+$(1-1/e)$ guarantee above.
+
+\paragraph{Testable prediction.}
+On the development conversation (conv-41, disjoint from the frozen six), a
+coverage retriever with a fixed character budget should raise full-coverage
+rate on list questions without lowering single-fact accuracy, at a context
+cost below the RAG baseline's $\approx 9{,}000$ tokens.
+
+\section{Date-granularity corollary}
+
+If the gold answer is an interval $I$ at granularity $g$ (day, week, month),
+a prediction $\hat I$ is correct only if $\hat I\subseteq I$ (or the judge's
+explicit off-by-one allowance).  A coarse answer (month when week is asked)
+is not a rounding error; it is a set mismatch.  This predicts that temporal
+errors cluster at the coarsest granularity, which Phase 13 observes: most
+temporal misses are one week or one month early/late relative to the memory's
+own date prefix.
+
+\end{document}

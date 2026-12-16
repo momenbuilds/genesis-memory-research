@@ -1,9 +1,31 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Cairo)
+# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 13 resume)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
 
 ## Current milestone
+
+**Phase 13 in progress on branch `deepseek-phase13` (from Phase 12).**
+Frozen six-conversation evaluation complete: v7 86/120 (71.7%), compact
+hybrid 80/120 (66.7%); RAG batch in progress.  Read
+`phase13/PHASE_13_HANDOFF.md` and `phase13/PHASE13_FAILURE_ANALYSIS.md` first.
+
+### Phase 13 so far
+- Verified accounting: ledger 5.5966 at resume (+0.1298 historical = 5.7264);
+  guard 19.44; absolute cap 19.6995. RAG conv-44/47 deltas logged.
+- Failure audit (no paid calls): dominant mechanism is incomplete evidence
+  coverage on list/count questions (12/34 errors; all had strict-subset gold
+  items in context), then temporal granularity (9), entity/commonsense (8),
+  true retrieval misses (5).
+- Development partition created: conv-41, 60 precommitted questions
+  (`phase13/dev_protocol.json`), disjoint from frozen six.
+- Candidate arms: `genesis8` (rewritten reader prompt) and `genesis9`
+  (coverage retrieval: hybrid + ±2-turn windows + lexical sweep). Offline
+  simulation on conv-41: full-gold@30 37/60 → 40/60, @60 → 43/60.
+- Coverage mathematics written and compiled (`phase13/COVERAGE_MATH.tex`).
+- OpenCode context configured 128k + auto-compaction (restart pending).
+
+## Prior milestone
 
 **Phase 12 (independent verification, local embeddings, matched baseline,
 final consolidation) complete.** Branch `deepseek-phase12` from Phase 11.
@@ -75,25 +97,27 @@ CPU ONNX bge-base/bge-small/E5-small on the Intel i9:
 
 | item | USD |
 |---|---|
-| ledger now | **4.5697** |
+| ledger now (live) | **see cache; 5.8264 after conv-47 RAG** |
 | historical unlogged estimate | +0.1298 |
-| reconciled estimate | **4.6995** |
-| remaining to $5 | **≈0.3005** |
-| remaining under ledger guard 4.70 | **≈0.1303** |
+| reconciled estimate | ledger + 0.1298 |
+| absolute cap | **19.6995** |
+| ledger guard | **19.44** |
 
-Phase-12 spend: 0.1646 (two conv-42 baselines + tiny attempts; local embeddings
-free). **No further paid work under the guard.** Details:
-`phase12/ledger_phase12.json`.
+Phase-13 spend so far ≈1.26 (frozen 2×6 + RAG batch), all cached; no paid
+request is repeated. Details: `phase13/PHASE_13_HANDOFF.md`.
 
 ## Remaining
 
-- No required paid work. Optional if a new budget is authorised: the frozen
-  multi-conversation protocol, or a local-embedding reader-accuracy comparison.
-- Do not run a 2-conversation pilot and call it generalisation; do not exceed
-  ledger 4.70.
+- Finish RAG conv-48/49/50, analyze paired v7 vs RAG.
+- Run dev arms (v7/8/9) on conv-41; then Supermemory-existing on conv-41.
+- Local embedding validation on conv-41 (offline) and manuscript update.
+- One frozen confirmation run only after development; no tuning on frozen six.
+- Do not exceed ledger guard 19.44.
 
 ## Pointers
 
+`phase13/PHASE_13_HANDOFF.md` · `phase13/PHASE13_FAILURE_ANALYSIS.md` ·
+`phase13/dev_protocol.json` · `phase13/COVERAGE_MATH.tex` · `phase13/paper/` ·
 `PHASE_12_HANDOFF.md` · `phase12/CLAIMS_REGISTER.md` ·
 `phase12/FINAL_MANUSCRIPT_OUTLINE.md` · `phase12/CONV42_BASELINES.md` ·
 `phase12/LOCAL_EMBEDDING.md` · `phase12/MULTI_CONVERSATION_PROTOCOL.md` ·
