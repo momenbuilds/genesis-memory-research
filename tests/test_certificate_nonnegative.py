@@ -87,3 +87,59 @@ class TestNonnegativeCertificate(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestInitialState(unittest.TestCase):
+    def test_reproduced_nonuniform_counterexample(self):
+        # P0.1 from the independent review: the old code summed b at exhaustion.
+        log = [(1, 1)]
+        votes = (0, 1)
+        transitions = [[[1, 0], [0, 1]]]
+        initial = [2, 1]
+        self.assertEqual(forward_transitions(log, votes, transitions, initial), 0)
+        self.assertEqual(decide_transitions(log, votes, transitions, initial), (0, 1))
+        self.assertEqual(backward_transitions(log, votes, transitions, initial), (0, 1))
+
+    def test_empty_history_nonuniform(self):
+        for votes in itertools.product((0, 1), repeat=2):
+            for initial in ([1, 0], [0, 1], [2, 1], [1, 3], [0, 0], [5, 2]):
+                want = forward_transitions([], votes, [], initial)
+                got = decide_transitions([], votes, [], initial)
+                self.assertEqual(got, (want, 0), (votes, initial))
+
+    def test_exhaustive_nonuniform_initial_positive_columns(self):
+        for K in (2, 3):
+            alphabet = list(itertools.product((1, 3), repeat=K))
+            initials = [tuple(x) for x in itertools.product((0, 1, 2), repeat=K)
+                        if any(x)]
+            for t in range(0, 4):
+                for log in itertools.product(alphabet, repeat=t):
+                    for votes in itertools.product((0, 1), repeat=K):
+                        for initial in initials:
+                            # identity transitions have positive columns
+                            transitions = [[[1 if i == j else 0 for j in range(K)]
+                                            for i in range(K)] for _ in range(t)]
+                            got = decide_transitions(log, votes, transitions, initial)
+                            want = forward_transitions(log, votes, transitions, initial)
+                            self.assertEqual(got[0], want, (K, t, log, votes, initial))
+                            self.assertLessEqual(got[1], t)
+
+    def test_randomized_positive_transitions_nonuniform_initial(self):
+        rng = random.Random(21)
+        for K in (2, 3):
+            for t in range(0, 6):
+                for _ in range(60):
+                    transitions = []
+                    for _ in range(t):
+                        T = [[rng.randrange(3) for _ in range(K)] for _ in range(K)]
+                        for j in range(K):
+                            T[rng.randrange(K)][j] = 1
+                        transitions.append(T)
+                    log = [tuple(rng.randrange(1, 10) for _ in range(K)) for _ in range(t)]
+                    votes = tuple(rng.randrange(2) for _ in range(K))
+                    initial = [rng.randrange(0, 4) for _ in range(K)]
+                    if not any(initial):
+                        initial[rng.randrange(K)] = 1
+                    got = decide_transitions(log, votes, transitions, initial)
+                    want = forward_transitions(log, votes, transitions, initial)
+                    self.assertEqual(got[0], want, (K, t, log, votes, initial))

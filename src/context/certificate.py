@@ -45,8 +45,16 @@ def forward_transitions(log, votes, transitions, initial=None):
     return int(s >= 0)
 
 
-def backward_transitions(log, votes, transitions):
-    """Unchecked backward scan; used to exhibit the zero-state failure."""
+def backward_transitions(log, votes, transitions, initial=None):
+    """Unchecked backward scan; used to exhibit the zero-state failure.
+
+    The exhaustion test is b^T p_0, not sum(b): a nonuniform initial state
+    changes the score.  Early sign exits remain independent of p_0 when p_0 is
+    nonnegative.
+    """
+    init = [1] * len(votes) if initial is None else list(initial)
+    if any(x < 0 for x in init):
+        raise ValueError("initial state must be nonnegative")
     b = [2 * v - 1 for v in votes]
     used = 0
     for i in range(len(log) - 1, -1, -1):
@@ -57,7 +65,7 @@ def backward_transitions(log, votes, transitions):
             return 0, used
         b = [b[j] * log[i][j] for j in range(len(b))]
         used += 1
-    return int(sum(b) >= 0), used
+    return int(sum(b[j] * init[j] for j in range(len(b))) >= 0), used
 
 
 def decide_transitions(log, votes, transitions, initial=None, safe=True):
@@ -72,8 +80,10 @@ def decide_transitions(log, votes, transitions, initial=None, safe=True):
         raise ValueError("log and transitions must have the same length")
     if safe:
         init = [1] * len(votes) if initial is None else list(initial)
+        if any(x < 0 for x in init):
+            raise ValueError("initial state must be nonnegative")
         if not any(x > 0 for x in init):
             return forward_transitions(log, votes, transitions, initial), len(log)
         if not all(positive_columns(T) for T in transitions):
             return forward_transitions(log, votes, transitions, initial), len(log)
-    return backward_transitions(log, votes, transitions)
+    return backward_transitions(log, votes, transitions, initial)

@@ -1,38 +1,39 @@
-# Project Genesis — review package (Phase 11)
+# Project Genesis — review package (Phase 12)
 
 This archive contains the research workspace (source, tests, raw results,
-derivations, handoffs). No credentials are stored.
+derivations, handoffs, compiled PDFs). No credentials are stored.
 
 ## Read these first
-1. `PHASE_11_HANDOFF.md` — correctness audit, latency/index study, independent
-   conversation split, reproducibility, budget and honest limits.
-2. `PHASE_11_ERRATA.md` — authoritative corrections (Fano, zero-state
-   certificate, matrix recurrence, coding, sufficiency, extrema, novelty).
+1. `PHASE_12_HANDOFF.md` — P0 correctness, local embeddings, conv-42 baselines,
+   multi-conversation protocol, budget, honest limits.
+2. `PHASE_12_ERRATA.md` — initial-state bug, coding/entropy, future usefulness,
+   bit complexity, envelope scope.
 3. `PROJECT_STATE.md` — compact resume state.
-4. `FINAL_ARCHITECTURE.md`, `COMPETITIVE_COMPARISON.md`,
-   `PHASE_10_HANDOFF.md` — v7 architecture and matched Supermemory result.
-5. `MATHEMATICAL_CONTRIBUTIONS.tex`, `VERIFIED_PROOFS.tex`,
-   `MEMORY_FORMATION_MATHEMATICS.tex` — corrected mathematics.
-6. `phase11/INDEPENDENT_SPLIT.md`, `phase11/LATENCY.md`,
-   `phase11/FAILURES_CONV30.md` — Phase-11 evidence.
+4. `phase12/CLAIMS_REGISTER.md` — every claim with status and evidence link.
+5. `phase12/FINAL_MANUSCRIPT_OUTLINE.md` — final outline.
+6. `phase12/CONV42_BASELINES.md`, `phase12/LOCAL_EMBEDDING.md`,
+   `phase12/MULTI_CONVERSATION_PROTOCOL.md`.
+7. `VERIFIED_PROOFS.tex`, `MEMORY_FORMATION_MATHEMATICS.tex`,
+   `MATHEMATICAL_CONTRIBUTIONS.tex`; PDFs in `phase12/compiled/`.
 
 ## Tests and offline checks (no network)
 ```
-python3 -B -m unittest discover -s tests     # 31 tests
+python3 -B -m unittest discover -s tests     # 35 tests
 python3 -B phase11/verify_offline.py         # Phase-10 stats + failure audit
-python3 -B phase11/latency_index.py          # cached vectors only
+python3 -B phase12/conv42_baselines.py       # matched conv-42 baselines
+python3 -B phase12/run_multi_protocol.py     # dry run only
 ```
-Phase-10 paired analysis is self-contained:
-`python3 -B phase10/analyze_matched.py` reads archived
-`phase10/memorybench/runs/*/report_summary.json` first.
+Phase-10 paired analysis is self-contained: `phase10/analyze_matched.py` reads
+archived `phase10/memorybench/runs/*/report_summary.json`.
 
 ## What is NOT in the archive (by design)
-- Public datasets and the MemoryBench checkout are external. LoCoMo sha256
+- Public datasets and the MemoryBench checkout. LoCoMo sha256
   `79fa87e9…698ff4`; LongMemEval-S `d6f21ea9…c3a442`, repo commit
-  `9e0b455f…43fc`. MemoryBench is MIT; the Phase-10/11 provider files are
-  archived under `phase10/memorybench/` and `phase11/memorybench/`.
-- LLM/embedding caches and the cost ledger live in `.genesis-cache/llm-cache/`
-  outside the repo (`GENESIS_LLM_CACHE` overrides).
-- API keys: environment only (`EXPLABS_API_KEY`); no key is archived.
-- The aborted RAG baseline on conv-42 produced no result; only its log and
-  checkpoint are preserved and it is not used as evidence.
+  `9e0b455f…43fc`. Phase-10/11/12 provider files are archived under the phase
+  dirs.
+- LLM/embedding caches, model weights (BGE/E5), and the cost ledger live in
+  `.genesis-cache/` outside the repo; `GENESIS_LLM_CACHE`/`GENESIS_EMBED_CACHE`
+  override.  Local ONNX environment: `.genesis-cache/env-onnx`.
+- API keys: environment only (`EXPLABS_API_KEY`).
+- The full multi-conversation protocol is not executed; projected ≈$0.72.
+- Local embeddings were not adopted; reader-accuracy trade-off unmeasured.

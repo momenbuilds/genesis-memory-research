@@ -29,10 +29,10 @@ conversation, not proof that v7 fails to generalise and not proof that it does.
 - The drop is concentrated in open-domain (1/4) and multi-hop (3/5), while
   temporal stays 10/11.  One conversation cannot separate conversation
   difficulty, question mix and architecture.
-- No matched baseline was completed on this split.  A RAG attempt was started
-  and aborted before producing any reader/judge result; it is preserved as
-  `run_indep_conv42_rag.log` and is **not** used as evidence.  The earlier dev
-  RAG baseline (10/20) is a different split and is not substituted here.
+- No matched baseline was completed in Phase 11.  Phase 12 completed compact
+  hybrid and standard RAG on the same questions: both 15/20, so v7 has no
+  advantage on this split; see `phase12/CONV42_BASELINES.md`.  The earlier
+  aborted Phase-11 RAG attempt is preserved as a log and is not evidence.
 - The first v7 attempt (`run_indep_conv42.log`) failed during ingest with an
   embedding timeout; the successful run used the new persistent embedding cache
   and a new run id (`mb-p11-indep-conv42b`).  The failed checkpoint is preserved
@@ -41,6 +41,7 @@ conversation, not proof that v7 fails to generalise and not proof that it does.
 ## Consequence
 
 Report v7 as **strong on two conversations, 0.70 on a third**, with wide
-intervals; do not claim conversation-level generalisation or SOTA.  A defensible
+intervals; Phase 12 baselines are 15/20 (compact hybrid and RAG), so do not
+claim an advantage on the third or conversation-level generalisation/SOTA.  A defensible
 next evaluation is a multi-conversation split with a baseline and a precommitted
 question sample, which is outside the remaining Phase-11 budget.

@@ -9,7 +9,7 @@ Budget guard: `GENESIS_BUDGET_USD=4.70`, proxy `GENESIS_LEDGER_CAP=4.70`
 
 ## Tests (offline, free)
 ```
-python3 -B -m unittest discover -s tests          # 31 tests (Phase 11 adds math/certificate tests)
+python3 -B -m unittest discover -s tests          # 35 tests
 python3 -B phase8/identity_v2.py                  # identity replication (120 n=6 + scale)
 ```
 
@@ -77,7 +77,7 @@ The provider never posts documents; after the runs locomo0/1/2 still had
 
 ## Phase 11 — corrections, offline audit, latency and independent split
 ```
-python3 -B -m unittest discover -s tests          # 31 tests
+python3 -B -m unittest discover -s tests          # 35 tests
 python3 -B phase11/verify_offline.py              # Phase-10 stats + failure audit, no network
 python3 -B phase11/latency_index.py               # cached-vector index study; refuses paid calls
 python3 -B phase11/analyze_failures.py            # conv-30 q4/q11 development examples
@@ -93,6 +93,22 @@ attempt failed on an embedding timeout; the provider now caches embeddings
 baseline was aborted and is not evidence.  Phase-10 paired analysis is now
 self-contained: `phase10/analyze_matched.py` reads archived
 `report_summary.json` files first (verified with `GENESIS_MB_RUNS=/nonexistent`).
+
+## Phase 12 — independent verification, local embeddings, conv-42 baselines
+```
+python3 -B -m unittest discover -s tests             # 35 tests
+python3 -B phase12/conv42_baselines.py               # matched dense/hybrid/RAG summaries
+python3 -B phase12/run_multi_protocol.py             # dry-run only; refuses execution
+# local embeddings (ONNX venv, external model cache):
+/Users/.../memory/.genesis-cache/env-onnx/bin/python phase12/local_embedding.py
+# compile final math (tectonic binary external; PDFs already in phase12/compiled):
+/Users/.../memory/.genesis-cache/tectonic/tectonic --outdir phase12/compiled VERIFIED_PROOFS.tex
+```
+Local-embedding models are external (BGE-base ships with Supermemory Local;
+BGE-small/E5-small downloaded once).  The archive carries code/results, not
+weights.  Phase-12 claims/limits: `phase12/CLAIMS_REGISTER.md`,
+`phase12/CONV42_BASELINES.md`, `phase12/LOCAL_EMBEDDING.md`.
+Multi-conversation protocol is frozen but **not executed** (projected ≈$0.72).
 
 ## Figures
 ```

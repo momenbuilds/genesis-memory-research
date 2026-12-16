@@ -1,0 +1,65 @@
+{
+ "phase12_start_ledger_usd": 4.4051,
+ "phase12_start_reconciled_usd": 4.5349,
+ "ledger_now_usd": 4.5697,
+ "phase12_spend_ledger_usd": 0.1646,
+ "reconciled_estimate_usd": 4.6995,
+ "budget_usd": 5.0,
+ "remaining_reconciled_usd": 0.3005,
+ "remaining_under_ledger_guard_usd": 0.1303,
+ "guard": "proxy GENESIS_LEDGER_CAP=4.70 (ledger); historical +0.1298 => reconciled ceiling 4.8298",
+ "calls_now": 7725,
+ "note": "Phase 12: local embedding benchmarks (free), conv-42 hybrid and RAG matched baselines. No further paid work under the guard.",
+ "ledger_by_model_now": {
+  "text-embedding-3-small": {
+   "calls": 1297,
+   "cost_usd": 0.5889
+  },
+  "deepseek-v4.1-flash-1214-uncensored:free": {
+   "calls": 3015,
+   "cost_usd": 0.02142
+  },
+  "deepseek-v4.1-flash": {
+   "calls": 2209,
+   "cost_usd": 0.87443
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 1151,
+   "cost_usd": 3.08266
+  },
+  "text-embedding-3-large": {
+   "calls": 21,
+   "cost_usd": 0.00226
+  },
+  "gpt-4o-mini": {
+   "calls": 32,
+   "cost_usd": 0.0
+  }
+ },
+ "phase12_by_model_delta": {
+  "text-embedding-3-small": {
+   "calls": 98,
+   "cost_usd": 0.00076
+  },
+  "deepseek-v4.1-flash-1214-uncensored:free": {
+   "calls": 0,
+   "cost_usd": -0.0
+  },
+  "deepseek-v4.1-flash": {
+   "calls": 80,
+   "cost_usd": 0.103205
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 40,
+   "cost_usd": 0.06056
+  },
+  "text-embedding-3-large": {
+   "calls": 0,
+   "cost_usd": 0.0
+  },
+  "gpt-4o-mini": {
+   "calls": 29,
+   "cost_usd": 0.0
+  }
+ }
+}

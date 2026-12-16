@@ -23,6 +23,8 @@ embeddings `text-embedding-3-small`, LoCoMo prompt, `searchLimit=30`.
 | dev 20 | supermemory (self-hosted, existing DB) | 16/20 | 0.80 | 8/10 | 6/8 | 2,446 | 80%/145ms/2446 |
 | reserved 20 | **supermemory (self-hosted, existing DB)** | **18/20** | **0.90** | 13/13 | 4/6 | 3,089 | 90%/70ms/3089 |
 | independent conv-42 20 (q0-19) | genesis7 (precommitted) | 14/20 | 0.70 | 10/11 | 3/5 | 1,504 | 70%/1069ms/1504 |
+| independent conv-42 20 | genesis_c hybrid | 15/20 | 0.75 | 8/11 | 5/5 | 1,522 | 75%/1078ms/1522 |
+| independent conv-42 20 | rag | 15/20 | 0.75 | 11/11 | 3/5 | 8,309 | 75%/1792ms/8309 |
 
 **Matched 40-question comparison (Phase 10).** Same reader, judge, prompts,
 `searchLimit=30`, and questions; Supermemory is the actual Phase-7 self-hosted
@@ -38,9 +40,12 @@ open in Phase 9.
 sample from conv-42 (untouched by Phases 7/9/10) gives Genesis v7 14/20 (0.70;
 95% Wilson [0.48,0.86]), open-domain 1/4, multi-hop 3/5, temporal 10/11.  The
 point estimate is below dev/reserved 18/20, but the difference is not
-significant at n=20 (Fisher p=0.235; vs pooled 36/40 p=0.070).  No matched
-baseline completed on this split.  Treat 90% as **conversation-dependent**, not
-a general level.
+significant at n=20 (Fisher p=0.235; vs pooled 36/40 p=0.070).  Matched
+baselines on the same 20 questions score 15/20: compact hybrid (1,522 tokens,
+multi-hop 5/5) and standard RAG (8,309 tokens, temporal 11/11); paired
+differences vs v7 are p=1.0.  Treat 90% as **conversation-dependent**; v7 has
+no measured advantage on conv-42 and the compact hybrid is the stronger compact
+arm there.
 
 ### A2. LoCoMo temporal pilot (18 "when" questions, 3 conversations, frozen)
 

@@ -17,9 +17,11 @@ O(K) warm point-state, but a richer O(K^2) matrix state does support sublinear
 (edit-time) reconstruction. The trade is storage: O(K^2) per node vs O(K).
 
 All operation counts in this module are unit-cost arithmetic operations on
-exact integers, not bit operations. Entries grow by a factor O(Kr) per step, so
-their bit length is O(t log(Kr)) at depth t; exact integer work and storage are
-larger than the operation counts.
+exact integers, not bit operations. Entries grow by a factor O(Kr) per step and
+are sums of products of the emissions, so at depth t their bit length is
+O(log K + t(log(Kr) + log E)), where E bounds the emission magnitudes. Exact
+integer work and storage are larger than the operation counts, and larger
+emissions increase them even when the operation counts do not change.
 """
 from src.memory.filter import transition
 

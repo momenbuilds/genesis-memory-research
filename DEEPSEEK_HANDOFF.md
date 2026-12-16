@@ -1,4 +1,9 @@
 # DEEPSEEK_HANDOFF — independent review and extension of Project Genesis
+> **Phase 12 note.** Historical claims here are superseded by
+> `PHASE_11_ERRATA.md` / `PHASE_12_ERRATA.md`: the exponential vertex count is
+> not a lower bound for independent rectangular boxes; coding/Fano and
+> certificate claims need the stated assumptions; no mathematical novelty is
+> claimed.
 
 Author: DeepSeek (takeover agent) · 2026-12-15 · branch `deepseek-handoff`
 Purpose: everything discovered, implemented, verified or rejected, so Codex can

@@ -1,4 +1,7 @@
 # Novelty review (Phase 8) — what is ours vs established
+> **Phase 12 note.** The exponential-envelope statement is scoped to coupled
+> uncertainty; independent rectangular boxes have exact two-endpoint extrema.
+> No priority/novelty claim is established.
 
 Reviewed against the literature gathered in Phases 1–5 (same-decision
 probability; imprecise HMM backward inference; zonotope/affine abstract

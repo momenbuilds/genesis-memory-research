@@ -141,14 +141,20 @@ Tree-node counts are standard.
 
 \begin{remark}[Arithmetic versus bit complexity]
 The counts above are unit-cost arithmetic operations on exact integers, not
-bit operations.  If $r\ge1$ and entries are integer, the entries of
-$M^{(i)}$ have $O(i\log(Kr))$ bits; a state has $O(t\log(Kr))$ bits at depth
-$t$.  Exact multiplication/addition therefore costs a factor depending on this
-bit length (for schoolbook arithmetic, roughly quadratic in it), and merely
-storing the dense product costs $O(K^2t\log(Kr))$ bits.  The $O(K^2t)$,
-$O(K^3t)$ and $O(K^2\log t)$ expressions are operation counts, not wall-clock
-or bit-complexity bounds; measured timings on machine integers or floats do not
-establish the bit-complexity claims.
+bit operations.  Let $E=\max_{j,k}e_{j,k}\ge1$ bound the emission magnitudes.
+After $i$ steps the entries of the state and of $M^{(i)}$ are sums of products
+of at most $i$ emissions and $i$ factors $a=K(r-1)$ (plus a $\log K$ term for
+the row sums), so their bit length is
+$L_i=O(\log K+i(\log(Kr)+\log E))$.  At depth $t$, a state has $O(KL_t)$ bits
+and a dense matrix $O(K^2L_t)$ bits.  Exact multiplication/addition costs a
+factor depending on this bit length (for schoolbook arithmetic, roughly
+quadratic in it), and merely storing the dense product costs $O(K^2L_t)$ bits
+(segment-tree storage is $O(K^2\sum_d n_dL_d)$, bounded by $O(K^2tL_t)$).  The
+$O(K^2t)$, $O(K^3t)$ and $O(K^2\log t)$ expressions are operation counts, not
+wall-clock or bit-complexity bounds; measured timings on machine integers or
+floats do not establish the bit-complexity claims.  Large emission magnitudes
+increase $L_t$ and therefore all bit costs, even when the operation counts are
+unchanged.
 \end{remark}
 
 \begin{proposition}[Adaptive transitions]
@@ -196,10 +202,16 @@ transition, is not covered by this argument.
 \begin{proposition}[Memory formation: impossibility and task-aware sufficiency]
 Let $\mathcal X$ be finite and uniform, and include all point tests
 $\mathbf1\{X=x\}$.  If a finite-valued $F$ has zero error for all tests, it is
-injective on $\mathcal X$, so any one-shot code with distinct codewords has
-expected length at least $\log_2|\mathcal X|$ bits.  For a fixed finite family
+injective on $\mathcal X$, so any fixed-length or uniquely decodable
+(equivalently prefix-free) binary code has expected length at least
+$\log_2|\mathcal X|$ bits.  A merely injective one-shot assignment of distinct
+strings need not satisfy this bound: for five equiprobable symbols, lengths
+$1,2,2,3,3$ average $2.2<\log_2 5\approx2.32$.  For a fixed finite family
 $\mathcal Q_K$ of binary queries with answer vector $Y=(Y_1,\dots,Y_K)$, $Y$ is
-task-sufficient (at most $K$ bits; $H(Y)$ bits suffice for a lossless code).
+task-sufficient: fixed-length one-shot storage needs
+$\lceil\log_2|\mathcal Y|\rceil$ bits, and an optimal prefix code has expected
+length in $[H(Y),H(Y)+1)$; block coding approaches $H(Y)$ per symbol
+asymptotically.  $H(Y)$ is not a literal one-shot bit count.
 If a reader seeing $M$ has error $\varepsilon_i$ on $Y_i$, then
 \[
   H(Y\mid M)\le \sum_{i=1}^K h(\varepsilon_i),\qquad
@@ -220,6 +232,15 @@ $H(Y_i\mid Y_{<i},M)\le h(\mathbb E e_i)=h(\varepsilon_i)$, where
 $\varepsilon_i$ is the marginal per-query error.  The counterexample has
 $I(X;M)=0$ and $H(Y\mid M)=H(X)>0$.
 \end{proof}
+\begin{remark}[Coding regimes]
+``Bits'' in the entropy bound are an expected/asymptotic rate, not a
+fixed-length storage promise.  For one realisation: fixed-length needs
+$\lceil\log_2|\mathcal Y|\rceil$ bits; an optimal prefix code has expected
+length between $H(Y)$ and $H(Y)+1$; a block code of $n$ symbols can approach
+$H(Y)$ bits per symbol as $n\to\infty$.  The entropy lower bound applies to
+uniquely decodable/prefix codes; the one-shot injective counterexample above
+shows why.
+\end{remark}
 
 \begin{proposition}[Identity: exact possible-world extrema]
 For a bipartite constraint (row $i$ chooses a candidate identity in a set,

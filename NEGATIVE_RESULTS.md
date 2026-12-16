@@ -3,7 +3,7 @@
 | # | Phase | Negative result | Evidence |
 |---|---|---|---|
 | 1 | 1 | Posterior probability is a better correctness signal than worst-case robustness (certification depth): concordance 0.76–0.90 (conf) vs 0.47–0.65 (depth), confounded with cold start | `results/raw/margin.jsonl` |
-| 2 | 1 | Full robustness envelope has ~2^{Kt} vertices → no polynomial forward summary | Phase 1 counts |
+| 2 | 1/6 | Coupled full robustness envelope can have ~2^{Kt} vertices; independent rectangular boxes have exact two-endpoint extrema, so this is not an exponential lower bound for the independent-box model | Phase 1 counts; `mathematics/phase6_audit.tex` |
 | 3 | 2 | Minimality (shortest suffix) fails for the paired alphabet: rectangular min 5 vs paired 4 | `mathematics_review` counterexample; `tests/test_bounds.py` |
 | 4 | 2 | Naive triangle bound with fixed-point influences is unsound in general (multi-affine cross terms) | `src/context/robust.py` `naive_triangle` rejected |
 | 5 | 2 | Lazy edit policy pays up to 3n−1 reads (not 2n) | Phase 2 protocol 06 |
@@ -36,4 +36,11 @@
 | 31 | 11 | Matrix recurrence `d_i(1^T P)` was wrong; correct `1(d_i P)`; operation counts are not bit complexity (integer bits grow with t) | `tests/test_matrix.py` |
 | 32 | 11 | Genesis v7 independent conv-42 split: 14/20 (0.70), below the 18/20 dev/reserved; Fisher vs 18/20 p=0.235 (n.s.), no matched baseline; do not claim uniform conversation-level generalisation | `phase11/INDEPENDENT_SPLIT.md` |
 | 33 | 11 | Reserved q4: Genesis did not retrieve the dance-competition turn; Supermemory retrieved it but its reader omitted it; q11: both miss the January start and gold says six months vs five calendar months (label ambiguity) | `phase11/FAILURES_CONV30.md` |
-| 34 | 11 | First conv-42 ingest failed on an embedding timeout; RAG baseline was aborted before producing results; both preserved, not used as evidence | `phase11/run_indep_conv42.log`, `phase11/run_indep_conv42_rag.log` |
+| 34 | 11/12 | First conv-42 ingest failed on an embedding timeout; the Phase-11 RAG attempt was aborted. Phase 12 later completed RAG (15/20); the aborted attempt is preserved but not used as evidence | `phase11/run_indep_conv42*.log`, `phase12/CONV42_BASELINES.md` |
+
+| 35 | 12 | `decide_transitions` ignored a nonuniform initial state at exhaustion (returned `sum(b)`); reproducible counterexample fixed with `b^T p_0`, exhaustive/randomized tests and empty-history tests | `tests/test_certificate_nonnegative.py::TestInitialState` |
+| 36 | 12 | Independent conv-42: v7 14/20, compact hybrid 15/20, standard RAG 15/20; paired p=1.0. No v7 advantage; hybrid 5/5 multi-hop, RAG 11/11 temporal | `phase12/CONV42_BASELINES.md`, `phase12/conv42_baselines.json` |
+| 37 | 12 | Local CPU embeddings (bge-base/bge-small/E5-small) cut query latency to 4.8–14.6 ms but lose at least one all-gold@30 question (14 vs 15); bge-small loses a multi-hop question. Not adopted without reader accuracy | `phase12/LOCAL_EMBEDDING.md`, `phase12/local_embedding.json` |
+| 38 | 12 | Full multi-conversation protocol (6 conv × 20 q × 2 systems) projects ≈$0.72, above the remaining $0.1303 guard; not executed. No underpowered substitute run | `phase12/MULTI_CONVERSATION_PROTOCOL.md` |
+| 39 | 12 | "One-shot injective code ≥ log2|X|" corrected: false for non-prefix distinct codewords; entropy is expected/asymptotic, not a literal one-shot bit count | `VERIFIED_PROOFS.tex`, `tests/test_information_bounds.py` |
+| 40 | 12 | `I(X;Q_future)` is not the useful-information objective; questions can be history-independent and still require memory. Use expected task risk / task-conditional information | `MEMORY_FORMATION_MATHEMATICS.tex` |

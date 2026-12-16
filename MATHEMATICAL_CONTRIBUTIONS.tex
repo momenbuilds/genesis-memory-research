@@ -35,11 +35,14 @@ Sound multi-edit bounds: interval, symmetric influence, affine (zonotope) &
 Est./App. & Phase 2 \texttt{tests/test\_robust.py} \\
 Triangle bound with fixed-point influences is unsound (multi-affine cross
 terms) & \textbf{Neg.} & Phase 2, rejected; generic $f(x,y)=xy$ \\
-Full robustness envelope has $\sim 2^{Kt}$ vertices (no poly-size forward
-credential) & \textbf{Neg.} & Phase 1 numeric counts \\
+Coupled full robustness envelope can have $\sim 2^{Kt}$ vertices; independent
+rectangular boxes have exact two-endpoint extrema (Phase 6 audit), so the
+exponential count is not a lower bound for that model & \textbf{Neg.} & Phase 1
+counts; Phase 6 audit \\
 Step matrix $=aD_i+\mathbf 1 d_i^\top$ (diag+rank1); correct composition
-$M_iP=aD_iP+\mathbf 1(d_iP)$; arithmetic-operation counts (not bit complexity):
-sequential $O(K^2t)$, tree build $O(K^3t)$, matvec query $O(K^2\log t)$ &
+$M_iP=aD_iP+\mathbf 1(d_iP)$; arithmetic-operation counts (not bit complexity;
+bit length includes emission magnitudes $E$) : sequential $O(K^2t)$, tree
+build $O(K^3t)$, matvec query $O(K^2\log t)$ &
 Est./App. & Phase 4/11 \texttt{tests/test\_matrix.py} \\
 Certificate exact for precomputable adaptive schedules under the nonzero-prefix
 condition; breaks for arbitrary nonnegative zero-state transitions and for

@@ -34,7 +34,7 @@ executable and interactive memory mechanisms do not beat simple baselines).
    worst case; the paired-alphabet counterexample.
 4. **Edited memories** — exact single-edit influence identity; multi-edit:
    interval / affine / symmetric influence bounds, rejection of the triangle
-   bound; full envelope exponential.
+   bound; coupled full envelope can be exponential, independent boxes exact.
 5. **Adaptive and edited transitions** — precomputable schedules; causal-past
    counterexample; family-robust test; edit invalidation; block skipping.
 6. **Memory formation theory** — impossibility of universal lossless question

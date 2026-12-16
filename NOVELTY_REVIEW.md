@@ -43,7 +43,8 @@ file without the audit in `PHASE_11_ERRATA.md`.
 3. **Sound scalable bounds + rejection:** interval, affine/zonotope, symmetric
    influence bound; proof that naive fixed-point triangle bound is unsound in
    general; minimality of the suffix fails for the paired alphabet; full
-   robustness envelope exponential. Complexity correction: diagonal+rank-one
+   coupled robustness envelope can be exponential; independent boxes have exact
+extrema. Complexity correction: diagonal+rank-one
    step matrix, correct composition, O(K²t) sequential arithmetic operations
    (bit complexity is larger), segment tree O(K³t) build / O(K² log t) matvec
    query.

@@ -56,8 +56,11 @@ Let $\mathcal Q_K=\{q_1,\dots,q_K\}$ be a fixed finite family with answers
 $Y=(Y_1,\dots,Y_K)$, $Y_i\in\{0,1\}$.
 \begin{proposition}[Task-sufficiency and the correct Fano bound]
 (i) The answer vector $Y$ (and any statistic from which $Y$ is determined) is
-task-sufficient for $\mathcal Q_K$ at zero loss; at most $K$ bits suffice, and
-$H(Y)$ bits suffice for a lossless code.
+task-sufficient for $\mathcal Q_K$ at zero loss.  Fixed-length one-shot storage
+needs $\lceil\log_2|\mathcal Y|\rceil$ bits; an optimal prefix code has expected
+length in $[H(Y),H(Y)+1)$; block coding approaches $H(Y)$ per symbol
+asymptotically.  $H(Y)$ is an expected/asymptotic rate, not a literal one-shot
+bit count.
 (ii) If a reader seeing $M$ answers each $q_i$ with error $\varepsilon_i$, then
 \[
   H(Y\mid M)\;\le\;\sum_{i=1}^K h(\varepsilon_i),\qquad
@@ -125,9 +128,10 @@ shrinks as the workload grows.  The theoretical guarantee is the suffix
 argument above, not a claim that arbitrary row deletion is always safe.
 
 \section{Hierarchical levels and rates}
-Levels $L_0$ (raw evidence) $\to L_1$ (atomic facts) $\to L_2$ (event
-collections) $\to L_3$ (general knowledge) $\to L_4$ (procedures) are a chain
-of deterministic coarsenings, so their entropies are non-increasing,
+In the idealised model, levels $L_0$ (raw evidence) $\to L_1$ (atomic facts)
+$\to L_2$ (event collections) $\to L_3$ (general knowledge) $\to L_4$
+(procedures) are a chain of deterministic coarsenings, so their entropies are
+non-increasing,
 $H(L_0)\ge H(L_1)\ge\cdots$.  Task risk is \emph{not} monotone in general: a
 coarser representation can remove noise and improve a task, or remove needed
 detail and hurt it.  Only $L_0$ is reversible.  For a fixed finite query family
@@ -154,15 +158,22 @@ memory$\to$source pointer, so provenance can only be reapplied by date/entity.
 
 \section{Expected future usefulness}
 $P$ is unknown at formation time. Let $\hat P$ be the empirical distribution
-of past question types/tasks; by empirical risk minimisation $F$ should optimise
-$\mathbb E_{q\sim\hat P}[\ell]+\lambda C$. The useful part of $X$ for future
-tasks is $I(X;Q_{\text{future}})$, i.e.\ the task-aware statistic of (B); a
-memory is assumed to generalise only under an assumption that future tasks are
-exchangeable with past ones.  With $m$ i.i.d.\ past tasks, bounded losses and a
-finite hypothesis class, uniform convergence gives an $O(1/\sqrt m)$ estimation
-term with high probability; without those assumptions no such rate is claimed.
-The predictive-memory design is an empirical-risk problem, not a theorem about
-arbitrary future questions.
+of past questions; by empirical risk minimisation $F$ should optimise
+$\mathbb E_{X,Q\sim\hat P}[\ell(Q,r(F(X),Q))]+\lambda C$.  The primary object is
+this expected task risk, \emph{not} $I(X;Q_{\text{future}})$.  A question can
+be statistically independent of the history and still require the history to
+answer it: for example, ``what is the fifth character of $X$?'' has
+$I(X;Q)=0$, yet the answer depends on $X$.  Conversely, a question can be
+predictable from its own wording while the memory is irrelevant.  Useful
+information is task-conditional: for each query $Q$ let $Y_Q$ be its answer;
+candidate surrogates are $I(Y_Q;M\mid Q)$ or $I(X;M\mid Q)$, and the Fano bound
+of (B) applies query by query.  These are surrogates, not an equality with
+$I(X;Q)$.  A memory is assumed to generalise to future tasks only under an
+exchangeability/coverage assumption.  With $m$ i.i.d.\ past tasks, bounded
+losses and a finite hypothesis class, uniform convergence gives an
+$O(1/\sqrt m)$ estimation term with high probability; without those assumptions
+no such rate is claimed.  The predictive-memory design is an empirical-risk
+problem, not a theorem about arbitrary future questions.
 
 \section{Harmful interference $R$}
 $R$ can be formalised as the increase in expected loss caused by using a stale
