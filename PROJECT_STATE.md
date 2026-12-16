@@ -123,6 +123,11 @@ request is repeated. Details: `phase13/PHASE_13_HANDOFF.md`.
   conversations; local-encoder reader comparison; hosted Supermemory API.
 - Do not exceed ledger guard 19.44; do not tune on the frozen six.
 
+## Public repository
+
+https://github.com/momenbuilds/genesis-memory-research (branch `main`, also
+`deepseek-phase13`).  Phase-13 arm patch: `phase13/memorybench_patch/`.
+
 ## Pointers
 
 `phase13/PHASE_13_HANDOFF.md` · `phase13/PHASE13_FAILURE_ANALYSIS.md` ·
