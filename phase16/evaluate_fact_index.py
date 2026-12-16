@@ -5,7 +5,7 @@ from phase16.world_benchmark import build_world, Fact
 from phase16.fact_index import FactRecord, FactIndex
 HERE=Path(__file__).resolve().parent
 D=json.load(open(HERE/'data'/'world_eval.json'))
-facts=build_world(1604)
+facts=build_world(1605)
 # source turn ids are assigned per representation in the file; map fact ids to answer values
 by_ent_pred={}
 for f in facts: by_ent_pred.setdefault((f.entity,f.predicate),[]).append(f)

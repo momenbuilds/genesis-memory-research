@@ -15,7 +15,7 @@ This benchmark generates facts first and text second:
    - every gold value appears in its source turn;
    - list answers equal the executable query result;
    - counterfactual mutations (attribution/date) change the answer.
-5. Dev seed 1601; frozen eval seed 1604.  Zero validation errors in both.
+5. Dev seed 1601; frozen eval seed 1605.  Zero validation errors in both.
    Hashes: `results/world_protocol.json`.
 
 Representations A–H are rendered from identical worlds: one fact per turn,
@@ -27,10 +27,10 @@ contradictions, distributed sessions, aliases/distractors.
 | representation | turn support | sentence support | fact-index support | index words |
 |---|---|---|---|---|
 | A one/turn | 0.917 | 0.917 | 1.000 | 15.9 |
-| B separate sentences | 0.900 | **0.938** | 1.000 | 21.6 |
+| B separate sentences | 0.900 | **0.938** | 1.000 | 21.5 |
 | C single sentence | 0.900 | **0.938** | 1.000 | 25.3 |
 | D related | 0.900 | 0.900 | 1.000 | 15.9 |
-| E unrelated | 0.887 | **0.938** | 1.000 | 39.5 |
+| E unrelated | 0.887 | **0.938** | 1.000 | 39.4 |
 | F contradictions | 0.912 | **0.938** | 1.000 | 27.1 |
 | G distributed | 0.917 | 0.917 | 1.000 | 15.9 |
 | H aliases | 0.917 | 0.917 | 1.000 | 15.9 |

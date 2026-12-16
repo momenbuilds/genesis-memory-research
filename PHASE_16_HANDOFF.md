@@ -32,7 +32,7 @@ hashes are preserved.  Manuscript and claims register updated.
 ## Corrected benchmark
 
 `phase16/world_benchmark.py` generates an explicit fact world then renders text
-with correct speakers.  Dev seed 1601, frozen eval seed 1604; zero validation
+with correct speakers.  Dev seed 1601, frozen eval seed 1605; zero validation
 errors, non-empty evidence, counterfactual attribution/date checks pass.
 Executable queries define every answer.
 

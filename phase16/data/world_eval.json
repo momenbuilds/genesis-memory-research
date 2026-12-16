@@ -8,7 +8,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f0"
     ]
@@ -19,7 +19,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect coins.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f1"
     ]
@@ -41,7 +41,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f3"
     ]
@@ -52,7 +52,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10.",
+    "text": "I visited Lisbon on 2023-02-10.",
     "fact_ids": [
      "f4"
     ]
@@ -63,7 +63,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Denver on 2023-03-10.",
+    "text": "I visited Kyoto on 2023-03-10.",
     "fact_ids": [
      "f5"
     ]
@@ -74,7 +74,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Oslo on 2023-04-10.",
     "fact_ids": [
      "f6"
     ]
@@ -85,7 +85,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f7"
     ]
@@ -96,7 +96,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running.",
+    "text": "My hobby is painting.",
     "fact_ids": [
      "f8"
     ]
@@ -107,7 +107,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f9"
     ]
@@ -118,7 +118,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f10"
     ]
@@ -129,7 +129,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Kiwi.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f11"
     ]
@@ -140,7 +140,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f12"
     ]
@@ -151,7 +151,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f13"
     ]
@@ -162,7 +162,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like ramen.",
+    "text": "I like paella.",
     "fact_ids": [
      "f14"
     ]
@@ -173,7 +173,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f15"
     ]
@@ -184,7 +184,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f16"
     ]
@@ -195,7 +195,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I used to like paella.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f17"
     ]
@@ -206,7 +206,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f18"
     ]
@@ -217,7 +217,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I planned to visit Lisbon but cancelled.",
+    "text": "I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f19"
     ]
@@ -228,7 +228,7 @@
     "idx": 20,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys.",
+    "text": "I collect cameras.",
     "fact_ids": [
      "f20"
     ]
@@ -239,7 +239,7 @@
     "idx": 21,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect postcards.",
+    "text": "I collect sneakers.",
     "fact_ids": [
      "f21"
     ]
@@ -250,7 +250,7 @@
     "idx": 22,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect model cars.",
+    "text": "I collect postcards.",
     "fact_ids": [
      "f22"
     ]
@@ -261,7 +261,7 @@
     "idx": 23,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect cameras.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f23"
     ]
@@ -272,7 +272,7 @@
     "idx": 24,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10.",
+    "text": "I visited Denver on 2023-02-10.",
     "fact_ids": [
      "f24"
     ]
@@ -283,7 +283,7 @@
     "idx": 25,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Lima on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f25"
     ]
@@ -294,7 +294,7 @@
     "idx": 26,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f26"
     ]
@@ -305,7 +305,7 @@
     "idx": 27,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Oslo on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f27"
     ]
@@ -316,7 +316,7 @@
     "idx": 28,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f28"
     ]
@@ -338,7 +338,7 @@
     "idx": 30,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f30"
     ]
@@ -349,7 +349,7 @@
     "idx": 31,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f31"
     ]
@@ -360,7 +360,7 @@
     "idx": 32,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f32"
     ]
@@ -371,7 +371,7 @@
     "idx": 33,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f33"
     ]
@@ -382,7 +382,7 @@
     "idx": 34,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f34"
     ]
@@ -393,7 +393,7 @@
     "idx": 35,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f35"
     ]
@@ -404,7 +404,7 @@
     "idx": 36,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f36"
     ]
@@ -426,7 +426,7 @@
     "idx": 38,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f38"
     ]
@@ -437,7 +437,7 @@
     "idx": 39,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f39"
     ]
@@ -448,7 +448,7 @@
     "idx": 40,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f40"
     ]
@@ -459,7 +459,7 @@
     "idx": 41,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f41"
     ]
@@ -470,7 +470,7 @@
     "idx": 42,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect cameras.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f42"
     ]
@@ -481,7 +481,7 @@
     "idx": 43,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect coins.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f43"
     ]
@@ -492,7 +492,7 @@
     "idx": 44,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f44"
     ]
@@ -503,7 +503,7 @@
     "idx": 45,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Cairo on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f45"
     ]
@@ -525,7 +525,7 @@
     "idx": 47,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f47"
     ]
@@ -536,7 +536,7 @@
     "idx": 48,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f48"
     ]
@@ -547,7 +547,7 @@
     "idx": 49,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f49"
     ]
@@ -558,7 +558,7 @@
     "idx": 50,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f50"
     ]
@@ -569,7 +569,7 @@
     "idx": 51,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f51"
     ]
@@ -580,7 +580,7 @@
     "idx": 52,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f52"
     ]
@@ -591,7 +591,7 @@
     "idx": 53,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f53"
     ]
@@ -602,7 +602,7 @@
     "idx": 54,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like ramen.",
+    "text": "I like dumplings.",
     "fact_ids": [
      "f54"
     ]
@@ -613,7 +613,7 @@
     "idx": 55,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like dumplings.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f55"
     ]
@@ -635,7 +635,7 @@
     "idx": 57,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I used to like falafel.",
+    "text": "I used to like paella.",
     "fact_ids": [
      "f57"
     ]
@@ -646,7 +646,7 @@
     "idx": 58,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f58"
     ]
@@ -657,7 +657,7 @@
     "idx": 59,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I planned to visit Oslo but cancelled.",
+    "text": "I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f59"
     ]
@@ -668,7 +668,7 @@
     "idx": 60,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f60"
     ]
@@ -679,7 +679,7 @@
     "idx": 61,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect vinyl records.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f61"
     ]
@@ -690,7 +690,7 @@
     "idx": 62,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f62"
     ]
@@ -701,7 +701,7 @@
     "idx": 63,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect postcards.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f63"
     ]
@@ -712,7 +712,7 @@
     "idx": 64,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10.",
+    "text": "I visited Osaka on 2023-02-10.",
     "fact_ids": [
      "f64"
     ]
@@ -723,7 +723,7 @@
     "idx": 65,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Kyoto on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f65"
     ]
@@ -734,7 +734,7 @@
     "idx": 66,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lisbon on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f66"
     ]
@@ -745,7 +745,7 @@
     "idx": 67,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lima on 2023-05-10.",
+    "text": "I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f67"
     ]
@@ -756,7 +756,7 @@
     "idx": 68,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f68"
     ]
@@ -767,7 +767,7 @@
     "idx": 69,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f69"
     ]
@@ -778,7 +778,7 @@
     "idx": 70,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is running.",
+    "text": "My hobby is climbing.",
     "fact_ids": [
      "f70"
     ]
@@ -789,7 +789,7 @@
     "idx": 71,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f71"
     ]
@@ -800,7 +800,7 @@
     "idx": 72,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f72"
     ]
@@ -811,7 +811,7 @@
     "idx": 73,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f73"
     ]
@@ -822,7 +822,7 @@
     "idx": 74,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f74"
     ]
@@ -844,7 +844,7 @@
     "idx": 76,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f76"
     ]
@@ -855,7 +855,7 @@
     "idx": 77,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I used to like dumplings.",
+    "text": "I used to like ramen.",
     "fact_ids": [
      "f77"
     ]
@@ -866,7 +866,7 @@
     "idx": 78,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f78"
     ]
@@ -877,7 +877,7 @@
     "idx": 79,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f79"
     ]
@@ -910,7 +910,7 @@
     "idx": 82,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f82"
     ]
@@ -932,7 +932,7 @@
     "idx": 84,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f84"
     ]
@@ -954,7 +954,7 @@
     "idx": 86,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Lima on 2023-04-10.",
+    "text": "I visited Denver on 2023-04-10.",
     "fact_ids": [
      "f86"
     ]
@@ -965,7 +965,7 @@
     "idx": 87,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Perth on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f87"
     ]
@@ -976,7 +976,7 @@
     "idx": 88,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f88"
     ]
@@ -987,7 +987,7 @@
     "idx": 89,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f89"
     ]
@@ -998,7 +998,7 @@
     "idx": 90,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is chess.",
     "fact_ids": [
      "f90"
     ]
@@ -1009,7 +1009,7 @@
     "idx": 91,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f91"
     ]
@@ -1020,7 +1020,7 @@
     "idx": 92,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f92"
     ]
@@ -1031,7 +1031,7 @@
     "idx": 93,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f93"
     ]
@@ -1053,7 +1053,7 @@
     "idx": 95,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f95"
     ]
@@ -1064,7 +1064,7 @@
     "idx": 96,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher.",
+    "text": "I work as a nurse.",
     "fact_ids": [
      "f96"
     ]
@@ -1075,7 +1075,7 @@
     "idx": 97,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I used to like pierogi.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f97"
     ]
@@ -1086,7 +1086,7 @@
     "idx": 98,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f98"
     ]
@@ -1097,7 +1097,7 @@
     "idx": 99,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I planned to visit Osaka but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f99"
     ]
@@ -1106,7 +1106,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -1129,7 +1129,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -1152,7 +1152,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -1172,7 +1172,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -1189,7 +1189,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -1235,7 +1235,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -1251,7 +1251,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -1266,7 +1266,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -1289,7 +1289,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -1312,7 +1312,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -1332,7 +1332,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -1349,7 +1349,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -1395,7 +1395,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -1411,7 +1411,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -1426,7 +1426,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -1449,7 +1449,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -1472,7 +1472,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -1492,7 +1492,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -1509,7 +1509,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -1555,7 +1555,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -1571,7 +1571,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -1586,7 +1586,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -1609,7 +1609,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -1632,7 +1632,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -1652,7 +1652,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -1669,7 +1669,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -1715,7 +1715,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -1731,7 +1731,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -1746,7 +1746,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -1769,7 +1769,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -1792,7 +1792,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -1812,7 +1812,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -1829,7 +1829,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -1875,7 +1875,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -1912,20 +1912,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -1958,7 +1978,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records. I collect coins. I collect postcards. I collect model cars.",
+    "text": "I collect comics. I collect model cars. I collect postcards. I collect coins.",
     "fact_ids": [
      "f0",
      "f1",
@@ -1972,7 +1992,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10. I visited Denver on 2023-03-10. I visited Cairo on 2023-04-10. I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-02-10. I visited Kyoto on 2023-03-10. I visited Oslo on 2023-04-10. I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f4",
      "f5",
@@ -1986,7 +2006,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running. My hobby is chess. My hobby is pottery. I adopted a pet named Kiwi.",
+    "text": "My hobby is painting. My hobby is birdwatching. My hobby is running. I adopted a pet named Pixel.",
     "fact_ids": [
      "f8",
      "f9",
@@ -2000,7 +2020,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel. I like tamales. I like ramen. I like falafel.",
+    "text": "I adopted a pet named Kiwi. I like pierogi. I like paella. I like ramen.",
     "fact_ids": [
      "f12",
      "f13",
@@ -2014,7 +2034,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer. I used to like paella. I like tamales. I planned to visit Lisbon but cancelled.",
+    "text": "I work as a baker. I used to like dumplings. I like pierogi. I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f16",
      "f17",
@@ -2028,7 +2048,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys. I collect postcards. I collect model cars. I collect cameras.",
+    "text": "I collect cameras. I collect sneakers. I collect postcards. I collect vinyl records.",
     "fact_ids": [
      "f20",
      "f21",
@@ -2042,7 +2062,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10. I visited Lima on 2023-03-10. I visited Cairo on 2023-04-10. I visited Oslo on 2023-05-10.",
+    "text": "I visited Denver on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f24",
      "f25",
@@ -2056,7 +2076,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching. My hobby is climbing. My hobby is pottery. I adopted a pet named Pixel.",
+    "text": "My hobby is running. My hobby is climbing. My hobby is cooking. I adopted a pet named Clover.",
     "fact_ids": [
      "f28",
      "f29",
@@ -2070,7 +2090,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover. I like ramen. I like falafel. I like paella.",
+    "text": "I adopted a pet named Kiwi. I like falafel. I like ramen. I like pierogi.",
     "fact_ids": [
      "f32",
      "f33",
@@ -2084,7 +2104,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse. I used to like tamales. I like ramen. I planned to visit Denver but cancelled.",
+    "text": "I work as a baker. I used to like tamales. I like falafel. I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f36",
      "f37",
@@ -2098,7 +2118,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars. I collect jerseys. I collect cameras. I collect coins.",
+    "text": "I collect coins. I collect model cars. I collect jerseys. I collect comics.",
     "fact_ids": [
      "f40",
      "f41",
@@ -2112,7 +2132,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10. I visited Cairo on 2023-03-10. I visited Perth on 2023-04-10. I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f44",
      "f45",
@@ -2126,7 +2146,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching. My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "My hobby is pottery. My hobby is cooking. My hobby is kayaking. I adopted a pet named Clover.",
     "fact_ids": [
      "f48",
      "f49",
@@ -2140,7 +2160,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen. I like dumplings.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like dumplings. I like tamales.",
     "fact_ids": [
      "f52",
      "f53",
@@ -2154,7 +2174,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I work as a nurse. I used to like falafel. I like paella. I planned to visit Oslo but cancelled.",
+    "text": "I work as a nurse. I used to like paella. I like pierogi. I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f56",
      "f57",
@@ -2168,7 +2188,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins. I collect vinyl records. I collect jerseys. I collect postcards.",
+    "text": "I collect vinyl records. I collect jerseys. I collect model cars. I collect comics.",
     "fact_ids": [
      "f60",
      "f61",
@@ -2182,7 +2202,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10. I visited Kyoto on 2023-03-10. I visited Lisbon on 2023-04-10. I visited Lima on 2023-05-10.",
+    "text": "I visited Osaka on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f64",
      "f65",
@@ -2196,7 +2216,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching. My hobby is chess. My hobby is running. I adopted a pet named Clover.",
+    "text": "My hobby is kayaking. My hobby is birdwatching. My hobby is climbing. I adopted a pet named Miso.",
     "fact_ids": [
      "f68",
      "f69",
@@ -2210,7 +2230,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen. I like falafel.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like tamales. I like falafel.",
     "fact_ids": [
      "f72",
      "f73",
@@ -2224,7 +2244,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer. I used to like dumplings. I like paella. I planned to visit Denver but cancelled.",
+    "text": "I work as a baker. I used to like ramen. I like pierogi. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f76",
      "f77",
@@ -2238,7 +2258,7 @@
     "idx": 20,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect postcards. I collect jerseys. I collect vinyl records. I collect cameras.",
+    "text": "I collect postcards. I collect jerseys. I collect comics. I collect cameras.",
     "fact_ids": [
      "f80",
      "f81",
@@ -2252,7 +2272,7 @@
     "idx": 21,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10. I visited Oslo on 2023-03-10. I visited Lima on 2023-04-10. I visited Perth on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10. I visited Denver on 2023-04-10. I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f84",
      "f85",
@@ -2266,7 +2286,7 @@
     "idx": 22,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching. My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "My hobby is running. My hobby is pottery. My hobby is chess. I adopted a pet named Clover.",
     "fact_ids": [
      "f88",
      "f89",
@@ -2280,7 +2300,7 @@
     "idx": 23,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover. I like dumplings. I like falafel. I like ramen.",
+    "text": "I adopted a pet named Miso. I like paella. I like falafel. I like tamales.",
     "fact_ids": [
      "f92",
      "f93",
@@ -2294,7 +2314,7 @@
     "idx": 24,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher. I used to like pierogi. I like dumplings. I planned to visit Osaka but cancelled.",
+    "text": "I work as a nurse. I used to like dumplings. I like paella. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f96",
      "f97",
@@ -2306,7 +2326,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -2326,7 +2346,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -2346,7 +2366,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -2364,7 +2384,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -2381,7 +2401,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -2422,7 +2442,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -2437,7 +2457,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -2452,7 +2472,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -2472,7 +2492,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -2492,7 +2512,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -2510,7 +2530,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -2527,7 +2547,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -2568,7 +2588,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -2583,7 +2603,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -2598,7 +2618,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -2618,7 +2638,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -2638,7 +2658,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -2656,7 +2676,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -2673,7 +2693,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -2714,7 +2734,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -2729,7 +2749,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -2744,7 +2764,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -2764,7 +2784,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -2784,7 +2804,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -2802,7 +2822,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -2819,7 +2839,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -2860,7 +2880,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -2875,7 +2895,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -2890,7 +2910,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -2910,7 +2930,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -2930,7 +2950,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -2948,7 +2968,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -2965,7 +2985,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -3006,7 +3026,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -3042,20 +3062,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -3088,7 +3128,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records. and I collect coins and I collect postcards and I collect model cars.",
+    "text": "I collect comics. and I collect model cars and I collect postcards and I collect coins.",
     "fact_ids": [
      "f0",
      "f1",
@@ -3102,7 +3142,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10. and I visited Denver on 2023-03-10 and I visited Cairo on 2023-04-10 and I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-02-10. and I visited Kyoto on 2023-03-10 and I visited Oslo on 2023-04-10 and I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f4",
      "f5",
@@ -3116,7 +3156,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running. and My hobby is chess and My hobby is pottery and I adopted a pet named Kiwi.",
+    "text": "My hobby is painting. and My hobby is birdwatching and My hobby is running and I adopted a pet named Pixel.",
     "fact_ids": [
      "f8",
      "f9",
@@ -3130,7 +3170,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel. and I like tamales and I like ramen and I like falafel.",
+    "text": "I adopted a pet named Kiwi. and I like pierogi and I like paella and I like ramen.",
     "fact_ids": [
      "f12",
      "f13",
@@ -3144,7 +3184,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer. and I used to like paella and I like tamales and I planned to visit Lisbon but cancelled.",
+    "text": "I work as a baker. and I used to like dumplings and I like pierogi and I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f16",
      "f17",
@@ -3158,7 +3198,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys. and I collect postcards and I collect model cars and I collect cameras.",
+    "text": "I collect cameras. and I collect sneakers and I collect postcards and I collect vinyl records.",
     "fact_ids": [
      "f20",
      "f21",
@@ -3172,7 +3212,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10. and I visited Lima on 2023-03-10 and I visited Cairo on 2023-04-10 and I visited Oslo on 2023-05-10.",
+    "text": "I visited Denver on 2023-02-10. and I visited Oslo on 2023-03-10 and I visited Perth on 2023-04-10 and I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f24",
      "f25",
@@ -3186,7 +3226,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching. and My hobby is climbing and My hobby is pottery and I adopted a pet named Pixel.",
+    "text": "My hobby is running. and My hobby is climbing and My hobby is cooking and I adopted a pet named Clover.",
     "fact_ids": [
      "f28",
      "f29",
@@ -3200,7 +3240,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover. and I like ramen and I like falafel and I like paella.",
+    "text": "I adopted a pet named Kiwi. and I like falafel and I like ramen and I like pierogi.",
     "fact_ids": [
      "f32",
      "f33",
@@ -3214,7 +3254,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse. and I used to like tamales and I like ramen and I planned to visit Denver but cancelled.",
+    "text": "I work as a baker. and I used to like tamales and I like falafel and I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f36",
      "f37",
@@ -3228,7 +3268,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars. and I collect jerseys and I collect cameras and I collect coins.",
+    "text": "I collect coins. and I collect model cars and I collect jerseys and I collect comics.",
     "fact_ids": [
      "f40",
      "f41",
@@ -3242,7 +3282,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10. and I visited Cairo on 2023-03-10 and I visited Perth on 2023-04-10 and I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. and I visited Oslo on 2023-03-10 and I visited Perth on 2023-04-10 and I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f44",
      "f45",
@@ -3256,7 +3296,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching. and My hobby is kayaking and My hobby is cooking and I adopted a pet named Pixel.",
+    "text": "My hobby is pottery. and My hobby is cooking and My hobby is kayaking and I adopted a pet named Clover.",
     "fact_ids": [
      "f48",
      "f49",
@@ -3270,7 +3310,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso. and I like paella and I like ramen and I like dumplings.",
+    "text": "I adopted a pet named Pixel. and I like pierogi and I like dumplings and I like tamales.",
     "fact_ids": [
      "f52",
      "f53",
@@ -3284,7 +3324,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I work as a nurse. and I used to like falafel and I like paella and I planned to visit Oslo but cancelled.",
+    "text": "I work as a nurse. and I used to like paella and I like pierogi and I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f56",
      "f57",
@@ -3298,7 +3338,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins. and I collect vinyl records and I collect jerseys and I collect postcards.",
+    "text": "I collect vinyl records. and I collect jerseys and I collect model cars and I collect comics.",
     "fact_ids": [
      "f60",
      "f61",
@@ -3312,7 +3352,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10. and I visited Kyoto on 2023-03-10 and I visited Lisbon on 2023-04-10 and I visited Lima on 2023-05-10.",
+    "text": "I visited Osaka on 2023-02-10. and I visited Oslo on 2023-03-10 and I visited Perth on 2023-04-10 and I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f64",
      "f65",
@@ -3326,7 +3366,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching. and My hobby is chess and My hobby is running and I adopted a pet named Clover.",
+    "text": "My hobby is kayaking. and My hobby is birdwatching and My hobby is climbing and I adopted a pet named Miso.",
     "fact_ids": [
      "f68",
      "f69",
@@ -3340,7 +3380,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso. and I like paella and I like ramen and I like falafel.",
+    "text": "I adopted a pet named Pixel. and I like pierogi and I like tamales and I like falafel.",
     "fact_ids": [
      "f72",
      "f73",
@@ -3354,7 +3394,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer. and I used to like dumplings and I like paella and I planned to visit Denver but cancelled.",
+    "text": "I work as a baker. and I used to like ramen and I like pierogi and I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f76",
      "f77",
@@ -3368,7 +3408,7 @@
     "idx": 20,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect postcards. and I collect jerseys and I collect vinyl records and I collect cameras.",
+    "text": "I collect postcards. and I collect jerseys and I collect comics and I collect cameras.",
     "fact_ids": [
      "f80",
      "f81",
@@ -3382,7 +3422,7 @@
     "idx": 21,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10. and I visited Oslo on 2023-03-10 and I visited Lima on 2023-04-10 and I visited Perth on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. and I visited Oslo on 2023-03-10 and I visited Denver on 2023-04-10 and I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f84",
      "f85",
@@ -3396,7 +3436,7 @@
     "idx": 22,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching. and My hobby is kayaking and My hobby is cooking and I adopted a pet named Pixel.",
+    "text": "My hobby is running. and My hobby is pottery and My hobby is chess and I adopted a pet named Clover.",
     "fact_ids": [
      "f88",
      "f89",
@@ -3410,7 +3450,7 @@
     "idx": 23,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover. and I like dumplings and I like falafel and I like ramen.",
+    "text": "I adopted a pet named Miso. and I like paella and I like falafel and I like tamales.",
     "fact_ids": [
      "f92",
      "f93",
@@ -3424,7 +3464,7 @@
     "idx": 24,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher. and I used to like pierogi and I like dumplings and I planned to visit Osaka but cancelled.",
+    "text": "I work as a nurse. and I used to like dumplings and I like paella and I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f96",
      "f97",
@@ -3436,7 +3476,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -3456,7 +3496,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -3476,7 +3516,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -3494,7 +3534,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -3511,7 +3551,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -3552,7 +3592,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -3567,7 +3607,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -3582,7 +3622,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -3602,7 +3642,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -3622,7 +3662,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -3640,7 +3680,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -3657,7 +3697,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -3698,7 +3738,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -3713,7 +3753,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -3728,7 +3768,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -3748,7 +3788,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -3768,7 +3808,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -3786,7 +3826,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -3803,7 +3843,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -3844,7 +3884,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -3859,7 +3899,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -3874,7 +3914,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -3894,7 +3934,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -3914,7 +3954,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -3932,7 +3972,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -3949,7 +3989,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -3990,7 +4030,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -4005,7 +4045,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -4020,7 +4060,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -4040,7 +4080,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -4060,7 +4100,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -4078,7 +4118,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -4095,7 +4135,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -4136,7 +4176,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -4172,20 +4212,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -4218,7 +4278,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records. I collect coins. I collect postcards. I collect model cars.",
+    "text": "I collect comics. I collect model cars. I collect postcards. I collect coins.",
     "fact_ids": [
      "f0",
      "f1",
@@ -4232,7 +4292,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10. I visited Denver on 2023-03-10. I visited Cairo on 2023-04-10. I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-02-10. I visited Kyoto on 2023-03-10. I visited Oslo on 2023-04-10. I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f4",
      "f5",
@@ -4246,7 +4306,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I planned to visit Lisbon but cancelled.",
+    "text": "I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f19"
     ]
@@ -4257,7 +4317,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running. My hobby is chess. My hobby is pottery.",
+    "text": "My hobby is painting. My hobby is birdwatching. My hobby is running.",
     "fact_ids": [
      "f8",
      "f9",
@@ -4270,7 +4330,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Kiwi. I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Pixel. I adopted a pet named Kiwi.",
     "fact_ids": [
      "f11",
      "f12"
@@ -4282,7 +4342,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales. I like ramen. I like falafel. I used to like paella.",
+    "text": "I like pierogi. I like paella. I like ramen. I used to like dumplings.",
     "fact_ids": [
      "f13",
      "f14",
@@ -4296,7 +4356,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f18"
     ]
@@ -4307,7 +4367,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f16"
     ]
@@ -4318,7 +4378,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys. I collect postcards. I collect model cars. I collect cameras.",
+    "text": "I collect cameras. I collect sneakers. I collect postcards. I collect vinyl records.",
     "fact_ids": [
      "f20",
      "f21",
@@ -4332,7 +4392,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10. I visited Lima on 2023-03-10. I visited Cairo on 2023-04-10. I visited Oslo on 2023-05-10.",
+    "text": "I visited Denver on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f24",
      "f25",
@@ -4346,7 +4406,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f39"
     ]
@@ -4357,7 +4417,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching. My hobby is climbing. My hobby is pottery.",
+    "text": "My hobby is running. My hobby is climbing. My hobby is cooking.",
     "fact_ids": [
      "f28",
      "f29",
@@ -4370,7 +4430,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Pixel. I adopted a pet named Clover.",
+    "text": "I adopted a pet named Clover. I adopted a pet named Kiwi.",
     "fact_ids": [
      "f31",
      "f32"
@@ -4382,7 +4442,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen. I like falafel. I like paella. I used to like tamales.",
+    "text": "I like falafel. I like ramen. I like pierogi. I used to like tamales.",
     "fact_ids": [
      "f33",
      "f34",
@@ -4396,7 +4456,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f38"
     ]
@@ -4407,7 +4467,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f36"
     ]
@@ -4418,7 +4478,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars. I collect jerseys. I collect cameras. I collect coins.",
+    "text": "I collect coins. I collect model cars. I collect jerseys. I collect comics.",
     "fact_ids": [
      "f40",
      "f41",
@@ -4432,7 +4492,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10. I visited Cairo on 2023-03-10. I visited Perth on 2023-04-10. I visited Kyoto on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f44",
      "f45",
@@ -4446,7 +4506,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I planned to visit Oslo but cancelled.",
+    "text": "I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f59"
     ]
@@ -4457,7 +4517,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching. My hobby is kayaking. My hobby is cooking.",
+    "text": "My hobby is pottery. My hobby is cooking. My hobby is kayaking.",
     "fact_ids": [
      "f48",
      "f49",
@@ -4470,7 +4530,7 @@
     "idx": 20,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Pixel. I adopted a pet named Miso.",
+    "text": "I adopted a pet named Clover. I adopted a pet named Pixel.",
     "fact_ids": [
      "f51",
      "f52"
@@ -4482,7 +4542,7 @@
     "idx": 21,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella. I like ramen. I like dumplings. I used to like falafel.",
+    "text": "I like pierogi. I like dumplings. I like tamales. I used to like paella.",
     "fact_ids": [
      "f53",
      "f54",
@@ -4496,7 +4556,7 @@
     "idx": 22,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f58"
     ]
@@ -4518,7 +4578,7 @@
     "idx": 24,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins. I collect vinyl records. I collect jerseys. I collect postcards.",
+    "text": "I collect vinyl records. I collect jerseys. I collect model cars. I collect comics.",
     "fact_ids": [
      "f60",
      "f61",
@@ -4532,7 +4592,7 @@
     "idx": 25,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10. I visited Kyoto on 2023-03-10. I visited Lisbon on 2023-04-10. I visited Lima on 2023-05-10.",
+    "text": "I visited Osaka on 2023-02-10. I visited Oslo on 2023-03-10. I visited Perth on 2023-04-10. I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f64",
      "f65",
@@ -4546,7 +4606,7 @@
     "idx": 26,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f79"
     ]
@@ -4557,7 +4617,7 @@
     "idx": 27,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching. My hobby is chess. My hobby is running.",
+    "text": "My hobby is kayaking. My hobby is birdwatching. My hobby is climbing.",
     "fact_ids": [
      "f68",
      "f69",
@@ -4570,7 +4630,7 @@
     "idx": 28,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Clover. I adopted a pet named Miso.",
+    "text": "I adopted a pet named Miso. I adopted a pet named Pixel.",
     "fact_ids": [
      "f71",
      "f72"
@@ -4582,7 +4642,7 @@
     "idx": 29,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella. I like ramen. I like falafel. I used to like dumplings.",
+    "text": "I like pierogi. I like tamales. I like falafel. I used to like ramen.",
     "fact_ids": [
      "f73",
      "f74",
@@ -4596,7 +4656,7 @@
     "idx": 30,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f78"
     ]
@@ -4607,7 +4667,7 @@
     "idx": 31,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f76"
     ]
@@ -4618,7 +4678,7 @@
     "idx": 32,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect postcards. I collect jerseys. I collect vinyl records. I collect cameras.",
+    "text": "I collect postcards. I collect jerseys. I collect comics. I collect cameras.",
     "fact_ids": [
      "f80",
      "f81",
@@ -4632,7 +4692,7 @@
     "idx": 33,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10. I visited Oslo on 2023-03-10. I visited Lima on 2023-04-10. I visited Perth on 2023-05-10.",
+    "text": "I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10. I visited Denver on 2023-04-10. I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f84",
      "f85",
@@ -4646,7 +4706,7 @@
     "idx": 34,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I planned to visit Osaka but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f99"
     ]
@@ -4657,7 +4717,7 @@
     "idx": 35,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching. My hobby is kayaking. My hobby is cooking.",
+    "text": "My hobby is running. My hobby is pottery. My hobby is chess.",
     "fact_ids": [
      "f88",
      "f89",
@@ -4670,7 +4730,7 @@
     "idx": 36,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Pixel. I adopted a pet named Clover.",
+    "text": "I adopted a pet named Clover. I adopted a pet named Miso.",
     "fact_ids": [
      "f91",
      "f92"
@@ -4682,7 +4742,7 @@
     "idx": 37,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings. I like falafel. I like ramen. I used to like pierogi.",
+    "text": "I like paella. I like falafel. I like tamales. I used to like dumplings.",
     "fact_ids": [
      "f93",
      "f94",
@@ -4696,7 +4756,7 @@
     "idx": 38,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f98"
     ]
@@ -4707,7 +4767,7 @@
     "idx": 39,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher.",
+    "text": "I work as a nurse.",
     "fact_ids": [
      "f96"
     ]
@@ -4716,7 +4776,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -4736,7 +4796,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -4756,7 +4816,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -4774,7 +4834,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -4790,7 +4850,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -4831,7 +4891,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -4846,7 +4906,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -4861,7 +4921,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -4881,7 +4941,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -4901,7 +4961,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -4919,7 +4979,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -4935,7 +4995,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -4976,7 +5036,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -4991,7 +5051,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -5006,7 +5066,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -5026,7 +5086,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -5046,7 +5106,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -5064,7 +5124,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -5080,7 +5140,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -5121,7 +5181,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -5136,7 +5196,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -5151,7 +5211,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -5171,7 +5231,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -5191,7 +5251,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -5209,7 +5269,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -5225,7 +5285,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -5266,7 +5326,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -5281,7 +5341,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -5296,7 +5356,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -5316,7 +5376,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -5336,7 +5396,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -5354,7 +5414,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -5370,7 +5430,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -5411,7 +5471,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -5447,20 +5507,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -5493,7 +5573,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records. I collect coins. I collect postcards. I collect model cars. I visited Oslo on 2023-02-10. I visited Denver on 2023-03-10.",
+    "text": "I collect comics. I collect model cars. I collect postcards. I collect coins. I visited Lisbon on 2023-02-10. I visited Kyoto on 2023-03-10.",
     "fact_ids": [
      "f0",
      "f1",
@@ -5509,7 +5589,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Cairo on 2023-04-10. I visited Kyoto on 2023-05-10. My hobby is running. My hobby is chess. My hobby is pottery. I adopted a pet named Kiwi.",
+    "text": "I visited Oslo on 2023-04-10. I visited Osaka on 2023-05-10. My hobby is painting. My hobby is birdwatching. My hobby is running. I adopted a pet named Pixel.",
     "fact_ids": [
      "f6",
      "f7",
@@ -5525,7 +5605,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel. I like tamales. I like ramen. I like falafel. I work as a engineer. I used to like paella.",
+    "text": "I adopted a pet named Kiwi. I like pierogi. I like paella. I like ramen. I work as a baker. I used to like dumplings.",
     "fact_ids": [
      "f12",
      "f13",
@@ -5541,7 +5621,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales. I planned to visit Lisbon but cancelled.",
+    "text": "I like pierogi. I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f18",
      "f19"
@@ -5553,7 +5633,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys. I collect postcards. I collect model cars. I collect cameras. I visited Osaka on 2023-02-10. I visited Lima on 2023-03-10.",
+    "text": "I collect cameras. I collect sneakers. I collect postcards. I collect vinyl records. I visited Denver on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f20",
      "f21",
@@ -5569,7 +5649,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Cairo on 2023-04-10. I visited Oslo on 2023-05-10. My hobby is birdwatching. My hobby is climbing. My hobby is pottery. I adopted a pet named Pixel.",
+    "text": "I visited Perth on 2023-04-10. I visited Lisbon on 2023-05-10. My hobby is running. My hobby is climbing. My hobby is cooking. I adopted a pet named Clover.",
     "fact_ids": [
      "f26",
      "f27",
@@ -5585,7 +5665,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover. I like ramen. I like falafel. I like paella. I work as a nurse. I used to like tamales.",
+    "text": "I adopted a pet named Kiwi. I like falafel. I like ramen. I like pierogi. I work as a baker. I used to like tamales.",
     "fact_ids": [
      "f32",
      "f33",
@@ -5601,7 +5681,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen. I planned to visit Denver but cancelled.",
+    "text": "I like falafel. I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f38",
      "f39"
@@ -5613,7 +5693,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars. I collect jerseys. I collect cameras. I collect coins. I visited Denver on 2023-02-10. I visited Cairo on 2023-03-10.",
+    "text": "I collect coins. I collect model cars. I collect jerseys. I collect comics. I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f40",
      "f41",
@@ -5629,7 +5709,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Perth on 2023-04-10. I visited Kyoto on 2023-05-10. My hobby is birdwatching. My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "I visited Perth on 2023-04-10. I visited Osaka on 2023-05-10. My hobby is pottery. My hobby is cooking. My hobby is kayaking. I adopted a pet named Clover.",
     "fact_ids": [
      "f46",
      "f47",
@@ -5645,7 +5725,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen. I like dumplings. I work as a nurse. I used to like falafel.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like dumplings. I like tamales. I work as a nurse. I used to like paella.",
     "fact_ids": [
      "f52",
      "f53",
@@ -5661,7 +5741,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella. I planned to visit Oslo but cancelled.",
+    "text": "I like pierogi. I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f58",
      "f59"
@@ -5673,7 +5753,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins. I collect vinyl records. I collect jerseys. I collect postcards. I visited Cairo on 2023-02-10. I visited Kyoto on 2023-03-10.",
+    "text": "I collect vinyl records. I collect jerseys. I collect model cars. I collect comics. I visited Osaka on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f60",
      "f61",
@@ -5689,7 +5769,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lisbon on 2023-04-10. I visited Lima on 2023-05-10. My hobby is birdwatching. My hobby is chess. My hobby is running. I adopted a pet named Clover.",
+    "text": "I visited Perth on 2023-04-10. I visited Denver on 2023-05-10. My hobby is kayaking. My hobby is birdwatching. My hobby is climbing. I adopted a pet named Miso.",
     "fact_ids": [
      "f66",
      "f67",
@@ -5705,7 +5785,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen. I like falafel. I work as a engineer. I used to like dumplings.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like tamales. I like falafel. I work as a baker. I used to like ramen.",
     "fact_ids": [
      "f72",
      "f73",
@@ -5721,7 +5801,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella. I planned to visit Denver but cancelled.",
+    "text": "I like pierogi. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f78",
      "f79"
@@ -5733,7 +5813,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect postcards. I collect jerseys. I collect vinyl records. I collect cameras. I visited Kyoto on 2023-02-10. I visited Oslo on 2023-03-10.",
+    "text": "I collect postcards. I collect jerseys. I collect comics. I collect cameras. I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f80",
      "f81",
@@ -5749,7 +5829,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Lima on 2023-04-10. I visited Perth on 2023-05-10. My hobby is birdwatching. My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "I visited Denver on 2023-04-10. I visited Lisbon on 2023-05-10. My hobby is running. My hobby is pottery. My hobby is chess. I adopted a pet named Clover.",
     "fact_ids": [
      "f86",
      "f87",
@@ -5765,7 +5845,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover. I like dumplings. I like falafel. I like ramen. I work as a teacher. I used to like pierogi.",
+    "text": "I adopted a pet named Miso. I like paella. I like falafel. I like tamales. I work as a nurse. I used to like dumplings.",
     "fact_ids": [
      "f92",
      "f93",
@@ -5781,7 +5861,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings. I planned to visit Osaka but cancelled.",
+    "text": "I like paella. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f98",
      "f99"
@@ -5791,7 +5871,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -5811,7 +5891,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -5832,7 +5912,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -5850,7 +5930,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -5867,7 +5947,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -5909,7 +5989,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -5925,7 +6005,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -5940,7 +6020,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -5960,7 +6040,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -5981,7 +6061,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -5999,7 +6079,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -6016,7 +6096,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -6058,7 +6138,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -6074,7 +6154,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -6089,7 +6169,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -6109,7 +6189,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -6130,7 +6210,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -6148,7 +6228,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -6165,7 +6245,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -6207,7 +6287,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -6223,7 +6303,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -6238,7 +6318,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -6258,7 +6338,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -6279,7 +6359,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -6297,7 +6377,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -6314,7 +6394,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -6356,7 +6436,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -6372,7 +6452,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -6387,7 +6467,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -6407,7 +6487,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -6428,7 +6508,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -6446,7 +6526,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -6463,7 +6543,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -6505,7 +6585,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -6542,20 +6622,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -6588,7 +6688,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records. I collect coins. I collect postcards.",
+    "text": "I collect comics. I collect model cars. I collect postcards.",
     "fact_ids": [
      "f0",
      "f1",
@@ -6601,7 +6701,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect model cars. I visited Oslo on 2023-02-10. I visited Denver on 2023-03-10.",
+    "text": "I collect coins. I visited Lisbon on 2023-02-10. I visited Kyoto on 2023-03-10.",
     "fact_ids": [
      "f3",
      "f4",
@@ -6614,7 +6714,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Cairo on 2023-04-10. I visited Kyoto on 2023-05-10. My hobby is running.",
+    "text": "I visited Oslo on 2023-04-10. I visited Osaka on 2023-05-10. My hobby is painting.",
     "fact_ids": [
      "f6",
      "f7",
@@ -6627,7 +6727,7 @@
     "idx": 3,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is chess. My hobby is pottery. I adopted a pet named Kiwi.",
+    "text": "My hobby is birdwatching. My hobby is running. I adopted a pet named Pixel.",
     "fact_ids": [
      "f9",
      "f10",
@@ -6640,7 +6740,7 @@
     "idx": 4,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel. I like tamales. I like ramen.",
+    "text": "I adopted a pet named Kiwi. I like pierogi. I like paella.",
     "fact_ids": [
      "f12",
      "f13",
@@ -6653,7 +6753,7 @@
     "idx": 5,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like falafel. I work as a engineer. I used to like paella.",
+    "text": "I like ramen. I work as a baker. I used to like dumplings.",
     "fact_ids": [
      "f15",
      "f16",
@@ -6666,7 +6766,7 @@
     "idx": 6,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales. I planned to visit Lisbon but cancelled.",
+    "text": "I like pierogi. I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f18",
      "f19"
@@ -6678,7 +6778,7 @@
     "idx": 7,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys. I collect postcards. I collect model cars.",
+    "text": "I collect cameras. I collect sneakers. I collect postcards.",
     "fact_ids": [
      "f20",
      "f21",
@@ -6691,7 +6791,7 @@
     "idx": 8,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect cameras. I visited Osaka on 2023-02-10. I visited Lima on 2023-03-10.",
+    "text": "I collect vinyl records. I visited Denver on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f23",
      "f24",
@@ -6704,7 +6804,7 @@
     "idx": 9,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Cairo on 2023-04-10. I visited Oslo on 2023-05-10. My hobby is birdwatching.",
+    "text": "I visited Perth on 2023-04-10. I visited Lisbon on 2023-05-10. My hobby is running.",
     "fact_ids": [
      "f26",
      "f27",
@@ -6717,7 +6817,7 @@
     "idx": 10,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is climbing. My hobby is pottery. I adopted a pet named Pixel.",
+    "text": "My hobby is climbing. My hobby is cooking. I adopted a pet named Clover.",
     "fact_ids": [
      "f29",
      "f30",
@@ -6730,7 +6830,7 @@
     "idx": 11,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover. I like ramen. I like falafel.",
+    "text": "I adopted a pet named Kiwi. I like falafel. I like ramen.",
     "fact_ids": [
      "f32",
      "f33",
@@ -6743,7 +6843,7 @@
     "idx": 12,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like paella. I work as a nurse. I used to like tamales.",
+    "text": "I like pierogi. I work as a baker. I used to like tamales.",
     "fact_ids": [
      "f35",
      "f36",
@@ -6756,7 +6856,7 @@
     "idx": 13,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen. I planned to visit Denver but cancelled.",
+    "text": "I like falafel. I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f38",
      "f39"
@@ -6768,7 +6868,7 @@
     "idx": 14,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars. I collect jerseys. I collect cameras.",
+    "text": "I collect coins. I collect model cars. I collect jerseys.",
     "fact_ids": [
      "f40",
      "f41",
@@ -6781,7 +6881,7 @@
     "idx": 15,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect coins. I visited Denver on 2023-02-10. I visited Cairo on 2023-03-10.",
+    "text": "I collect comics. I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f43",
      "f44",
@@ -6794,7 +6894,7 @@
     "idx": 16,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Perth on 2023-04-10. I visited Kyoto on 2023-05-10. My hobby is birdwatching.",
+    "text": "I visited Perth on 2023-04-10. I visited Osaka on 2023-05-10. My hobby is pottery.",
     "fact_ids": [
      "f46",
      "f47",
@@ -6807,7 +6907,7 @@
     "idx": 17,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "My hobby is cooking. My hobby is kayaking. I adopted a pet named Clover.",
     "fact_ids": [
      "f49",
      "f50",
@@ -6820,7 +6920,7 @@
     "idx": 18,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like dumplings.",
     "fact_ids": [
      "f52",
      "f53",
@@ -6833,7 +6933,7 @@
     "idx": 19,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like dumplings. I work as a nurse. I used to like falafel.",
+    "text": "I like tamales. I work as a nurse. I used to like paella.",
     "fact_ids": [
      "f55",
      "f56",
@@ -6846,7 +6946,7 @@
     "idx": 20,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella. I planned to visit Oslo but cancelled.",
+    "text": "I like pierogi. I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f58",
      "f59"
@@ -6858,7 +6958,7 @@
     "idx": 21,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins. I collect vinyl records. I collect jerseys.",
+    "text": "I collect vinyl records. I collect jerseys. I collect model cars.",
     "fact_ids": [
      "f60",
      "f61",
@@ -6871,7 +6971,7 @@
     "idx": 22,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect postcards. I visited Cairo on 2023-02-10. I visited Kyoto on 2023-03-10.",
+    "text": "I collect comics. I visited Osaka on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f63",
      "f64",
@@ -6884,7 +6984,7 @@
     "idx": 23,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lisbon on 2023-04-10. I visited Lima on 2023-05-10. My hobby is birdwatching.",
+    "text": "I visited Perth on 2023-04-10. I visited Denver on 2023-05-10. My hobby is kayaking.",
     "fact_ids": [
      "f66",
      "f67",
@@ -6897,7 +6997,7 @@
     "idx": 24,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is chess. My hobby is running. I adopted a pet named Clover.",
+    "text": "My hobby is birdwatching. My hobby is climbing. I adopted a pet named Miso.",
     "fact_ids": [
      "f69",
      "f70",
@@ -6910,7 +7010,7 @@
     "idx": 25,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso. I like paella. I like ramen.",
+    "text": "I adopted a pet named Pixel. I like pierogi. I like tamales.",
     "fact_ids": [
      "f72",
      "f73",
@@ -6923,7 +7023,7 @@
     "idx": 26,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like falafel. I work as a engineer. I used to like dumplings.",
+    "text": "I like falafel. I work as a baker. I used to like ramen.",
     "fact_ids": [
      "f75",
      "f76",
@@ -6936,7 +7036,7 @@
     "idx": 27,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella. I planned to visit Denver but cancelled.",
+    "text": "I like pierogi. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f78",
      "f79"
@@ -6948,7 +7048,7 @@
     "idx": 28,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect postcards. I collect jerseys. I collect vinyl records.",
+    "text": "I collect postcards. I collect jerseys. I collect comics.",
     "fact_ids": [
      "f80",
      "f81",
@@ -6961,7 +7061,7 @@
     "idx": 29,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect cameras. I visited Kyoto on 2023-02-10. I visited Oslo on 2023-03-10.",
+    "text": "I collect cameras. I visited Lima on 2023-02-10. I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f83",
      "f84",
@@ -6974,7 +7074,7 @@
     "idx": 30,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Lima on 2023-04-10. I visited Perth on 2023-05-10. My hobby is birdwatching.",
+    "text": "I visited Denver on 2023-04-10. I visited Lisbon on 2023-05-10. My hobby is running.",
     "fact_ids": [
      "f86",
      "f87",
@@ -6987,7 +7087,7 @@
     "idx": 31,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is kayaking. My hobby is cooking. I adopted a pet named Pixel.",
+    "text": "My hobby is pottery. My hobby is chess. I adopted a pet named Clover.",
     "fact_ids": [
      "f89",
      "f90",
@@ -7000,7 +7100,7 @@
     "idx": 32,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover. I like dumplings. I like falafel.",
+    "text": "I adopted a pet named Miso. I like paella. I like falafel.",
     "fact_ids": [
      "f92",
      "f93",
@@ -7013,7 +7113,7 @@
     "idx": 33,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like ramen. I work as a teacher. I used to like pierogi.",
+    "text": "I like tamales. I work as a nurse. I used to like dumplings.",
     "fact_ids": [
      "f95",
      "f96",
@@ -7026,7 +7126,7 @@
     "idx": 34,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings. I planned to visit Osaka but cancelled.",
+    "text": "I like paella. I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f98",
      "f99"
@@ -7036,7 +7136,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -7057,7 +7157,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -7078,7 +7178,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -7097,7 +7197,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -7114,7 +7214,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -7157,7 +7257,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -7173,7 +7273,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -7188,7 +7288,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -7209,7 +7309,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -7230,7 +7330,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -7249,7 +7349,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -7266,7 +7366,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -7309,7 +7409,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -7325,7 +7425,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -7340,7 +7440,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -7361,7 +7461,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -7382,7 +7482,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -7401,7 +7501,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -7418,7 +7518,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -7461,7 +7561,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -7477,7 +7577,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -7492,7 +7592,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -7513,7 +7613,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -7534,7 +7634,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -7553,7 +7653,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -7570,7 +7670,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -7613,7 +7713,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -7629,7 +7729,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -7644,7 +7744,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -7665,7 +7765,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -7686,7 +7786,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -7705,7 +7805,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -7722,7 +7822,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -7765,7 +7865,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -7802,20 +7902,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -7848,7 +7968,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f0"
     ]
@@ -7859,7 +7979,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect coins.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f1"
     ]
@@ -7881,7 +8001,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f3"
     ]
@@ -7892,7 +8012,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10.",
+    "text": "I visited Lisbon on 2023-02-10.",
     "fact_ids": [
      "f4"
     ]
@@ -7903,7 +8023,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Denver on 2023-03-10.",
+    "text": "I visited Kyoto on 2023-03-10.",
     "fact_ids": [
      "f5"
     ]
@@ -7914,7 +8034,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Oslo on 2023-04-10.",
     "fact_ids": [
      "f6"
     ]
@@ -7925,7 +8045,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f7"
     ]
@@ -7936,7 +8056,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running.",
+    "text": "My hobby is painting.",
     "fact_ids": [
      "f8"
     ]
@@ -7947,7 +8067,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f9"
     ]
@@ -7958,7 +8078,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f10"
     ]
@@ -7969,7 +8089,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Kiwi.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f11"
     ]
@@ -7980,7 +8100,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f12"
     ]
@@ -7991,7 +8111,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f13"
     ]
@@ -8002,7 +8122,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like ramen.",
+    "text": "I like paella.",
     "fact_ids": [
      "f14"
     ]
@@ -8013,7 +8133,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f15"
     ]
@@ -8024,7 +8144,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f16"
     ]
@@ -8035,7 +8155,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I used to like paella.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f17"
     ]
@@ -8046,7 +8166,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f18"
     ]
@@ -8057,7 +8177,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I planned to visit Lisbon but cancelled.",
+    "text": "I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f19"
     ]
@@ -8068,7 +8188,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys.",
+    "text": "I collect cameras.",
     "fact_ids": [
      "f20"
     ]
@@ -8079,7 +8199,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect postcards.",
+    "text": "I collect sneakers.",
     "fact_ids": [
      "f21"
     ]
@@ -8090,7 +8210,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect model cars.",
+    "text": "I collect postcards.",
     "fact_ids": [
      "f22"
     ]
@@ -8101,7 +8221,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect cameras.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f23"
     ]
@@ -8112,7 +8232,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10.",
+    "text": "I visited Denver on 2023-02-10.",
     "fact_ids": [
      "f24"
     ]
@@ -8123,7 +8243,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Lima on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f25"
     ]
@@ -8134,7 +8254,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f26"
     ]
@@ -8145,7 +8265,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Oslo on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f27"
     ]
@@ -8156,7 +8276,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f28"
     ]
@@ -8178,7 +8298,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f30"
     ]
@@ -8189,7 +8309,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f31"
     ]
@@ -8200,7 +8320,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f32"
     ]
@@ -8211,7 +8331,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f33"
     ]
@@ -8222,7 +8342,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f34"
     ]
@@ -8233,7 +8353,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f35"
     ]
@@ -8244,7 +8364,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f36"
     ]
@@ -8266,7 +8386,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f38"
     ]
@@ -8277,7 +8397,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f39"
     ]
@@ -8288,7 +8408,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f40"
     ]
@@ -8299,7 +8419,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f41"
     ]
@@ -8310,7 +8430,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect cameras.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f42"
     ]
@@ -8321,7 +8441,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect coins.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f43"
     ]
@@ -8332,7 +8452,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f44"
     ]
@@ -8343,7 +8463,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Cairo on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f45"
     ]
@@ -8365,7 +8485,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f47"
     ]
@@ -8376,7 +8496,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f48"
     ]
@@ -8387,7 +8507,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f49"
     ]
@@ -8398,7 +8518,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f50"
     ]
@@ -8409,7 +8529,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f51"
     ]
@@ -8420,7 +8540,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f52"
     ]
@@ -8431,7 +8551,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f53"
     ]
@@ -8442,7 +8562,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like ramen.",
+    "text": "I like dumplings.",
     "fact_ids": [
      "f54"
     ]
@@ -8453,7 +8573,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like dumplings.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f55"
     ]
@@ -8475,7 +8595,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I used to like falafel.",
+    "text": "I used to like paella.",
     "fact_ids": [
      "f57"
     ]
@@ -8486,7 +8606,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f58"
     ]
@@ -8497,7 +8617,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I planned to visit Oslo but cancelled.",
+    "text": "I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f59"
     ]
@@ -8508,7 +8628,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f60"
     ]
@@ -8519,7 +8639,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect vinyl records.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f61"
     ]
@@ -8530,7 +8650,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f62"
     ]
@@ -8541,7 +8661,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect postcards.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f63"
     ]
@@ -8552,7 +8672,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10.",
+    "text": "I visited Osaka on 2023-02-10.",
     "fact_ids": [
      "f64"
     ]
@@ -8563,7 +8683,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Kyoto on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f65"
     ]
@@ -8574,7 +8694,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lisbon on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f66"
     ]
@@ -8585,7 +8705,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lima on 2023-05-10.",
+    "text": "I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f67"
     ]
@@ -8596,7 +8716,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f68"
     ]
@@ -8607,7 +8727,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f69"
     ]
@@ -8618,7 +8738,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is running.",
+    "text": "My hobby is climbing.",
     "fact_ids": [
      "f70"
     ]
@@ -8629,7 +8749,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f71"
     ]
@@ -8640,7 +8760,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f72"
     ]
@@ -8651,7 +8771,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f73"
     ]
@@ -8662,7 +8782,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f74"
     ]
@@ -8684,7 +8804,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f76"
     ]
@@ -8695,7 +8815,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I used to like dumplings.",
+    "text": "I used to like ramen.",
     "fact_ids": [
      "f77"
     ]
@@ -8706,7 +8826,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f78"
     ]
@@ -8717,7 +8837,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f79"
     ]
@@ -8750,7 +8870,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f82"
     ]
@@ -8772,7 +8892,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f84"
     ]
@@ -8794,7 +8914,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Lima on 2023-04-10.",
+    "text": "I visited Denver on 2023-04-10.",
     "fact_ids": [
      "f86"
     ]
@@ -8805,7 +8925,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Perth on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f87"
     ]
@@ -8816,7 +8936,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f88"
     ]
@@ -8827,7 +8947,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f89"
     ]
@@ -8838,7 +8958,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is chess.",
     "fact_ids": [
      "f90"
     ]
@@ -8849,7 +8969,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f91"
     ]
@@ -8860,7 +8980,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f92"
     ]
@@ -8871,7 +8991,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f93"
     ]
@@ -8893,7 +9013,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f95"
     ]
@@ -8904,7 +9024,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher.",
+    "text": "I work as a nurse.",
     "fact_ids": [
      "f96"
     ]
@@ -8915,7 +9035,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I used to like pierogi.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f97"
     ]
@@ -8926,7 +9046,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f98"
     ]
@@ -8937,7 +9057,7 @@
     "idx": 2,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I planned to visit Osaka but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f99"
     ]
@@ -8946,7 +9066,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -8969,7 +9089,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -8992,7 +9112,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -9012,7 +9132,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -9029,7 +9149,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -9075,7 +9195,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -9091,7 +9211,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -9106,7 +9226,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -9129,7 +9249,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -9152,7 +9272,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -9172,7 +9292,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -9189,7 +9309,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -9235,7 +9355,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -9251,7 +9371,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -9266,7 +9386,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -9289,7 +9409,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -9312,7 +9432,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -9332,7 +9452,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -9349,7 +9469,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -9395,7 +9515,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -9411,7 +9531,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -9426,7 +9546,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -9449,7 +9569,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -9472,7 +9592,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -9492,7 +9612,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -9509,7 +9629,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -9555,7 +9675,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -9571,7 +9691,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -9586,7 +9706,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -9609,7 +9729,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -9632,7 +9752,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -9652,7 +9772,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -9669,7 +9789,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -9715,7 +9835,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -9752,20 +9872,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
@@ -9798,7 +9938,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f0"
     ]
@@ -9809,7 +9949,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect coins.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f1"
     ]
@@ -9831,7 +9971,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f3"
     ]
@@ -9842,7 +9982,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Oslo on 2023-02-10.",
+    "text": "I visited Lisbon on 2023-02-10.",
     "fact_ids": [
      "f4"
     ]
@@ -9853,7 +9993,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Denver on 2023-03-10.",
+    "text": "I visited Kyoto on 2023-03-10.",
     "fact_ids": [
      "f5"
     ]
@@ -9864,7 +10004,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Oslo on 2023-04-10.",
     "fact_ids": [
      "f6"
     ]
@@ -9875,7 +10015,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f7"
     ]
@@ -9886,7 +10026,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is running.",
+    "text": "My hobby is painting.",
     "fact_ids": [
      "f8"
     ]
@@ -9897,7 +10037,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f9"
     ]
@@ -9908,7 +10048,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f10"
     ]
@@ -9919,7 +10059,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Kiwi.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f11"
     ]
@@ -9930,7 +10070,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f12"
     ]
@@ -9941,7 +10081,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f13"
     ]
@@ -9952,7 +10092,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like ramen.",
+    "text": "I like paella.",
     "fact_ids": [
      "f14"
     ]
@@ -9963,7 +10103,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f15"
     ]
@@ -9974,7 +10114,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f16"
     ]
@@ -9985,7 +10125,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I used to like paella.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f17"
     ]
@@ -9996,7 +10136,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I like tamales.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f18"
     ]
@@ -10007,7 +10147,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Ari",
-    "text": "I planned to visit Lisbon but cancelled.",
+    "text": "I planned to visit Perth but cancelled.",
     "fact_ids": [
      "f19"
     ]
@@ -10018,7 +10158,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect jerseys.",
+    "text": "I collect cameras.",
     "fact_ids": [
      "f20"
     ]
@@ -10029,7 +10169,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect postcards.",
+    "text": "I collect sneakers.",
     "fact_ids": [
      "f21"
     ]
@@ -10040,7 +10180,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect model cars.",
+    "text": "I collect postcards.",
     "fact_ids": [
      "f22"
     ]
@@ -10051,7 +10191,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I collect cameras.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f23"
     ]
@@ -10062,7 +10202,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Osaka on 2023-02-10.",
+    "text": "I visited Denver on 2023-02-10.",
     "fact_ids": [
      "f24"
     ]
@@ -10073,7 +10213,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Lima on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f25"
     ]
@@ -10084,7 +10224,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Cairo on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f26"
     ]
@@ -10095,7 +10235,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I visited Oslo on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f27"
     ]
@@ -10106,7 +10246,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f28"
     ]
@@ -10128,7 +10268,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "My hobby is pottery.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f30"
     ]
@@ -10139,7 +10279,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f31"
     ]
@@ -10150,7 +10290,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Kiwi.",
     "fact_ids": [
      "f32"
     ]
@@ -10161,7 +10301,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f33"
     ]
@@ -10172,7 +10312,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like falafel.",
+    "text": "I like ramen.",
     "fact_ids": [
      "f34"
     ]
@@ -10183,7 +10323,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f35"
     ]
@@ -10194,7 +10334,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I work as a nurse.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f36"
     ]
@@ -10216,7 +10356,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I like ramen.",
+    "text": "I like falafel.",
     "fact_ids": [
      "f38"
     ]
@@ -10227,7 +10367,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Bea",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Osaka but cancelled.",
     "fact_ids": [
      "f39"
     ]
@@ -10238,7 +10378,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect model cars.",
+    "text": "I collect coins.",
     "fact_ids": [
      "f40"
     ]
@@ -10249,7 +10389,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f41"
     ]
@@ -10260,7 +10400,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect cameras.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f42"
     ]
@@ -10271,7 +10411,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I collect coins.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f43"
     ]
@@ -10282,7 +10422,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Denver on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f44"
     ]
@@ -10293,7 +10433,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Cairo on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f45"
     ]
@@ -10315,7 +10455,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I visited Kyoto on 2023-05-10.",
+    "text": "I visited Osaka on 2023-05-10.",
     "fact_ids": [
      "f47"
     ]
@@ -10326,7 +10466,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f48"
     ]
@@ -10337,7 +10477,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is cooking.",
     "fact_ids": [
      "f49"
     ]
@@ -10348,7 +10488,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f50"
     ]
@@ -10359,7 +10499,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f51"
     ]
@@ -10370,7 +10510,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f52"
     ]
@@ -10381,7 +10521,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f53"
     ]
@@ -10392,7 +10532,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like ramen.",
+    "text": "I like dumplings.",
     "fact_ids": [
      "f54"
     ]
@@ -10403,7 +10543,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like dumplings.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f55"
     ]
@@ -10425,7 +10565,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I used to like falafel.",
+    "text": "I used to like paella.",
     "fact_ids": [
      "f57"
     ]
@@ -10436,7 +10576,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f58"
     ]
@@ -10447,7 +10587,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Cyrus",
-    "text": "I planned to visit Oslo but cancelled.",
+    "text": "I planned to visit Lisbon but cancelled.",
     "fact_ids": [
      "f59"
     ]
@@ -10458,7 +10598,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect coins.",
+    "text": "I collect vinyl records.",
     "fact_ids": [
      "f60"
     ]
@@ -10469,7 +10609,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect vinyl records.",
+    "text": "I collect jerseys.",
     "fact_ids": [
      "f61"
     ]
@@ -10480,7 +10620,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect jerseys.",
+    "text": "I collect model cars.",
     "fact_ids": [
      "f62"
     ]
@@ -10491,7 +10631,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I collect postcards.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f63"
     ]
@@ -10502,7 +10642,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Cairo on 2023-02-10.",
+    "text": "I visited Osaka on 2023-02-10.",
     "fact_ids": [
      "f64"
     ]
@@ -10513,7 +10653,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Kyoto on 2023-03-10.",
+    "text": "I visited Oslo on 2023-03-10.",
     "fact_ids": [
      "f65"
     ]
@@ -10524,7 +10664,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lisbon on 2023-04-10.",
+    "text": "I visited Perth on 2023-04-10.",
     "fact_ids": [
      "f66"
     ]
@@ -10535,7 +10675,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I visited Lima on 2023-05-10.",
+    "text": "I visited Denver on 2023-05-10.",
     "fact_ids": [
      "f67"
     ]
@@ -10546,7 +10686,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is kayaking.",
     "fact_ids": [
      "f68"
     ]
@@ -10557,7 +10697,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is chess.",
+    "text": "My hobby is birdwatching.",
     "fact_ids": [
      "f69"
     ]
@@ -10568,7 +10708,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "My hobby is running.",
+    "text": "My hobby is climbing.",
     "fact_ids": [
      "f70"
     ]
@@ -10579,7 +10719,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f71"
     ]
@@ -10590,7 +10730,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I adopted a pet named Miso.",
+    "text": "I adopted a pet named Pixel.",
     "fact_ids": [
      "f72"
     ]
@@ -10601,7 +10741,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f73"
     ]
@@ -10612,7 +10752,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f74"
     ]
@@ -10634,7 +10774,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I work as a engineer.",
+    "text": "I work as a baker.",
     "fact_ids": [
      "f76"
     ]
@@ -10645,7 +10785,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I used to like dumplings.",
+    "text": "I used to like ramen.",
     "fact_ids": [
      "f77"
     ]
@@ -10656,7 +10796,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I like paella.",
+    "text": "I like pierogi.",
     "fact_ids": [
      "f78"
     ]
@@ -10667,7 +10807,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Dana",
-    "text": "I planned to visit Denver but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f79"
     ]
@@ -10700,7 +10840,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I collect vinyl records.",
+    "text": "I collect comics.",
     "fact_ids": [
      "f82"
     ]
@@ -10722,7 +10862,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Kyoto on 2023-02-10.",
+    "text": "I visited Lima on 2023-02-10.",
     "fact_ids": [
      "f84"
     ]
@@ -10744,7 +10884,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Lima on 2023-04-10.",
+    "text": "I visited Denver on 2023-04-10.",
     "fact_ids": [
      "f86"
     ]
@@ -10755,7 +10895,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I visited Perth on 2023-05-10.",
+    "text": "I visited Lisbon on 2023-05-10.",
     "fact_ids": [
      "f87"
     ]
@@ -10766,7 +10906,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is birdwatching.",
+    "text": "My hobby is running.",
     "fact_ids": [
      "f88"
     ]
@@ -10777,7 +10917,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is kayaking.",
+    "text": "My hobby is pottery.",
     "fact_ids": [
      "f89"
     ]
@@ -10788,7 +10928,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "My hobby is cooking.",
+    "text": "My hobby is chess.",
     "fact_ids": [
      "f90"
     ]
@@ -10799,7 +10939,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Pixel.",
+    "text": "I adopted a pet named Clover.",
     "fact_ids": [
      "f91"
     ]
@@ -10810,7 +10950,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I adopted a pet named Clover.",
+    "text": "I adopted a pet named Miso.",
     "fact_ids": [
      "f92"
     ]
@@ -10821,7 +10961,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f93"
     ]
@@ -10843,7 +10983,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like ramen.",
+    "text": "I like tamales.",
     "fact_ids": [
      "f95"
     ]
@@ -10854,7 +10994,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I work as a teacher.",
+    "text": "I work as a nurse.",
     "fact_ids": [
      "f96"
     ]
@@ -10865,7 +11005,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I used to like pierogi.",
+    "text": "I used to like dumplings.",
     "fact_ids": [
      "f97"
     ]
@@ -10876,7 +11016,7 @@
     "idx": 1,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I like dumplings.",
+    "text": "I like paella.",
     "fact_ids": [
      "f98"
     ]
@@ -10887,7 +11027,7 @@
     "idx": 0,
     "date": "2023-03-01",
     "speaker": "Eli",
-    "text": "I planned to visit Osaka but cancelled.",
+    "text": "I planned to visit Kyoto but cancelled.",
     "fact_ids": [
      "f99"
     ]
@@ -10896,7 +11036,7 @@
   "questions": [
    {
     "question": "What items does Ari collect?",
-    "answer": "vinyl records, coins, postcards, model cars",
+    "answer": "comics, model cars, postcards, coins",
     "support_fact_ids": [
      "f0",
      "f1",
@@ -10919,7 +11059,7 @@
    },
    {
     "question": "Which places has Ari visited?",
-    "answer": "Oslo, Denver, Cairo, Kyoto",
+    "answer": "Lisbon, Kyoto, Oslo, Osaka",
     "support_fact_ids": [
      "f4",
      "f5",
@@ -10942,7 +11082,7 @@
    },
    {
     "question": "What hobbies does Ari have?",
-    "answer": "running, chess, pottery",
+    "answer": "painting, birdwatching, running",
     "support_fact_ids": [
      "f8",
      "f9",
@@ -10962,7 +11102,7 @@
    },
    {
     "question": "What pets does Ari have?",
-    "answer": "Kiwi, Pixel",
+    "answer": "Pixel, Kiwi",
     "support_fact_ids": [
      "f11",
      "f12"
@@ -10979,7 +11119,7 @@
    },
    {
     "question": "What foods does Ari currently like?",
-    "answer": "tamales, ramen, falafel",
+    "answer": "pierogi, paella, ramen",
     "support_fact_ids": [
      "f13",
      "f14",
@@ -11025,7 +11165,7 @@
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",
-    "answer": "Denver, Cairo",
+    "answer": "Kyoto, Oslo",
     "support_fact_ids": [
      "f5",
      "f6"
@@ -11041,7 +11181,7 @@
     ]
    },
    {
-    "question": "Does A collect vinyl records?",
+    "question": "Does A collect comics?",
     "answer": "yes",
     "support_fact_ids": [
      "f0"
@@ -11056,7 +11196,7 @@
    },
    {
     "question": "What items does Bea collect?",
-    "answer": "jerseys, postcards, model cars, cameras",
+    "answer": "cameras, sneakers, postcards, vinyl records",
     "support_fact_ids": [
      "f20",
      "f21",
@@ -11079,7 +11219,7 @@
    },
    {
     "question": "Which places has Bea visited?",
-    "answer": "Osaka, Lima, Cairo, Oslo",
+    "answer": "Denver, Oslo, Perth, Lisbon",
     "support_fact_ids": [
      "f24",
      "f25",
@@ -11102,7 +11242,7 @@
    },
    {
     "question": "What hobbies does Bea have?",
-    "answer": "birdwatching, climbing, pottery",
+    "answer": "running, climbing, cooking",
     "support_fact_ids": [
      "f28",
      "f29",
@@ -11122,7 +11262,7 @@
    },
    {
     "question": "What pets does Bea have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Kiwi",
     "support_fact_ids": [
      "f31",
      "f32"
@@ -11139,7 +11279,7 @@
    },
    {
     "question": "What foods does Bea currently like?",
-    "answer": "ramen, falafel, paella",
+    "answer": "falafel, ramen, pierogi",
     "support_fact_ids": [
      "f33",
      "f34",
@@ -11185,7 +11325,7 @@
    },
    {
     "question": "Which places did Bea visit between March 1 and April 30, 2023?",
-    "answer": "Lima, Cairo",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f25",
      "f26"
@@ -11201,7 +11341,7 @@
     ]
    },
    {
-    "question": "Does B collect jerseys?",
+    "question": "Does B collect cameras?",
     "answer": "yes",
     "support_fact_ids": [
      "f20"
@@ -11216,7 +11356,7 @@
    },
    {
     "question": "What items does Cyrus collect?",
-    "answer": "model cars, jerseys, cameras, coins",
+    "answer": "coins, model cars, jerseys, comics",
     "support_fact_ids": [
      "f40",
      "f41",
@@ -11239,7 +11379,7 @@
    },
    {
     "question": "Which places has Cyrus visited?",
-    "answer": "Denver, Cairo, Perth, Kyoto",
+    "answer": "Lima, Oslo, Perth, Osaka",
     "support_fact_ids": [
      "f44",
      "f45",
@@ -11262,7 +11402,7 @@
    },
    {
     "question": "What hobbies does Cyrus have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "pottery, cooking, kayaking",
     "support_fact_ids": [
      "f48",
      "f49",
@@ -11282,7 +11422,7 @@
    },
    {
     "question": "What pets does Cyrus have?",
-    "answer": "Pixel, Miso",
+    "answer": "Clover, Pixel",
     "support_fact_ids": [
      "f51",
      "f52"
@@ -11299,7 +11439,7 @@
    },
    {
     "question": "What foods does Cyrus currently like?",
-    "answer": "paella, ramen, dumplings",
+    "answer": "pierogi, dumplings, tamales",
     "support_fact_ids": [
      "f53",
      "f54",
@@ -11345,7 +11485,7 @@
    },
    {
     "question": "Which places did Cyrus visit between March 1 and April 30, 2023?",
-    "answer": "Cairo, Perth",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f45",
      "f46"
@@ -11361,7 +11501,7 @@
     ]
    },
    {
-    "question": "Does Cy collect model cars?",
+    "question": "Does Cy collect coins?",
     "answer": "yes",
     "support_fact_ids": [
      "f40"
@@ -11376,7 +11516,7 @@
    },
    {
     "question": "What items does Dana collect?",
-    "answer": "coins, vinyl records, jerseys, postcards",
+    "answer": "vinyl records, jerseys, model cars, comics",
     "support_fact_ids": [
      "f60",
      "f61",
@@ -11399,7 +11539,7 @@
    },
    {
     "question": "Which places has Dana visited?",
-    "answer": "Cairo, Kyoto, Lisbon, Lima",
+    "answer": "Osaka, Oslo, Perth, Denver",
     "support_fact_ids": [
      "f64",
      "f65",
@@ -11422,7 +11562,7 @@
    },
    {
     "question": "What hobbies does Dana have?",
-    "answer": "birdwatching, chess, running",
+    "answer": "kayaking, birdwatching, climbing",
     "support_fact_ids": [
      "f68",
      "f69",
@@ -11442,7 +11582,7 @@
    },
    {
     "question": "What pets does Dana have?",
-    "answer": "Clover, Miso",
+    "answer": "Miso, Pixel",
     "support_fact_ids": [
      "f71",
      "f72"
@@ -11459,7 +11599,7 @@
    },
    {
     "question": "What foods does Dana currently like?",
-    "answer": "paella, ramen, falafel",
+    "answer": "pierogi, tamales, falafel",
     "support_fact_ids": [
      "f73",
      "f74",
@@ -11505,7 +11645,7 @@
    },
    {
     "question": "Which places did Dana visit between March 1 and April 30, 2023?",
-    "answer": "Kyoto, Lisbon",
+    "answer": "Oslo, Perth",
     "support_fact_ids": [
      "f65",
      "f66"
@@ -11521,7 +11661,7 @@
     ]
    },
    {
-    "question": "Does Dee collect coins?",
+    "question": "Does Dee collect vinyl records?",
     "answer": "yes",
     "support_fact_ids": [
      "f60"
@@ -11536,7 +11676,7 @@
    },
    {
     "question": "What items does Eli collect?",
-    "answer": "postcards, jerseys, vinyl records, cameras",
+    "answer": "postcards, jerseys, comics, cameras",
     "support_fact_ids": [
      "f80",
      "f81",
@@ -11559,7 +11699,7 @@
    },
    {
     "question": "Which places has Eli visited?",
-    "answer": "Kyoto, Oslo, Lima, Perth",
+    "answer": "Lima, Oslo, Denver, Lisbon",
     "support_fact_ids": [
      "f84",
      "f85",
@@ -11582,7 +11722,7 @@
    },
    {
     "question": "What hobbies does Eli have?",
-    "answer": "birdwatching, kayaking, cooking",
+    "answer": "running, pottery, chess",
     "support_fact_ids": [
      "f88",
      "f89",
@@ -11602,7 +11742,7 @@
    },
    {
     "question": "What pets does Eli have?",
-    "answer": "Pixel, Clover",
+    "answer": "Clover, Miso",
     "support_fact_ids": [
      "f91",
      "f92"
@@ -11619,7 +11759,7 @@
    },
    {
     "question": "What foods does Eli currently like?",
-    "answer": "dumplings, falafel, ramen",
+    "answer": "paella, falafel, tamales",
     "support_fact_ids": [
      "f93",
      "f94",
@@ -11665,7 +11805,7 @@
    },
    {
     "question": "Which places did Eli visit between March 1 and April 30, 2023?",
-    "answer": "Oslo, Lima",
+    "answer": "Oslo, Denver",
     "support_fact_ids": [
      "f85",
      "f86"
@@ -11702,20 +11842,40 @@
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Ari collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Bea collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Bea collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "What items does Cyrus collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Cyrus collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Dana collect?",
     "attribution_change_changes_answer": true
    },
    {
+    "question": "What items does Dana collect?",
+    "negation_change_changes_answer": true
+   },
+   {
     "question": "What items does Eli collect?",
     "attribution_change_changes_answer": true
+   },
+   {
+    "question": "What items does Eli collect?",
+    "negation_change_changes_answer": true
    },
    {
     "question": "Which places did Ari visit between March 1 and April 30, 2023?",

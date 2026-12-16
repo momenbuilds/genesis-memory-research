@@ -1,5 +1,9 @@
 # Phase 15 handoff
 
+> **Erratum (Phase 16):** the synthetic 19/50 vs 18/50 result discussed below
+> is invalid due to a speaker-attribution defect.  See
+> `PHASE_15_BENCHMARK_ERRATUM.md`; do not use it as evidence against v11.
+
 Resume files: `PROJECT_STATE.md`, this file,
 `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md`,
 `phase15/SEMANTIC_INTERFERENCE_MATHEMATICS.tex`,

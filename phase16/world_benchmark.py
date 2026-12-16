@@ -155,11 +155,11 @@ def queries(facts):
                   "kind": kind, "evidence": [f.source_turn for f in supports if f.source_turn]})
         n += 1
     for p in PEOPLE:
-        poss = [f for f in facts if f.entity == p and f.predicate == "possesses"]
-        vis = [f for f in facts if f.entity == p and f.predicate == "visited" and f.modality == "asserted"]
-        hob = [f for f in facts if f.entity == p and f.predicate == "hobby"]
-        pet = [f for f in facts if f.entity == p and f.predicate == "pet"]
-        foods_now = [f for f in facts if f.entity == p and f.predicate == "likes_food" and (f.valid_to is None or f.valid_to >= now)]
+        poss = [f for f in facts if f.entity == p and f.predicate == "possesses" and not f.negated]
+        vis = [f for f in facts if f.entity == p and f.predicate == "visited" and f.modality == "asserted" and not f.negated]
+        hob = [f for f in facts if f.entity == p and f.predicate == "hobby" and not f.negated]
+        pet = [f for f in facts if f.entity == p and f.predicate == "pet" and not f.negated]
+        foods_now = [f for f in facts if f.entity == p and f.predicate == "likes_food" and not f.negated and (f.valid_to is None or f.valid_to >= now)]
         U=lambda xs: list(dict.fromkeys(x.value for x in xs))
         add(f"What items does {p} collect?", ", ".join(U(poss)), poss, "possessions")
         add(f"Which places has {p} visited?", ", ".join(U(vis)), vis, "visits")
@@ -212,6 +212,10 @@ def counterfactual_checks(facts, qs):
         new_ans = ", ".join(x.value for x in facts if x.entity == old_entity and x.predicate == "possesses")
         f.entity = old_entity
         checks.append({"question": q["question"], "attribution_change_changes_answer": new_ans != q["answer"]})
+        f.negated = True
+        neg_ans = ", ".join(x.value for x in facts if x.entity == old_entity and x.predicate == "possesses" and not x.negated)
+        f.negated = False
+        checks.append({"question": q["question"], "negation_change_changes_answer": neg_ans != q["answer"]})
     for q in qs:
         if q["kind"] != "temporal": continue
         if q["support_fact_ids"]:
@@ -236,7 +240,7 @@ def build(seed, modes):
 if __name__ == "__main__":
     dev = build(1601, ["A_one_per_turn", "B_multi_separate_sentences", "C_multi_single_sentence",
                        "D_related", "E_unrelated", "F_contradictions", "G_distributed", "H_aliases"])
-    ev = build(1604, [m["mode"] for m in dev])
+    ev = build(1605, [m["mode"] for m in dev])
     (HERE / "data" / "world_dev.json").write_text(json.dumps(dev, indent=1))
     (HERE / "data" / "world_eval.json").write_text(json.dumps(ev, indent=1))
     err = sum(len(m["validation_errors"]) for m in dev + ev)
