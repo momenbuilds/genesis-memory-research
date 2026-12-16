@@ -13,8 +13,8 @@ Updated after resumption on 2026-12-16 (local Cairo). Read with
 | reconciled at resumption | 5.7264 | sum |
 | absolute cap | 19.6995 | `phase7/sm_proxy.py` BUDGET |
 | conservative ledger guard | 19.44 | `GENESIS_LEDGER_CAP` default |
-| phase-13 RAG conv-44 delta | +0.1197 | 5.5966 → 5.7163 |
-| ledger after conv-44 RAG | 5.7163 | live |
+| phase-13 RAG batch deltas | +0.1197 (44), +0.1101 (47), +0.1127 (48), +0.1001 (49), +0.1043 (50) | ledger 6.1435 |
+| ledger after RAG batch | 6.1435 | live; reconciled 6.2733 |
 
 All figures in the resume prompt match the records. The guard leaves ≈13.72
 USD of ledger headroom under 19.44.
@@ -25,9 +25,10 @@ USD of ledger headroom under 19.44.
   `genesis_c`: **86/120 (71.7%)** vs **80/120 (66.7%)**; paired 10–4,
   sign p=0.1796; per-conversation v7 55–95%; conversation-cluster bootstrap
   95% CI **[62.5%, 82.5%]**.
-- RAG baseline: conv-43 12/20, conv-44 13/20, both ~9,000 context tokens.
-  Remaining RAG conversations are running from the saved protocol; completed
-  paid runs are never repeated (the batch takes the remaining conv ids).
+- RAG baseline complete: 81/120 (67.5%), 8,727 context tokens, 2,316 ms
+  search; per conversation 12/13/11/16/13/16.  Paired v7 vs RAG 17-12,
+  sign p=0.458: no significant difference at 5.4x the context cost.
+  Completed paid runs are never repeated.
 - Compact hybrid records (`genesis_c`), including the conv-50 `genesis_c2`
   retry, are in `phase13/frozen_results.json`; do not re-run them.
 
@@ -75,8 +76,7 @@ $19.6995 experimental cap.
 
 ## Next actions
 
-1. Finish RAG for conv-47/48/49/50 from the batch already running; analyze
-   paired v7 vs RAG across six conversations.
+1. RAG complete; analyze paired v7 vs RAG across six conversations.
 2. Run dev arms on conv-41 (v7 reference, genesis8, genesis9), then decide
    whether coverage retrieval beats v7 at comparable tokens.
 3. Local embedding validation on conv-41 (offline, free) with the ONNX venv.

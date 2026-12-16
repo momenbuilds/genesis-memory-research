@@ -1,0 +1,3 @@
+Connection to 127.0.0.1 port 6767 [tcp/bmc-perf-agent] succeeded!
+RUN mb-dev-supermemory_existing-sm ledger=6.3519
+DONE mb-dev-supermemory_existing-sm ledger=6.5562

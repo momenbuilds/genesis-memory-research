@@ -44,6 +44,28 @@
             "total": 4
           }
         }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-43-rag",
+        "correct": 12,
+        "n": 20,
+        "accuracy": 0.6,
+        "avg_context_tokens": 9058,
+        "mean_search_ms": 1892,
+        "by_type": {
+          "multi-hop": {
+            "correct": 8,
+            "total": 11
+          },
+          "open-domain": {
+            "correct": 1,
+            "total": 5
+          },
+          "temporal": {
+            "correct": 3,
+            "total": 4
+          }
+        }
       }
     },
     "conv-44": {
@@ -90,6 +112,28 @@
             "total": 1
           }
         }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-44-rag",
+        "correct": 13,
+        "n": 20,
+        "accuracy": 0.65,
+        "avg_context_tokens": 8973,
+        "mean_search_ms": 2344,
+        "by_type": {
+          "temporal": {
+            "correct": 10,
+            "total": 11
+          },
+          "multi-hop": {
+            "correct": 3,
+            "total": 8
+          },
+          "open-domain": {
+            "correct": 0,
+            "total": 1
+          }
+        }
       }
     },
     "conv-47": {
@@ -129,6 +173,28 @@
           },
           "temporal": {
             "correct": 6,
+            "total": 7
+          },
+          "multi-hop": {
+            "correct": 3,
+            "total": 6
+          }
+        }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-47-rag",
+        "correct": 11,
+        "n": 20,
+        "accuracy": 0.55,
+        "avg_context_tokens": 8857,
+        "mean_search_ms": 3370,
+        "by_type": {
+          "open-domain": {
+            "correct": 3,
+            "total": 7
+          },
+          "temporal": {
+            "correct": 5,
             "total": 7
           },
           "multi-hop": {
@@ -190,6 +256,32 @@
             "total": 2
           }
         }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-48-rag",
+        "correct": 16,
+        "n": 20,
+        "accuracy": 0.8,
+        "avg_context_tokens": 9351,
+        "mean_search_ms": 1966,
+        "by_type": {
+          "temporal": {
+            "correct": 8,
+            "total": 9
+          },
+          "multi-hop": {
+            "correct": 4,
+            "total": 6
+          },
+          "open-domain": {
+            "correct": 2,
+            "total": 3
+          },
+          "single-hop": {
+            "correct": 2,
+            "total": 2
+          }
+        }
       }
     },
     "conv-49": {
@@ -229,6 +321,28 @@
           },
           "temporal": {
             "correct": 4,
+            "total": 5
+          },
+          "open-domain": {
+            "correct": 2,
+            "total": 3
+          }
+        }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-49-rag",
+        "correct": 13,
+        "n": 20,
+        "accuracy": 0.65,
+        "avg_context_tokens": 7817,
+        "mean_search_ms": 2461,
+        "by_type": {
+          "multi-hop": {
+            "correct": 9,
+            "total": 12
+          },
+          "temporal": {
+            "correct": 2,
             "total": 5
           },
           "open-domain": {
@@ -282,6 +396,28 @@
             "total": 3
           }
         }
+      },
+      "rag": {
+        "run_id": "mb-p13-conv-50-rag",
+        "correct": 16,
+        "n": 20,
+        "accuracy": 0.8,
+        "avg_context_tokens": 8308,
+        "mean_search_ms": 1862,
+        "by_type": {
+          "temporal": {
+            "correct": 8,
+            "total": 9
+          },
+          "multi-hop": {
+            "correct": 6,
+            "total": 8
+          },
+          "open-domain": {
+            "correct": 2,
+            "total": 3
+          }
+        }
       }
     }
   },
@@ -325,6 +461,26 @@
       ],
       "avg_context_tokens": 1587.5,
       "mean_search_ms": 1166.2
+    },
+    "rag": {
+      "correct": 81,
+      "n": 120,
+      "accuracy": 0.675,
+      "per_conversation": [
+        12,
+        13,
+        11,
+        16,
+        13,
+        16
+      ],
+      "mean_of_conversation_accuracies": 0.675,
+      "wilson95": [
+        0.587,
+        0.752
+      ],
+      "avg_context_tokens": 8727.3,
+      "mean_search_ms": 2315.8
     }
   },
   "paired": {
@@ -333,6 +489,12 @@
       "losses_a": 4,
       "ties": 106,
       "sign_p": 0.1796
+    },
+    "genesis7_vs_rag": {
+      "wins_a": 17,
+      "losses_a": 12,
+      "ties": 91,
+      "sign_p": 0.4583
     }
   }
 }

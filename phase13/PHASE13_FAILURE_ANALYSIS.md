@@ -11,7 +11,7 @@ reports by `phase13/failure_analysis.py`; no paid calls).
 |---|---|---|---|
 | Genesis v7 (dense turn retrieval, compact context) | 86/120 | 71.7% | [62.5%, 82.5%] |
 | compact hybrid (`genesis_c`) | 80/120 | 66.7% | — |
-| RAG (conv-43/44 complete so far) | 25/40 | 62.5% | — |
+| RAG (all six) | 81/120 | 67.5% | [59.0%, 75.2%] (Wilson) |
 
 Per-conversation v7 accuracy ranges 55%–95% (SD 14 points); pooled
 question-level Wilson intervals are narrower than the conversation-cluster
@@ -25,6 +25,11 @@ interval and understate generalisation uncertainty.
 | open-domain | 9/22 | 59% |
 | temporal | 9/45 | 80% |
 | single-hop | 0/2 | 100% |
+
+RAG by type: multi-hop 33/51 (65%), open-domain 10/22 (45%), temporal
+36/45 (80%).  RAG spends 8,727 context tokens and 2,316 ms of search per
+question, against v7's 1,619 and 1,092.  Paired v7 vs RAG is 17-12 (sign
+p=0.458): not significant, and the 5.4x context cost buys no gain.
 
 Retrieval hit@k is 0.95 on correct answers and 0.79 on wrong ones, so pure
 "nothing relevant retrieved" explains only a minority.

@@ -1,0 +1,4 @@
+RUN mb-dev-genesis7-dev1 ledger=6.1435
+DONE mb-dev-genesis7-dev1 ledger=6.3519
+RUN mb-dev-genesis8-dev1 ledger=6.3519
+mb-dev-genesis8-dev1 failed

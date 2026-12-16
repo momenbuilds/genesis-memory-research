@@ -20,8 +20,7 @@ reader/judge protocol.  A compact dense-turn system (Genesis v7) is compared
 with a hybrid, a standard RAG pipeline, and a self-hosted Supermemory store on
 LoCoMo conversations.  On a precommitted six-conversation frozen partition
 (120 questions), v7 scores 86/120 (71.7\%), the compact hybrid 80/120
-(66.7\%), and the RAG baseline is in the same band at roughly nine times the
-context.  The conversation-cluster bootstrap interval for v7 is
+(66.7\%), and the RAG baseline is 81/120 (67.5\%) at 5.4 times the context.  The conversation-cluster bootstrap interval for v7 is
 $[62.5\%,82.5\%]$, so no universal superiority is claimed.  An error audit
 shows that the largest single failure mechanism is incomplete evidence
 coverage on list and counting questions: in all 12 such errors the retrieved
@@ -84,11 +83,10 @@ system & correct & accuracy & context tokens & search ms \\
 \midrule
 Genesis v7 & 86/120 & 71.7\% & 1{,}619 & 1{,}092 \\
 compact hybrid & 80/120 & 66.7\% & 1{,}589 & 1{,}116 \\
-RAG (partial; 5 conv) & -- & -- & 8{,}900 & 1{,}892 \\
+RAG & 81/120 & 67.5\% & 8{,}727 & 2{,}316 \\
 \bottomrule
 \end{tabular}
-\caption{Frozen six-conversation results.  RAG rows are completed in the
-Phase-13 batch; final numbers replace the placeholder.}
+\caption{Frozen six-conversation results.  Paired v7 vs RAG is 17--12, sign $p=0.458$.}
 \end{table}
 
 Per-conversation v7 accuracy is 55, 65, 65, 95, 70 and 80 percent.  The
