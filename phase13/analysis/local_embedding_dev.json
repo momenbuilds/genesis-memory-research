@@ -1,0 +1,30 @@
+{
+ "turns": 663,
+ "questions": 60,
+ "models": {
+  "bge-small-en-v1.5": {
+   "init_ms": 292.7,
+   "ingest_ms": 5797.3,
+   "query_ms": {
+    "mean": 5.05,
+    "p95": 6.39
+   },
+   "all_gold@20": "37/60",
+   "any_gold@20": "45/60",
+   "all_gold@30": "39/60",
+   "any_gold@30": "47/60"
+  },
+  "bge-base-en-v1.5": {
+   "init_ms": 318.7,
+   "ingest_ms": 17418.1,
+   "query_ms": {
+    "mean": 11.16,
+    "p95": 14.03
+   },
+   "all_gold@20": "36/60",
+   "any_gold@20": "46/60",
+   "all_gold@30": "41/60",
+   "any_gold@30": "49/60"
+  }
+ }
+}
