@@ -1,20 +1,20 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 16)
+# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 17)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
 
 ## Current milestone
 
-**Phase 16 complete for its precommitted stage.** Phase-15 synthetic benchmark
-withdrawn by erratum (speaker-attribution defect). Corrected world-state
-benchmark validates sentence decomposition (support 0.900→0.938 where facts
-span sentences) and an oracle fact index (1.000 support at 5–13% of turn
-words). Equal-character ablation: v11 18/30 vs v7 14/30 (p=0.219), so v11 is
-promising but unconfirmed. **v7 remains the validated default.** Sealed
-LongMemEval-S not opened. Phase-16 spend 0.1175 (ledger 7.5359; reconciled
-7.6657). Read `PHASE_16_HANDOFF.md` and `PHASE_15_BENCHMARK_ERRATUM.md`.
+**Phase 17 complete for its precommitted stage.** Phase-16 sentence-budget
+defect reproduced; sentence gain withdrawn. Actual FactIndex API tested
+(40/40 unique, 320/320 repeated oracle, provenance 320/320). Real extraction audit
+on 100 LoCoMo turns: precision .464 / recall .394, speaker 1.00, unsupported 0;
+batch extractor failed 224/260 requests. Rule-fact v12 tied v7 14/30. v7 remains
+default; v11/v12 unconfirmed; sealed LongMemEval-S not opened. Phase-17 spend
+0.9028 (Stage-B cap exceeded by .1528; recorded). Ledger 8.4387; reconciled
+8.5685. Read `PHASE_17_HANDOFF.md`.
 
-## Prior milestone## Prior milestone## Prior milestone
+## Prior milestone## Prior milestone## Prior milestone## Prior milestone
 
 **Phase 13 complete on branch `deepseek-phase13` (from Phase 12).**
 Frozen six: v7 86/120 (71.7%), hybrid 80/120 (66.7%), RAG 81/120 (67.5%).

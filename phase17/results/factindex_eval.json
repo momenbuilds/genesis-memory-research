@@ -1,0 +1,4230 @@
+{
+ "repeated_n": 320,
+ "repeated_exact": 320,
+ "unique_n": 40,
+ "unique_exact": 40,
+ "provenance_ok": 320,
+ "provenance_missing": 0,
+ "rows": [
+  {
+   "mode": "A_one_per_turn",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1",
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5",
+    "s1:t6",
+    "s1:t7"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t10",
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t11",
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t13",
+    "s1:t14",
+    "s1:t15",
+    "s1:t18"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5",
+    "s1:t6",
+    "s1:t7"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t5",
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1",
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t20",
+    "s1:t21",
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t24",
+    "s1:t25",
+    "s1:t26",
+    "s1:t27"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t28",
+    "s1:t29",
+    "s1:t30"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t31",
+    "s1:t32"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t33",
+    "s1:t34",
+    "s1:t35",
+    "s1:t38"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t24",
+    "s1:t25",
+    "s1:t26",
+    "s1:t27"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t25",
+    "s1:t26"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t20",
+    "s1:t21",
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t40",
+    "s1:t41",
+    "s1:t42",
+    "s1:t43"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t44",
+    "s1:t45",
+    "s1:t46",
+    "s1:t47"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t48",
+    "s1:t49",
+    "s1:t50"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t51",
+    "s1:t52"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t53",
+    "s1:t54",
+    "s1:t55",
+    "s1:t58"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t44",
+    "s1:t45",
+    "s1:t46",
+    "s1:t47"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t45",
+    "s1:t46"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t40",
+    "s1:t41",
+    "s1:t42",
+    "s1:t43"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t60",
+    "s1:t61",
+    "s1:t62",
+    "s1:t63"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t64",
+    "s1:t65",
+    "s1:t66",
+    "s1:t67"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t68",
+    "s1:t69",
+    "s1:t70"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t71",
+    "s1:t72"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t73",
+    "s1:t74",
+    "s1:t75",
+    "s1:t78"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t64",
+    "s1:t65",
+    "s1:t66",
+    "s1:t67"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t65",
+    "s1:t66"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t60",
+    "s1:t61",
+    "s1:t62",
+    "s1:t63"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t80",
+    "s1:t81",
+    "s1:t82",
+    "s1:t83"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t84",
+    "s1:t85",
+    "s1:t86",
+    "s1:t87"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t88",
+    "s1:t89",
+    "s1:t90"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t91",
+    "s1:t92"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t93",
+    "s1:t94",
+    "s1:t95",
+    "s1:t98"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t84",
+    "s1:t85",
+    "s1:t86",
+    "s1:t87"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t85",
+    "s1:t86"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "A_one_per_turn",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t80",
+    "s1:t81",
+    "s1:t82",
+    "s1:t83"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t3",
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t7"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t7",
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t10"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t13",
+    "s1:t14"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t10"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t17",
+    "s1:t18"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t18",
+    "s1:t19"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t22"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t23",
+    "s1:t24"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "B_multi_separate_sentences",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t3",
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t7"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t7",
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t10"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t13",
+    "s1:t14"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t10"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t17",
+    "s1:t18"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t18",
+    "s1:t19"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t22"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t23",
+    "s1:t24"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t21"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "C_multi_single_sentence",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t5",
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t13",
+    "s1:t14"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t19"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t21",
+    "s1:t22"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t24"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t25"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t27"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t28"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t29",
+    "s1:t30"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t25"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t25"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t24"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t32"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t33"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t35"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t36"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t37",
+    "s1:t38"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t33"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t33"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "D_related",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t32"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t1",
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t5",
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t6",
+    "s1:t7"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t10",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t10",
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t13",
+    "s1:t14"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t14",
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t12"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t16",
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t17",
+    "s1:t18"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t18",
+    "s1:t19"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t16",
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t16",
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "E_unrelated",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t1",
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s1:t2",
+    "s1:t3"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t3",
+    "s1:t4"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s1:t4",
+    "s1:t5",
+    "s1:t6"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t1",
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s1:t1",
+    "s1:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s1:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s1:t7",
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s1:t10",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s1:t10",
+    "s1:t11"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s1:t11",
+    "s1:t12",
+    "s1:t13"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t8",
+    "s1:t9"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t7",
+    "s1:t8"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t14",
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s1:t15",
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s1:t16",
+    "s1:t17"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t17",
+    "s1:t18"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t18",
+    "s1:t19",
+    "s1:t20"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t15",
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t15",
+    "s1:t16"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t14",
+    "s1:t15"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s1:t21",
+    "s1:t22"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s1:t23",
+    "s1:t24"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s1:t24",
+    "s1:t25"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s1:t25",
+    "s1:t26",
+    "s1:t27"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s1:t22",
+    "s1:t23"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t21",
+    "s1:t22"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s1:t28",
+    "s1:t29"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s1:t29",
+    "s1:t30"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s1:t30",
+    "s1:t31"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s1:t31",
+    "s1:t32"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s1:t32",
+    "s1:t33",
+    "s1:t34"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s1:t29",
+    "s1:t30"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s1:t29",
+    "s1:t30"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "F_contradictions",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t28",
+    "s1:t29"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s5:t0",
+    "s5:t1",
+    "s5:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s13:t0",
+    "s9:t0",
+    "s9:t1",
+    "s9:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s13:t1",
+    "s13:t2",
+    "s17:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s17:t1",
+    "s17:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s21:t0",
+    "s21:t1",
+    "s21:t2",
+    "s25:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s13:t0",
+    "s9:t0",
+    "s9:t1",
+    "s9:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s9:t1",
+    "s9:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s5:t0",
+    "s5:t1",
+    "s5:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s29:t1",
+    "s29:t2",
+    "s33:t0",
+    "s33:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s33:t2",
+    "s37:t0",
+    "s37:t1",
+    "s37:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s41:t0",
+    "s41:t1",
+    "s41:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s45:t0",
+    "s45:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s45:t2",
+    "s49:t0",
+    "s49:t1",
+    "s53:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s33:t2",
+    "s37:t0",
+    "s37:t1",
+    "s37:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s37:t0",
+    "s37:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s29:t1",
+    "s29:t2",
+    "s33:t0",
+    "s33:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s57:t0",
+    "s57:t1",
+    "s57:t2",
+    "s61:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s61:t1",
+    "s61:t2",
+    "s65:t0",
+    "s65:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s65:t2",
+    "s69:t0",
+    "s69:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s69:t2",
+    "s73:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s73:t1",
+    "s73:t2",
+    "s77:t0",
+    "s81:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s61:t1",
+    "s61:t2",
+    "s65:t0",
+    "s65:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s61:t2",
+    "s65:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s57:t0",
+    "s57:t1",
+    "s57:t2",
+    "s61:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s81:t2",
+    "s85:t0",
+    "s85:t1",
+    "s85:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s89:t0",
+    "s89:t1",
+    "s89:t2",
+    "s93:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s93:t1",
+    "s93:t2",
+    "s97:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s97:t1",
+    "s97:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s101:t0",
+    "s101:t1",
+    "s101:t2",
+    "s105:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s89:t0",
+    "s89:t1",
+    "s89:t2",
+    "s93:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s89:t1",
+    "s89:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s81:t2",
+    "s85:t0",
+    "s85:t1",
+    "s85:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s109:t1",
+    "s109:t2",
+    "s113:t0",
+    "s113:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s113:t2",
+    "s117:t0",
+    "s117:t1",
+    "s117:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s121:t0",
+    "s121:t1",
+    "s121:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s125:t0",
+    "s125:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s125:t2",
+    "s129:t0",
+    "s129:t1",
+    "s133:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s113:t2",
+    "s117:t0",
+    "s117:t1",
+    "s117:t2"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s117:t0",
+    "s117:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "G_distributed",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s109:t1",
+    "s109:t2",
+    "s113:t0",
+    "s113:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What items does Ari collect?",
+   "kind": "possessions",
+   "gold": "comics, model cars, postcards, coins",
+   "got": "comics, model cars, postcards, coins",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s3:t0",
+    "s3:t1",
+    "s5:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places has Ari visited?",
+   "kind": "visits",
+   "gold": "Lisbon, Kyoto, Oslo, Osaka",
+   "got": "Lisbon, Kyoto, Oslo, Osaka",
+   "exact": true,
+   "provenance": [
+    "s5:t1",
+    "s7:t0",
+    "s7:t1",
+    "s9:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What hobbies does Ari have?",
+   "kind": "hobbies",
+   "gold": "painting, birdwatching, running",
+   "got": "painting, birdwatching, running",
+   "exact": true,
+   "provenance": [
+    "s11:t0",
+    "s11:t1",
+    "s9:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What pets does Ari have?",
+   "kind": "pets",
+   "gold": "Pixel, Kiwi",
+   "got": "Pixel, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s13:t0",
+    "s13:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What foods does Ari currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, paella, ramen",
+   "got": "pierogi, paella, ramen",
+   "exact": true,
+   "provenance": [
+    "s15:t0",
+    "s15:t1",
+    "s17:t0",
+    "s19:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "How many places has Ari visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s5:t1",
+    "s7:t0",
+    "s7:t1",
+    "s9:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places did Ari visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Kyoto, Oslo",
+   "got": "Kyoto, Oslo",
+   "exact": true,
+   "provenance": [
+    "s7:t0",
+    "s7:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Does A collect comics?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s1:t0",
+    "s3:t0",
+    "s3:t1",
+    "s5:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What items does Bea collect?",
+   "kind": "possessions",
+   "gold": "cameras, sneakers, postcards, vinyl records",
+   "got": "cameras, sneakers, postcards, vinyl records",
+   "exact": true,
+   "provenance": [
+    "s21:t1",
+    "s23:t0",
+    "s23:t1",
+    "s25:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places has Bea visited?",
+   "kind": "visits",
+   "gold": "Denver, Oslo, Perth, Lisbon",
+   "got": "Denver, Oslo, Perth, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s25:t1",
+    "s27:t0",
+    "s27:t1",
+    "s29:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What hobbies does Bea have?",
+   "kind": "hobbies",
+   "gold": "running, climbing, cooking",
+   "got": "running, climbing, cooking",
+   "exact": true,
+   "provenance": [
+    "s29:t1",
+    "s31:t0",
+    "s31:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What pets does Bea have?",
+   "kind": "pets",
+   "gold": "Clover, Kiwi",
+   "got": "Clover, Kiwi",
+   "exact": true,
+   "provenance": [
+    "s33:t0",
+    "s33:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What foods does Bea currently like?",
+   "kind": "current_preference",
+   "gold": "falafel, ramen, pierogi",
+   "got": "falafel, ramen, pierogi",
+   "exact": true,
+   "provenance": [
+    "s35:t0",
+    "s35:t1",
+    "s37:t0",
+    "s39:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "How many places has Bea visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s25:t1",
+    "s27:t0",
+    "s27:t1",
+    "s29:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places did Bea visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s27:t0",
+    "s27:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Does B collect cameras?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s21:t1",
+    "s23:t0",
+    "s23:t1",
+    "s25:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What items does Cyrus collect?",
+   "kind": "possessions",
+   "gold": "coins, model cars, jerseys, comics",
+   "got": "coins, model cars, jerseys, comics",
+   "exact": true,
+   "provenance": [
+    "s41:t1",
+    "s43:t0",
+    "s43:t1",
+    "s45:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places has Cyrus visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Perth, Osaka",
+   "got": "Lima, Oslo, Perth, Osaka",
+   "exact": true,
+   "provenance": [
+    "s45:t1",
+    "s47:t0",
+    "s47:t1",
+    "s49:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What hobbies does Cyrus have?",
+   "kind": "hobbies",
+   "gold": "pottery, cooking, kayaking",
+   "got": "pottery, cooking, kayaking",
+   "exact": true,
+   "provenance": [
+    "s49:t1",
+    "s51:t0",
+    "s51:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What pets does Cyrus have?",
+   "kind": "pets",
+   "gold": "Clover, Pixel",
+   "got": "Clover, Pixel",
+   "exact": true,
+   "provenance": [
+    "s53:t0",
+    "s53:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What foods does Cyrus currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, dumplings, tamales",
+   "got": "pierogi, dumplings, tamales",
+   "exact": true,
+   "provenance": [
+    "s55:t0",
+    "s55:t1",
+    "s57:t0",
+    "s59:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "How many places has Cyrus visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s45:t1",
+    "s47:t0",
+    "s47:t1",
+    "s49:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places did Cyrus visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s47:t0",
+    "s47:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Does Cy collect coins?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s41:t1",
+    "s43:t0",
+    "s43:t1",
+    "s45:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What items does Dana collect?",
+   "kind": "possessions",
+   "gold": "vinyl records, jerseys, model cars, comics",
+   "got": "vinyl records, jerseys, model cars, comics",
+   "exact": true,
+   "provenance": [
+    "s61:t1",
+    "s63:t0",
+    "s63:t1",
+    "s65:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places has Dana visited?",
+   "kind": "visits",
+   "gold": "Osaka, Oslo, Perth, Denver",
+   "got": "Osaka, Oslo, Perth, Denver",
+   "exact": true,
+   "provenance": [
+    "s65:t1",
+    "s67:t0",
+    "s67:t1",
+    "s69:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What hobbies does Dana have?",
+   "kind": "hobbies",
+   "gold": "kayaking, birdwatching, climbing",
+   "got": "kayaking, birdwatching, climbing",
+   "exact": true,
+   "provenance": [
+    "s69:t1",
+    "s71:t0",
+    "s71:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What pets does Dana have?",
+   "kind": "pets",
+   "gold": "Miso, Pixel",
+   "got": "Miso, Pixel",
+   "exact": true,
+   "provenance": [
+    "s73:t0",
+    "s73:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What foods does Dana currently like?",
+   "kind": "current_preference",
+   "gold": "pierogi, tamales, falafel",
+   "got": "pierogi, tamales, falafel",
+   "exact": true,
+   "provenance": [
+    "s75:t0",
+    "s75:t1",
+    "s77:t0",
+    "s79:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "How many places has Dana visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s65:t1",
+    "s67:t0",
+    "s67:t1",
+    "s69:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places did Dana visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Perth",
+   "got": "Oslo, Perth",
+   "exact": true,
+   "provenance": [
+    "s67:t0",
+    "s67:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Does Dee collect vinyl records?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s61:t1",
+    "s63:t0",
+    "s63:t1",
+    "s65:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What items does Eli collect?",
+   "kind": "possessions",
+   "gold": "postcards, jerseys, comics, cameras",
+   "got": "postcards, jerseys, comics, cameras",
+   "exact": true,
+   "provenance": [
+    "s81:t1",
+    "s83:t0",
+    "s83:t1",
+    "s85:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places has Eli visited?",
+   "kind": "visits",
+   "gold": "Lima, Oslo, Denver, Lisbon",
+   "got": "Lima, Oslo, Denver, Lisbon",
+   "exact": true,
+   "provenance": [
+    "s85:t1",
+    "s87:t0",
+    "s87:t1",
+    "s89:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What hobbies does Eli have?",
+   "kind": "hobbies",
+   "gold": "running, pottery, chess",
+   "got": "running, pottery, chess",
+   "exact": true,
+   "provenance": [
+    "s89:t1",
+    "s91:t0",
+    "s91:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What pets does Eli have?",
+   "kind": "pets",
+   "gold": "Clover, Miso",
+   "got": "Clover, Miso",
+   "exact": true,
+   "provenance": [
+    "s93:t0",
+    "s93:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "What foods does Eli currently like?",
+   "kind": "current_preference",
+   "gold": "paella, falafel, tamales",
+   "got": "paella, falafel, tamales",
+   "exact": true,
+   "provenance": [
+    "s95:t0",
+    "s95:t1",
+    "s97:t0",
+    "s99:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "How many places has Eli visited?",
+   "kind": "count",
+   "gold": "4",
+   "got": "4",
+   "exact": true,
+   "provenance": [
+    "s85:t1",
+    "s87:t0",
+    "s87:t1",
+    "s89:t0"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Which places did Eli visit between March 1 and April 30, 2023?",
+   "kind": "temporal",
+   "gold": "Oslo, Denver",
+   "got": "Oslo, Denver",
+   "exact": true,
+   "provenance": [
+    "s87:t0",
+    "s87:t1"
+   ],
+   "provenance_ok": true
+  },
+  {
+   "mode": "H_aliases",
+   "q": "Does E collect postcards?",
+   "kind": "alias",
+   "gold": "yes",
+   "got": "yes",
+   "exact": true,
+   "provenance": [
+    "s81:t1",
+    "s83:t0",
+    "s83:t1",
+    "s85:t0"
+   ],
+   "provenance_ok": true
+  }
+ ]
+}

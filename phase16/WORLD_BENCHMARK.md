@@ -1,5 +1,9 @@
 # World-state synthetic benchmark (Phase 16)
 
+> **Erratum:** the sentence-arm budget and fact-index evaluation below are
+> corrected in `../PHASE_16_BENCHMARK_ERRATUM.md`; the sentence gain disappears
+> under the corrected budget.
+
 The Phase-15 generator is withdrawn (`../PHASE_15_BENCHMARK_ERRATUM.md`).
 This benchmark generates facts first and text second:
 

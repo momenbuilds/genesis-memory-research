@@ -1,0 +1,248 @@
+{
+ "n": 30,
+ "v7": 14,
+ "v12": 14,
+ "spend": 0.002,
+ "rows": [
+  {
+   "q": "What activities does Melanie partake in?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4956,
+   "chars7": 4956
+  },
+  {
+   "q": "What LGBTQ+ events has Caroline participated in?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 7612,
+   "chars7": 7612
+  },
+  {
+   "q": "What events has Caroline participated in to help children?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 6174,
+   "chars7": 6174
+  },
+  {
+   "q": "What activities has Melanie done with her family?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 6002,
+   "chars7": 6002
+  },
+  {
+   "q": "How many times has Melanie gone to the beach in 2023?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4826,
+   "chars7": 4826
+  },
+  {
+   "q": "What transgender-specific events has Caroline attended?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 7458,
+   "chars7": 7458
+  },
+  {
+   "q": "How many children does Melanie have?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4999,
+   "chars7": 4999
+  },
+  {
+   "q": "What items has Melanie bought?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4071,
+   "chars7": 4071
+  },
+  {
+   "q": "Which events has Jon participated in to promote his business venture?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 5662,
+   "chars7": 5662
+  },
+  {
+   "q": "What items des John mention having as a child?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 5013,
+   "chars7": 5013
+  },
+  {
+   "q": "What writing classes has Maria taken?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 4603,
+   "chars7": 4603
+  },
+  {
+   "q": "What desserts has Maria made?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4340,
+   "chars7": 4340
+  },
+  {
+   "q": "What European countries has Maria been to?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4657,
+   "chars7": 4657
+  },
+  {
+   "q": "What causes does John feel passionate about supporting?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 5760,
+   "chars7": 5760
+  },
+  {
+   "q": "What events is Maria planning for the homeless shelter funraiser?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 6254,
+   "chars7": 6254
+  },
+  {
+   "q": "What outdoor activities has John done with his colleagues?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 5491,
+   "chars7": 5491
+  },
+  {
+   "q": "What states has Maria vacationed at?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 4926,
+   "chars7": 4926
+  },
+  {
+   "q": "What music events has John attended?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 5391,
+   "chars7": 5391
+  },
+  {
+   "q": "What events for veterans has John participated in?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 6201,
+   "chars7": 6201
+  },
+  {
+   "q": "What activities has Maria done with her church friends?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 5572,
+   "chars7": 5572
+  },
+  {
+   "q": "What are Joanna's hobbies?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 4718,
+   "chars7": 4718
+  },
+  {
+   "q": "How many times has Joanna found new hiking trails?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 4318,
+   "chars7": 4318
+  },
+  {
+   "q": "What places has Joanna submitted her work to?",
+   "facts": 1,
+   "v7": true,
+   "v12": true,
+   "chars": 6252,
+   "chars7": 6005
+  },
+  {
+   "q": "What board games has Nate played?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 5222,
+   "chars7": 5222
+  },
+  {
+   "q": "What places has Nate met new people?",
+   "facts": 1,
+   "v7": true,
+   "v12": true,
+   "chars": 4874,
+   "chars7": 4874
+  },
+  {
+   "q": "How many times has Joanna's scripts been rejected?",
+   "facts": 0,
+   "v7": true,
+   "v12": true,
+   "chars": 6125,
+   "chars7": 6125
+  },
+  {
+   "q": "How many of Joanna's writing have made it to the big screen?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 6162,
+   "chars7": 6162
+  },
+  {
+   "q": "How many times has Nate taken his turtles on a walk?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 5185,
+   "chars7": 5185
+  },
+  {
+   "q": "What things has Nate reccomended to Joanna?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 4262,
+   "chars7": 4262
+  },
+  {
+   "q": "What mediums does Nate use to play games?",
+   "facts": 0,
+   "v7": false,
+   "v12": false,
+   "chars": 5018,
+   "chars7": 5018
+  }
+ ]
+}

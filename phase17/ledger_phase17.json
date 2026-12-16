@@ -1,0 +1,15 @@
+{
+ "phase17_start_ledger_usd": 7.5359,
+ "ledger_now_usd": 8.4387,
+ "phase17_spend_usd": 0.9028,
+ "stage_b_cap_usd": 0.75,
+ "stage_b_actual_usd": 0.9028,
+ "development_cap_usd": 2.5,
+ "reserved_final_usd": 5.0,
+ "absolute_cap_usd": 19.6995,
+ "ledger_guard_usd": 19.44,
+ "historical_adjustment_usd": 0.1298,
+ "reconciled_usd": 8.5685,
+ "calls": 12621,
+ "note": "Stage A free; Stage B extraction audit and batch attempt exceeded the 0.75 Stage-B cap (recorded). v12 rule pilot used cached answers. Agent inference excluded."
+}

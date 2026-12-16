@@ -1,0 +1,84 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\title{Extraction Uncertainty and Source Recovery\\\large Phase-17 analysis}
+\author{Genesis research log}
+\begin{document}
+\maketitle
+
+\section{Definitions}
+Let $X$ be a source history and $T(X)$ its true fact set.  An extractor
+$\mathcal E$ returns $F(X)=\{(f,c_f,s_f)\}$ with confidence $c_f$ and source
+$s_f$.  Let $T_Q\subseteq T(X)$ be the facts needed by query $Q$, and
+$R_Q\subseteq X$ the source evidence that supports them.
+
+A structured answer is \emph{complete} if it contains every value in $T_Q$.
+Extraction recall is $|F\cap T|/|T|$; retrieval recall is the fraction of
+$R_Q$ surfaced; answer completeness is a downstream, reader-dependent event.
+
+\begin{proposition}[Confidence is not completeness]
+An extractor can assign confidence $1$ to every fact it emits while having
+arbitrarily low recall: let $F(X)$ be any nonempty subset of $T(X)$ with
+$c_f=1$.  Then precision is $1$ but completeness can be $|F|/|T|$.
+\end{proposition}
+
+\section{Bounds under explicit assumptions}
+\begin{proposition}[Independent omission]
+If each true fact is omitted independently with probability $1-r$, and a
+query requires $m$ facts that are otherwise unrecoverable, the probability that
+the structured answer is complete is at most $r^m$.  Expected item recall is
+$r$.  Dependence across facts invalidates the product; only linearity of
+expectation survives.
+\end{proposition}
+
+\begin{proposition}[Selective source recovery]
+Suppose a query has a missing-relevant-fact event $M$ with probability
+$\pi$, source recovery finds a missing relevant fact with probability $q$, and
+the cost of recovery is $c$.  The expected utility of recovery versus
+structured-only is
+\[
+\Delta = \pi q\,u - c,
+\]
+where $u$ is the utility of a complete answer.  Recovery is worthwhile exactly
+when $\pi q u>c$.  A trigger based on source coverage can raise $\pi q$ only
+if it correlates with omissions; otherwise it adds cost without benefit.
+\end{proposition}
+
+\begin{corollary}
+High extractor confidence, low duplicate rate, and high precision do not bound
+$\pi$ without an audit that samples the omitted mass.  A completeness guarantee
+requires either a closed-world assumption, exhaustive source verification, or a
+calibrated risk-control procedure with exchangeability assumptions.
+\end{corollary}
+
+\begin{proposition}[Audit lower bound]
+If $n$ audited facts contain $x$ omissions, the one-sided Clopper--Pearson
+upper bound on the omission rate is the $\beta$ quantile of
+$\mathrm{Beta}(x+1,n-x)$ at confidence $1-\alpha$.  With $x=0$ and $n=100$,
+the 95\% upper bound is about $3\%$; it is not zero.
+\end{proposition}
+
+\section{Counterexamples}
+\begin{enumerate}
+\item A high-confidence extractor that only handles ``I collect X'' misses
+every passive or third-person statement; confidence calibration on its own
+output cannot reveal the missing predicate class.
+\item A low-confidence extractor can be complete but noisy; thresholding on
+confidence would discard true facts.
+\item Source recovery that scans only turns containing the entity still misses
+pronoun-only turns; entity coverage is not evidence coverage.
+\item A source turn can contain a negated or hypothetical fact; recovery without
+polarity checks can turn a missing fact into a wrong fact.
+\end{enumerate}
+
+\section{Practical mechanism}
+The Phase-17 engine keeps a raw layer and a structured layer, computes
+entity/predicate coverage and source-coverage signals, and triggers targeted
+raw recovery only when the structured answer is thin.  The controlled omission
+test shows the expected direction (base coverage $0.364$, recovered $0.75$ on
+the world set), but recovery there uses oracle source-to-fact mapping; a real
+deployment needs a validated parser for the recovered source.  This is a
+mechanism sketch, not a completeness guarantee.
+\end{document}

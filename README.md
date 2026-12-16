@@ -4,11 +4,11 @@ Audited long-conversation memory research. This repository contains the code,
 frozen protocols, run records, negative results, proofs and draft paper for the
 Genesis memory project. It is a research log, not a product release.
 
-**Status:** Phase 16.  The Phase-15 synthetic benchmark was invalidated by a
-documented speaker-attribution defect; its result is withdrawn.  A corrected
-world-state benchmark validates sentence decomposition as a mechanism, and an
-equal-character ablation keeps v11 promising but unconfirmed.  **Genesis v7
-remains the strongest validated default.**
+**Status:** Phase 17.  Phase-16 sentence-index gain was withdrawn after a
+budget-reconstruction defect was reproduced.  Real-conversation extraction is
+now the measured bottleneck: strict tuple precision 0.464 / recall 0.394 on a
+100-turn audit, and a batched extractor failed on 224/260 requests.  **Genesis
+v7 remains the strongest validated default; v11 and v12 are unconfirmed.**
 
 ## What is actually demonstrated
 
@@ -21,7 +21,9 @@ remains the strongest validated default.**
 | Phase-14 dev (48 q, exposed) | v10 coverage compiler | offline gate failed | — | keep v7 |
 | Phase-15 dev list (30 q, exposed) | v11 sentence multi-vector | 20/30 vs v7 14/30 | 1.21× | paired 1/7, p=0.070 |
 | Phase-15 synthetic (50 q) | v11 router | 18/50 vs v7 19/50 | 2.47× | **invalid: erratum** |
-| Phase-16 world eval | sentence vs turn | support 0.938 vs 0.900 | 300-word cap | mechanism test |
+| Phase-16 world eval | sentence vs turn | corrected: equal support | 300-word cap | **withdrawn (erratum)** |
+| Phase-17 FactIndex | oracle records | 40/40 unique exact | index lookup | API test only |
+| Phase-17 real extraction | 100 LoCoMo turns | precision .464 / recall .394 | — | vs Haiku reference |
 | Phase-16 equal-char | v11 18/30 vs v7 14/30 | p=0.219 | equal chars | unconfirmed |
 
 No state-of-the-art or competitor-win claim is made. The frozen six were used

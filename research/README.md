@@ -14,6 +14,10 @@ Chronological records live in `phase2/` … `phase14/`. Start with:
 - `PHASE_15_BENCHMARK_ERRATUM.md` — withdrawn synthetic benchmark
 - `phase16/WORLD_BENCHMARK.md` — corrected world-state benchmark
 - `phase16/FACT_EXTRACTION.md` — source-grounded extraction pilot
+- `PHASE_16_BENCHMARK_ERRATUM.md` — corrected budget and index evaluation
+- `phase17/REAL_EXTRACTION_AUDIT.md` — real-conversation extraction audit
+- `phase17/FACT_INDEX_ACTUAL.md` — actual index API evaluation
+- `phase17/V12_PILOT.md` — dual-representation pilot
 - `phase12/CLAIMS_REGISTER.md` — claims and limits
 - `paper/` — draft manuscript
 

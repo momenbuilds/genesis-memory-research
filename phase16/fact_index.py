@@ -17,14 +17,19 @@ class FactRecord:
     source_turn: str
 
 class FactIndex:
-    def __init__(self, facts):
+    def __init__(self, facts, aliases=None):
         self.facts = list(facts)
+        self.aliases = {k.lower(): v for k, v in (aliases or {}).items()}
         self.index = defaultdict(list)
         for f in self.facts:
             self.index[(f.entity, f.predicate)].append(f)
 
+    def resolve(self, entity):
+        return self.aliases.get(entity.lower(), entity)
+
     def query(self, entity, predicate, on_date=None, include_history=False):
         out = []
+        entity = self.resolve(entity)
         for f in self.index.get((entity, predicate), []):
             if f.negated: continue
             if f.modality != "asserted": continue
@@ -32,6 +37,11 @@ class FactIndex:
                 continue
             out.append(f)
         return out
+
+    def query_events(self, entity, predicate, start, end):
+        entity = self.resolve(entity)
+        return [f for f in self.index.get((entity, predicate), [])
+                if not f.negated and f.modality == "asserted" and start <= f.event_time <= end]
 
     def values(self, entity, predicate, on_date=None):
         seen, vals = set(), []

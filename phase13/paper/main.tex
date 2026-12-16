@@ -9,7 +9,7 @@
 \title{Project Genesis: Audited Long-Conversation Memory\\
 \large Coverage Failures, Matched Baselines, and Negative Results}
 \author{Genesis research log}
-\date{Phase 16 draft}
+\date{Phase 17 draft}
 
 \begin{document}
 \maketitle
@@ -205,15 +205,24 @@ mixed depth and encoder effects.
 The Phase-15 synthetic benchmark was withdrawn after an audit found a
 systematic speaker-attribution defect and empty evidence annotations.  A new
 benchmark generates an explicit world state first and renders text from it; all
-40 questions per representation are answered by executable queries and every
-source turn is checked for speaker attribution (dev seed 1601, frozen eval seed
-1605, zero validation errors).  On the frozen evaluation, sentence-level
-indexing raises support coverage from 0.900 to 0.938 in the multi-sentence and
-contradiction variants, while an entity-predicate fact index reaches 1.000
-support using 5--13\% of the turn context; the latter is an oracle over correct
-facts, not a deployable extractor.  A source-grounded Haiku extraction pilot
-obtained 1.00 object/speaker accuracy on 25 templated turns at \$0.008; this is
-a pipeline validation, not a claim about messy conversations.
+questions are answered by executable queries and every source turn is checked
+for speaker attribution (dev seed 1601, frozen eval seed 1605, zero validation
+errors).  A Phase-17 audit found that the sentence arm exceeded the 300-word
+budget after parent reconstruction; with the budget enforced, sentence and turn
+support are identical in every representation.  The claimed sentence
+mechanism gain is withdrawn.  This is a lexical null result and does not
+generalize to neural multi-vector retrieval.
+
+The entity-predicate index API was re-evaluated by executing its own methods:
+40/40 unique oracle queries and 320/320 repeated representations are exact,
+with source provenance.  The records are correct world facts, so this is an
+oracle consistency result, not end-to-end memory.  On 100 real LoCoMo turns,
+a DeepSeek extractor against a Haiku reference obtained strict tuple precision
+0.464 and recall 0.394, speaker attribution 1.00, temporal agreement 0.846,
+and an unsupported-object rate of 0; a batched extraction attempt produced
+224/260 unusable responses.  Extraction, not index lookup, is the current
+bottleneck.  A rule-fact v12 pilot tied v7 at 14/30; targeted source recovery
+raised answer coverage from 0.364 to 0.750 only with oracle source mapping.
 
 An equal-character ablation of the Phase-15 development gain gives 18/30 for
 multi-vector versus 14/30 for v7 at the same character budget (paired 1/5,
