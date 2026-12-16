@@ -80,8 +80,9 @@ New: `phase15/` implementations, results, metric audit, synthetic protocol,
 claims, competitive matrix, math PDF, this handoff.  Updated:
 `PROJECT_STATE.md`, manuscript (Phase-15 section), repo README/CI/tests.
 `genesis_phase15_review.zip` includes all tests (not only the incremental
-test file), source, protocols, results and paper; 49 offline tests pass. external datasets/models are
-documented with hashes or download instructions.
+test file), source, protocols, results and paper; 49 offline tests pass.
+External datasets/models are documented in `MODELS.md` with hashes or download
+instructions.
 
 No external submission.  Repository remains all rights reserved pending owner
 license authorization.
