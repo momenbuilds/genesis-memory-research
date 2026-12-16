@@ -3,7 +3,7 @@
 \newtheorem{proposition}{Proposition}
 \newtheorem{definition}{Definition}
 \newtheorem{corollary}{Corollary}
-\title{Memory formation: sufficiency, impossibility, and the role of certificates}
+\title{Memory formation: sufficiency, impossibility, and the role of certificates (Phase 11 corrections)}
 \author{Project Genesis (Phase 8)}
 \begin{document}
 \maketitle
@@ -19,8 +19,9 @@ The objective is
   \min_F\; \mathbb E_{X,q\sim P}\big[\ell(q,r(F(X),q))\big] + \lambda C(F) + \mu R(F).
 \]
 We write $R^*(M)=\inf_{\pi}\mathbb E_P[\ell(q,\pi(M,q))]$. 
-$M$ is \emph{sufficient for $(P,\ell)$} if $R^*(F(X))\le R^*(X)$ for every $X$
-(no loss from compressing $X$ to $M$).
+$M$ is \emph{task-sufficient for $(P,\ell)$} if $R^*(F(X))\le R^*(X)$ for every $X$
+(no loss from compressing $X$ to $M$).  This is a decision-theoretic definition,
+not the statistical notion of a minimal sufficient statistic.
 
 \section{Three regimes}
 
@@ -28,38 +29,59 @@ $M$ is \emph{sufficient for $(P,\ell)$} if $R^*(F(X))\le R^*(X)$ for every $X$
 \begin{proposition}[No universal lossless question compressor]
 Let $\mathcal X$ be finite, uniform, and let the question family $\mathcal Q$
 contain all yes/no tests $\mathbf 1\{X=x\}$. If $F$ is finite-valued and
-$R^*(F(X))=0$ for every $X$, then $|\mathcal M|\ge|\mathcal X|$ and
-$\mathbb E|F(X)|\ge \log_2|\mathcal X|$ bits.
+$R^*(F(X))=0$ for every $X$, then $|\mathcal M|\ge|\mathcal X|$ and any
+fixed-length or uniquely decodable binary encoding of $F(X)$ has expected
+length at least $\log_2|\mathcal X|$ bits.
 \end{proposition}
 \begin{proof}
 If $|\mathcal M|<|\mathcal X|$, two distinct $x\ne x'$ map to the same $M$.
 The question $q=\mathbf 1\{X=x\}$ has different answers on $x,x'$; any reader
 given $M$ errs on one of them, so the worst-case loss is $\ge 1$ for one input.
 Hence $F$ is injective on $\mathcal X$ and $|\mathcal M|\ge|\mathcal X|$.
-Any injective code has expected length $\ge H(X)=\log_2|\mathcal X|$ bits.
+For a fixed-length code this is immediate.  For a uniquely decodable
+(equivalently, by Kraft, a prefix-free or length-aware) code, Shannon's source
+coding converse gives expected length $\ge H(X)=\log_2|\mathcal X|$.
 \end{proof}
+\noindent\textbf{Coding caveat.}  The lower bound is not true for an arbitrary
+one-shot injective assignment of distinct bit strings without unique
+decodability.  For five equiprobable symbols, the distinct strings of lengths
+$1,2,2,3,3$ have average length $2.2<\\log_2 5\\approx2.32$.  A memory store that
+does not record codeword boundaries (or is not fixed-length) needs this coding
+assumption before the entropy bound applies.
 So ``semantic compression'' that preserves the answers to arbitrary questions
 cannot beat lossless compression: the question family drives everything.
 
 \paragraph{(B) Finite query families: task-aware compression.}
 Let $\mathcal Q_K=\{q_1,\dots,q_K\}$ be a fixed finite family with answers
 $Y=(Y_1,\dots,Y_K)$, $Y_i\in\{0,1\}$.
-\begin{proposition}[Sufficiency and a decision lower bound]
+\begin{proposition}[Task-sufficiency and the correct Fano bound]
 (i) The answer vector $Y$ (and any statistic from which $Y$ is determined) is
-sufficient for $\mathcal Q_K$ at zero loss; $K$ bits always suffice.
-(ii) If a reader answers each $q_i$ with error $\varepsilon_i$ from $M$, then
+task-sufficient for $\mathcal Q_K$ at zero loss; at most $K$ bits suffice, and
+$H(Y)$ bits suffice for a lossless code.
+(ii) If a reader seeing $M$ answers each $q_i$ with error $\varepsilon_i$, then
 \[
-  I(X;M)\;\ge\; H(Y\mid M)\;\ge\; \sum_{i=1}^K \big(H(Y_i\mid Y_{<i},M)-h(\varepsilon_i)\big)
-  \;\ge\; H(Y)-K\log 2-\sum_i h(\varepsilon_i),
+  H(Y\mid M)\;\le\;\sum_{i=1}^K h(\varepsilon_i),\qquad
+  I(X;M)\;\ge\; I(Y;M)\;=\;H(Y)-H(Y\mid M)\;\ge\;H(Y)-\sum_i h(\varepsilon_i),
 \]
-with $h$ the binary entropy; in particular at error $\varepsilon$ for a single
-balanced query, $I(X;M)\ge 1-h(\varepsilon)$ (Fano).
+with $h$ the binary entropy.  For equal per-query error $\varepsilon$ this is
+$H(Y)-K h(\varepsilon)$; for one balanced query it is $1-h(\varepsilon)$.
 \end{proposition}
 \begin{proof}
-(i) trivial. (ii) Data processing and Fano's inequality per query, chained by
-the chain rule; $h(\varepsilon_i)\le h(1/2)=1$ for a uniform bound
-$H(Y\mid M)\ge H(Y)-K$.
+(i) trivial.  (ii) $Y-X-M$ is Markov, so data processing gives
+$I(Y;M)\le I(X;M)$.  The chain rule gives
+$H(Y\mid M)=\sum_i H(Y_i\mid Y_{<i},M)$.  For each context $(y_{<i},m)$ let
+$e_i(y_{<i},m)$ be the conditional error; Fano gives
+$H(Y_i\mid Y_{<i}=y_{<i},M=m)\le h(e_i(y_{<i},m))$.  Average over the context
+and apply Jensen to the concave $h$: the conditional entropy is at most
+$h(\mathbb E e_i)=h(\varepsilon_i)$, the marginal error.
 \end{proof}
+\noindent\textbf{Why the old display was wrong.}  The inequality
+$I(X;M)\ge H(Y\mid M)$ is false: with $M$ constant and $Y=X$ it reads
+$0\ge H(X)$.  Also $H(Y_i\mid Y_{<i},M)\ge H(Y_i\mid Y_{<i},M)-h(\varepsilon_i)$
+is vacuous and has the wrong direction.  The correct direction is
+$H(Y\mid M)\le\sum_i h(\varepsilon_i)$, which yields the mutual-information
+lower bound above.  Since $I(X;M)\le H(M)$, this is also a storage-entropy
+lower bound (for a fixed-length or uniquely decodable representation).
 Thus task-aware compression should retain precisely the query answers plus
 enough information to absorb unavoidable error—not the whole history (A).
 
@@ -68,48 +90,57 @@ Let a fixed-share filter over $K$ procedures maintain $p_t\in\mathbb R_{\ge0}^K$
 (unnormalised), and let the query family be sign tests
 $q_d$: ``is $d^\top p_t\ge0$?'' for $d\in\{-1,1\}^K$.
 \begin{proposition}[Composable state vs per-query certificate]
-(i) $p_t$ (or its normalised state, $O(K)$ numbers) determines the answer to
-\emph{every} $q_d$ and is also sufficient for all future updates (Markov).
+(i) For fixed-share (or any positive-column transitions), $p_t$ (or its
+positive normalisation, $O(K)$ numbers) determines the answer to \emph{every}
+$q_d$ and is sufficient for all future updates up to a positive scale.  It is
+sufficient but \emph{not claimed minimal}; the sign pattern of all $2^K$
+contrasts is a coarser sufficient statistic for the sign-query family.
 (ii) For a single $d$, the exact backward certificate of Phase~2/5 returns the
 answer from a contiguous suffix of length $L(d)$ of the log; the suffix is
-sufficient for $q_d$ but not in general for other queries nor for future updates.
-(iii) For a finite family $D=\{d_1,\dots,d_m\}$ the set
-$R_D=\bigcup_{i}\text{suffix}(d_i)$ of rows touched by the individual
-certificates is sufficient for all $d_i$: each answer is computed from $R_D$.
-Rows outside $R_D$ are droppable for $D$ (``verified reconstruction'').
+task-sufficient for $q_d$ (with the known prior) but not in general for other
+queries nor for future updates.
+(iii) For a finite family $D=\{d_1,\dots,d_m\}$, the union of the per-query
+suffixes is itself a suffix $R_D$ and is task-sufficient for all $d_i$: each
+answer is unchanged when the older prefix is dropped.  This statement covers
+dropping an older prefix under positive transitions.  It does not license
+deleting interior rows, changing the number of transitions, or dropping rows
+under a zero-state transition; those require a fresh replay/verification.
 \end{proposition}
 \begin{proof}
 (i) sign$(d^\top p_t)$ is a function of $p_t$; the filter update needs only
-$p_t$ and the new emission. (ii) Phase~2 Proposition~1; non-composability is
-the Phase~5 counterexample: for $K=2$, $r=32$ vs adaptive schedule
-$\alpha=(1/32,1)$, $\log=((1,1),(1,9))$ gives different decisions, so a
-suffix sufficient for one $d$ does not determine the state. (iii) direct:
-apply each query's backward scan to the rows it reads.
+$p_t$ and the new emission; positive rescaling does not change any sign.  The
+sign-pattern claim is immediate (signs are functions of $p_t$; the pattern can
+be coarser).  (ii) Phase~2 Proposition~1 with the Phase-11 nonzero-prefix
+condition; non-composability is the Phase~5 counterexample: for $K=2$, $r=32$
+vs adaptive schedule $\alpha=(1/32,1)$, $\log=((1,1),(1,9))$ gives different
+decisions, so a suffix sufficient for one $d$ does not determine the state.
+(iii) The union of suffixes is the longest suffix.  Each shorter certificate
+stopped before the extra rows and its sign is independent of the positive
+prefix; replaying the longest suffix therefore gives the same decision.
 \end{proof}
-The union bound (iii) is exactly the Phase~2 consolidation measurement:
-75--93\% of rows were droppable for a workload of 1--64 queries with zero
-decision change, and droppability shrinks as the workload grows. A query
-family the size of all $2^K$ signs recovers the full state (the state is the
-minimal sufficient statistic for all sign queries), which is the
-query-independent end of the refinement spectrum.
-Successive refinement: a common description (state) plus refinements
-(per-query certificates) spans the rate-distortion curve only when the source
-is successively refinable; our certificate is a lossless refinement for its
-query, not a general refinement of the state.
+The union statement is the Phase~2 consolidation measurement when the
+verification is done on the actual corpus: 75--93\% of rows were droppable for
+workloads of 1--64 queries with zero observed decision change, and droppability
+shrinks as the workload grows.  The theoretical guarantee is the suffix
+argument above, not a claim that arbitrary row deletion is always safe.
 
 \section{Hierarchical levels and rates}
 Levels $L_0$ (raw evidence) $\to L_1$ (atomic facts) $\to L_2$ (event
-collections) $\to L_3$ (general knowledge) $\to L_4$ (procedures) form a chain
-of coarsenings with non-increasing rate $R_0\ge R_1\ge\cdots$ and
-non-decreasing distortion for any fixed task distribution. Only $L_0$ is
-reversible; since $R_0\ge H(X)$ (A) is the information lower bound, every
-level-1+ representation is a lossy channel of rate-distortion type for the task
-distribution; the right criterion for $L_j$ is $R^*(L_j)\le R^*(X)+\delta_j$ at
-the smallest rate $H(L_j)\ge H(Y)-K h(\delta)$ (Fano). Empirical counterpart
+collections) $\to L_3$ (general knowledge) $\to L_4$ (procedures) are a chain
+of deterministic coarsenings, so their entropies are non-increasing,
+$H(L_0)\ge H(L_1)\ge\cdots$.  Task risk is \emph{not} monotone in general: a
+coarser representation can remove noise and improve a task, or remove needed
+detail and hurt it.  Only $L_0$ is reversible.  For a fixed finite query family
+with per-query error $\delta$, the Fano bound says the representation's mutual
+information with the answers is at least $H(Y)-K h(\delta)$; since
+$I(X;L_j)\le H(L_j)$, this is also a storage-entropy lower bound (under the
+coding assumptions above).  It is a bound on information about the answers,
+not a claim that $H(L_j)$ alone determines task quality.  Empirical counterpart
 (Phase~8 Supermemory analysis): level-1 stores $58\%$ of the source characters
 (mean 114 chars/memory, 1,221 memories), keeps 100\% of numbers, $\approx38\%$
-of mid-sentence proper nouns, and all explicit ISO dates, while dropping
-discourse and provenance edges.
+of mid-sentence proper nouns, and explicit ISO dates, while dropping
+discourse and provenance edges; these are measurements on that store, not
+general laws.
 
 \section{Recoverable compression and provenance}
 A \emph{recoverable} memory keeps a compact summary $S$ plus pointers (ids or
@@ -123,13 +154,15 @@ memory$\to$source pointer, so provenance can only be reapplied by date/entity.
 
 \section{Expected future usefulness}
 $P$ is unknown at formation time. Let $\hat P$ be the empirical distribution
-of past question types/tasks; by empirical risk minimisation
-$F$ should optimise $\mathbb E_{q\sim\hat P}[\ell]+\lambda C$. The useful part
-of $X$ for future tasks is $I(X;Q_{\text{future}})$, i.e.\ exactly the
-task-aware statistic of (B); a memory is assumed to generalise only under an
-assumption that future tasks are exchangeable with past ones. With a finite task
-family the estimate is unbiased up to a $O(1/\sqrt m)$ sampling term (uniform
-convergence) — the predictive-memory design is an empirical risk problem.
+of past question types/tasks; by empirical risk minimisation $F$ should optimise
+$\mathbb E_{q\sim\hat P}[\ell]+\lambda C$. The useful part of $X$ for future
+tasks is $I(X;Q_{\text{future}})$, i.e.\ the task-aware statistic of (B); a
+memory is assumed to generalise only under an assumption that future tasks are
+exchangeable with past ones.  With $m$ i.i.d.\ past tasks, bounded losses and a
+finite hypothesis class, uniform convergence gives an $O(1/\sqrt m)$ estimation
+term with high probability; without those assumptions no such rate is claimed.
+The predictive-memory design is an empirical-risk problem, not a theorem about
+arbitrary future questions.
 
 \section{Harmful interference $R$}
 $R$ can be formalised as the increase in expected loss caused by using a stale
@@ -139,14 +172,16 @@ empirically in Phase~6 (interaction bonuses crowded out necessary evidence)
 and Phase~5 (more context $k=20$ lowered accuracy).
 
 \section{What is a genuinely useful restricted result?}
-For a fixed query family, (B)+(C) give: the certificate union over the family
-is an exact sufficient statistic (lossless for the family), its compression
-ratio is computable, and its rate is bounded below by the Fano bound of the
-answers. The general impossibility (A) says there is no richer universal win.
-The only route beyond is to change the task family (learning what future
-questions are: predictive memory, D) or to pay error (lossy summarisation with
-a measured distortion) — which is what all LLM memory systems, including
-Supermemory and our v6, do.
+For a fixed query family, (B)+(C) give: the suffix/certificate union over the
+family is task-sufficient (lossless for the family, with the positive-prefix
+caveat), its compression ratio is computable, and its information about the
+answers is bounded below by the Fano expression.  The elementary impossibility
+(A) says there is no universal lossless compressor for all questions.  These
+are applications of standard information theory and coding, not new theorems;
+the empirical contribution is the measurement of what the certificate union
+retains.  Going beyond a fixed family means changing the task family (learning
+future questions: predictive memory, D) or accepting measured error (lossy
+summarisation), as LLM memory systems including Supermemory and our v6 do.
 
 \section{Counterexamples kept}
 \begin{itemize}

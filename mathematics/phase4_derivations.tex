@@ -1,4 +1,10 @@
 \section*{Phase 4: corrected complexity and adaptive transitions}
+\noindent\textbf{Phase 11 errata.}  The original Proposition in D claimed
+exactness for \emph{all} nonnegative $T_i$; that is false when a prefix state
+can be zero (see \texttt{VERIFIED\_PROOFS.tex}, Phase 11).  The recurrence in B
+is also corrected: $M_iP=aD_iP+\mathbf 1(d_iP)$, not
+$d_i(\mathbf 1^\top P)$.  The operation counts below are arithmetic-operation
+counts, not bit complexity.
 \subsection*{A. The step matrix is diagonal plus rank one}
 Let $a=K(r-1)$ and $D_i=\operatorname{diag}(d_i)$ with $d_i$ the $i$-th emission
 row. The one-step operator is
@@ -14,7 +20,7 @@ $\operatorname{rank}(M_i-a\operatorname{diag}(d_i))=1$. Verified in
 \subsection*{B. The rank-one structure does not survive composition}
 Write $M^{(i)}=M_i\cdots M_1$. Using $M_i=aD_i+\mathbf 1 d_i^\top$,
 \[
-  M^{(i)} = a\,D_i M^{(i-1)} + d_i\big(\mathbf 1^\top M^{(i-1)}\big).
+  M^{(i)} = a\,D_i M^{(i-1)} + \mathbf 1\big(d_i M^{(i-1)}\big).
 \]
 The first term scales rows of $M^{(i-1)}$ (rank unchanged); the second adds a
 rank-one matrix. Hence $M^{(i)}$ is ``diagonal plus rank $\le i$'' and becomes a
@@ -38,8 +44,9 @@ single edit + query ($w$) & $O(Kt)$ & $O(K^2t)$ & $O(K^3\log t)$
 \end{tabular}
 \end{center}
 The sequential $O(K^2t)$ materialisation uses
-$M^{(i)}=aD_iM^{(i-1)}+d_i(\mathbf 1^\top M^{(i-1)})$ rather than a generic
-$O(K^3)$ matmul. The segment tree stores \emph{dense} node matrices and pays
+$M^{(i)}=aD_iM^{(i-1)}+\mathbf 1(d_iM^{(i-1)})$ rather than a generic
+$O(K^3)$ matmul.  These are unit-cost arithmetic operations; exact integer
+entries have $O(t\log(Kr))$ bits, so bit complexity is larger. The segment tree stores \emph{dense} node matrices and pays
 $O(K^3)$ per product. Break-even: a matrix--vector sub-range query beats replay
 when $K^2\log t<Kt$, i.e.\ $t>K\log t$; a single edit+query beats replay when
 $t>K^2\log t$; amortising the tree over $q$ queries requires
@@ -59,8 +66,12 @@ score is
 Backward scan: set $b\leftarrow d$; for $i=t,t-1,\dots,1$: (i) $b\leftarrow T_i^\top b$;
 (ii) if $\min_j b_j\ge0$ return $1$; if $\max_j b_j<0$ return $0$;
 (iii) $b\leftarrow D_i b$. At exhaustion return $\mathbf 1\{\sum_jb_j\ge0\}$.
-\emph{Proposition.} For every nonnegative $T_i$ and positive $D_i$ this returns
-$\mathbf 1\{s\ge0\}$.
+\emph{Proposition.} If every realised prefix state $p_{i-1}$ at a strict-negative
+test is nonzero (in particular, if every $T_i$ has no zero column, or fixed
+share is used), this returns $\mathbf 1\{s\ge0\}$.  For arbitrary nonnegative
+$T_i$ with zero states it can fail; take $K=2$, $D_1=D_2=I$, $d=(-1,1)$,
+$T_1=0$, $T_2=\begin{pmatrix}1&1\\0&0\end{pmatrix}$: forward score 0 (decision 1),
+backward scan returns 0.
 \emph{Proof.} By associativity,
 $s = d^\top T_t\cdots T_{i+1}\,(T_i^\top b)^\top$ waiting; more precisely at the
 point of test (ii), the unread part is $b^\top D_i T_{i-1}\cdots D_1 p_0$. If

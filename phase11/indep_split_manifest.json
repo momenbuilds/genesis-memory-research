@@ -1,0 +1,42 @@
+{
+  "purpose": "independent conversation-level evaluation split, precommitted before run",
+  "source": "../memorybench/data/benchmarks/locomo/locomo10.json",
+  "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sample": "conv-42",
+  "qa_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "qa_categories": {
+    "3": 4,
+    "1": 5,
+    "2": 11
+  },
+  "trimmed_file": "phase11/locomo_indep_conv42.json",
+  "trimmed_sha256": "b1144f5a4b6aecb0de0bb8aa7cf98f8b66ea6a5fafe66d85439372743b04023e",
+  "run_id": "mb-p11-indep-conv42b",
+  "provider": "genesis7",
+  "reader": "deepseek-v4.1-flash-1214-uncensored",
+  "judge": "deepseek-v4.1-flash",
+  "searchLimit": 30,
+  "note": "conv-42 was not used in Phase 9 dev/reserved (conv-26/30) or Phase 7 pilot (conv-26/30/41). First attempt failed on an embedding timeout during ingest; the successful run used the persistent embedding cache and run id mb-p11-indep-conv42b. Question set and split were unchanged.",
+  "failed_attempt_run_id": "mb-p11-indep-conv42"
+}

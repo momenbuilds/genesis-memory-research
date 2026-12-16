@@ -3,8 +3,8 @@
 Each step is M_i = T D_i = a D_i + 1 d_i^T  with a = K(r-1), d_i = diag(D_i).
 That is "diagonal plus rank-one". The rank-one structure makes products cheap:
 
-  * a matrix product by one step is O(K^2) (not O(K^3)), via the Sherman-
-    Morrison / rank-one form  M_{i+1} M = a D_{i+1} M + d_{i+1} (1^T M);
+  * a matrix product by one step is O(K^2) (not O(K^3)), via the rank-one
+    form  M_i M = a D_i M + 1 (d_i M), where d_i is the row diag(D_i);
 
   * the full composition M_t...M_1 is a single KxK matrix that is a sufficient
     statistic for every query on this snapshot (any contrast d: s = d^T M 1);
@@ -15,6 +15,11 @@ That is "diagonal plus rank-one". The rank-one structure makes products cheap:
 This *refines* the Phase-2 claim "no sublinear incremental update": true for the
 O(K) warm point-state, but a richer O(K^2) matrix state does support sublinear
 (edit-time) reconstruction. The trade is storage: O(K^2) per node vs O(K).
+
+All operation counts in this module are unit-cost arithmetic operations on
+exact integers, not bit operations. Entries grow by a factor O(Kr) per step, so
+their bit length is O(t log(Kr)) at depth t; exact integer work and storage are
+larger than the operation counts.
 """
 from src.memory.filter import transition
 
@@ -36,6 +41,25 @@ def compose(log, reset=32):
     M = [[1 if i == j else 0 for j in range(K)] for i in range(K)]
     for row in log:
         M = matmul(step_matrix(row, reset), M)
+    return M
+
+
+def compose_recurrence(log, reset=32):
+    """M = M_t ... M_1 via the correct O(K^2)-per-step recurrence.
+
+    M_i P = a D_i P + 1 (d_i P), with d_i the row diag(D_i).  This is the
+    recurrence documented in VERIFIED_PROOFS.tex Phase 11; it is tested against
+    the generic dense product.
+    """
+    if not log:
+        return [[1]]
+    K = len(log[0])
+    a = K * (reset - 1)
+    M = [[1 if i == j else 0 for j in range(K)] for i in range(K)]
+    for row in log:
+        rM = [sum(row[k] * M[k][j] for k in range(K)) for j in range(K)]
+        M = [[a * row[i] * M[i][j] + rM[j] for j in range(K)]
+             for i in range(K)]
     return M
 
 

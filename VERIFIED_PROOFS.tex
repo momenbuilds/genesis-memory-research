@@ -3,7 +3,8 @@
 \newtheorem{proposition}{Proposition}
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}{Corollary}
-\title{Project Genesis — verified proofs and counterexamples (Phases 1--9)}
+\newtheorem{remark}{Remark}
+\title{Project Genesis — verified proofs and counterexamples (Phases 1--11)}
 \author{DeepSeek consolidation}
 \begin{document}
 \maketitle
@@ -19,22 +20,41 @@ $b\leftarrow T_i^\top b$; if $\min_j b_j\ge0$ return 1; if $\max_jb_j<0$
 return 0; else $b\leftarrow D_i b$; at exhaustion return
 $\mathbf1\{\sum_jb_j\ge0\}$.
 
-\begin{proposition}[Backward certificate, any nonnegative transitions]
-For any nonnegative matrices $T_1,\dots,T_t$ and positive diagonals $D_i$,
-the backward scan returns $\mathbf1\{s\ge0\}$.
+\begin{proposition}[Backward certificate; nonzero prefix state]
+Let $T_1,\dots,T_t$ be nonnegative, $D_i$ positive diagonal, and $p_0\ge0$ nonzero.
+If at every strict-negative test (step (ii) with $\max_jb_j<0$) the realised
+prefix state $p_{i-1}$ is nonzero, the backward scan returns
+$\mathbf1\{s\ge0\}$.  In particular this holds if $p_0>0$ and every $T_i$ has
+no zero column (positive column sums), or if every $T_i$ has no zero row.
 \end{proposition}
 \begin{proof}
-Let $R_i = D_i T_{i-1}\cdots D_1\mathbf1$ (the unread prefix product) and let
-$b$ be the current backward vector at step $i$, with
-$s = b^\top D_i R_{i-1}$ (invariant by associativity: after
-$b\leftarrow T_i^\top b$ and before $b\leftarrow D_i b$, the product
-$b^\top D_i T_{i-1}\cdots D_1\mathbf1 = s$). If $b\ge0$ then $D_ib\ge0$ and
-all remaining factors are nonnegative, so $b^\top D_iR_{i-1}\ge0$, whatever
-the unread rows; symmetrically if $b<0$ then $b^\top D_iR_{i-1}<0$. In both
-cases the decision is independent of unread evidence. Otherwise the invariant
-holds and we continue. At exhaustion $b^\top p_0=\sum_j b_j$ and
-$p_0=\mathbf1$.
+Let $R_i$ be the unread prefix product.  At the test after
+$b\leftarrow T_i^\top b$, associativity gives $s=b^\top D_iR_{i-1}$.  If
+$b\ge0$, then $D_iR_{i-1}\ge0$, so $s\ge0$ for every admissible unread
+prefix.  If $b<0$ and $p_{i-1}\ne0$, then $D_ip_{i-1}$ has a positive entry and
+$s=b^\top D_ip_{i-1}<0$; the strict-negative exit is then licensed.  If
+$p_{i-1}=0$, the score is $0$ and returning $0$ is wrong, so the hypothesis is
+needed.  Otherwise multiply by $D_i$ and continue; the invariant is preserved.
+At exhaustion $p_0=\mathbf1$ and the test is $\sum_jb_j\ge0$.
+For the structural conditions: if $p_{i-1}\ne0$ and $T_i$ has no zero column,
+choose $j$ with $(D_ip_{i-1})_j>0$; column $j$ of $T_i$ has a positive entry,
+so $p_i\ne0$.  If $p_{i-1}>0$ and every row of $T_i$ has a positive entry,
+then every component of $T_iD_ip_{i-1}$ is positive.
 \end{proof}
+
+\begin{proposition}[Sharpness for arbitrary nonnegative transitions]
+The hypothesis in Proposition~1 cannot be dropped.  Take $K=2$,
+$p_0=(1,1)$, $D_1=D_2=I$, $d=(-1,1)$,
+\[
+T_1=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad
+T_2=\begin{pmatrix}1&1\\0&0\end{pmatrix}.
+\]
+Then $p_1=T_1p_0=0$, $p_2=T_2p_1=0$, so $s=d^\top p_2=0$ and the forward
+decision is $1$.  The backward scan gives $b\leftarrow T_2^\top d=(-1,-1)$,
+whose maximum is negative, and returns $0$.  The zero prefix state is the
+obstruction: the strict-negative test treats $b<0$ as forcing $s<0$, but
+$s=b^\top D_2p_1=0$.
+\end{proposition}
 
 \begin{proposition}[Shortest contiguous suffix under independent rectangular
 intervals]
@@ -49,7 +69,10 @@ Extrema of a multi-affine function over a box are attained at vertices, and the
 independent coordinate choice makes the extremal endpoints jointly attainable;
 nonnegative maps preserve the order and map attained extrema to attained
 extrema (induction). The first suffix whose exact range lies one side of zero
-is the shortest by order.
+is the shortest by order.  The early sign exit returns a certificate, not the
+numerical extrema of the final score; the final scalar extrema are obtained by
+carrying the interval to the end (\texttt{rectangular\_extrema}).  Coupled
+coordinates are not covered.
 \end{proof}
 
 \noindent\textbf{Negative (minimality fails for the paired alphabet).} For
@@ -94,57 +117,108 @@ $T(\alpha)$. Rejection: the generic counterexample; exhaustive search found no
 violation for fixed-share up to $K=2,n=4$ but no proof exists.
 \end{proof}
 
-\begin{proposition}[Matrix calculus and complexity]
-$M_i=T D_i=aD_i+\mathbf1d_i^\top$ (diagonal + rank one). The product
-$M^{(i)}=aD_iM^{(i-1)}+d_i(\mathbf1^\top M^{(i-1)})$ is diagonal plus rank
-$\le i$, i.e.\ dense for $i\ge K$. Sequential materialisation is $O(K^2t)$;
-segment tree build $O(K^3t)$ (dense nodes), sub-range matrix--vector query
-$O(K^2\log t)$, full sub-range matrix $O(K^3\log t)$, replay $O(Kt)$.
+\begin{proposition}[Matrix calculus and operation counts]
+Write $r_i$ for the row $\operatorname{diag}(D_i)$ and $a=K(r-1)$, so
+$M_i=T D_i=aD_i+\mathbf1 r_i$ (diagonal plus rank one).  The correct
+composition recurrence is
+\[
+  M_iP=aD_iP+\mathbf1\,(r_iP),
+\]
+not $\mathbf1(r_i^\top P)$ or $d_i(\mathbf1^\top P)$; the second term is the
+outer product of the column $\mathbf1$ with the row $r_iP$.  It costs $O(K^2)$
+per step and gives $O(K^2t)$ arithmetic operations for the full product.  The
+residual relative to $a^iD_i\cdots D_1$ has rank at most $\min(i,K)$, so the
+product is generically dense for $i\ge K$.  A segment tree with dense nodes costs
+$O(K^3t)$ arithmetic operations to build, $O(K^2\log t)$ for a sub-range
+matrix--vector query, $O(K^3\log t)$ for a full sub-range matrix, and replay is
+$O(Kt)$.
 \end{proposition}
 \begin{proof}
-Rank-one recursion; dense products cost $O(K^3)$; count tree nodes.
+Distributivity gives the recurrence; multiply a $K\times K$ matrix by the
+diagonal $D_i$ and add the outer product.  Rank grows by at most one per step.
+Tree-node counts are standard.
 \end{proof}
 
+\begin{remark}[Arithmetic versus bit complexity]
+The counts above are unit-cost arithmetic operations on exact integers, not
+bit operations.  If $r\ge1$ and entries are integer, the entries of
+$M^{(i)}$ have $O(i\log(Kr))$ bits; a state has $O(t\log(Kr))$ bits at depth
+$t$.  Exact multiplication/addition therefore costs a factor depending on this
+bit length (for schoolbook arithmetic, roughly quadratic in it), and merely
+storing the dense product costs $O(K^2t\log(Kr))$ bits.  The $O(K^2t)$,
+$O(K^3t)$ and $O(K^2\log t)$ expressions are operation counts, not wall-clock
+or bit-complexity bounds; measured timings on machine integers or floats do not
+establish the bit-complexity claims.
+\end{remark}
+
 \begin{proposition}[Adaptive transitions]
-(i) The certificate is exact for any nonnegative schedule $T_i$ that is
-precomputable from data independent of the emissions (e.g.\ timestamps).
+(i) The certificate is exact for a precomputable nonnegative schedule $T_i$
+(e.g.\ timestamps) provided the nonzero-prefix condition of Proposition~1
+holds at every strict-negative test.  Positive-column or fixed-share schedules
+satisfy it automatically.
 (ii) If $T_i$ depends on $e_{<i}$ (unread at backward step $i$), the backward
 scan cannot evaluate $T_i^\top b$; using a nominal $T$ can change the decision.
 (iii) If $T_i\in\mathcal T$ is only known to lie in a family, the sign test is
 sound if it holds for all $T\in\mathcal T$ (for the affine family
-$(1-\alpha)I+\alpha\mathbf1\mathbf1^\top/K$, endpoints suffice by affinity);
-also a sign-fixed $b$ before $T^\top$ is preserved by any nonnegative $T$.
+$(1-\alpha)I+\alpha\mathbf1\mathbf1^\top/K$, endpoints suffice by affinity).
+A nonnegative sign-fixed $b$ ($b\ge0$) is preserved by any nonnegative $T$;
+a strict-negative sign is preserved only if $T$ has no zero column (otherwise
+$T^\top b$ can have a zero coordinate and the strict test is not licensed).
 \end{proposition}
 \begin{proof}
-(i) Prop.~1 with the realised nonnegative sequence. (iii) affinity and
-nonnegativity. (ii) Counterexample: $K=2$, $r=32$, $d=(1,-1)$,
-$\log=((1,1),(1,9))$; fixed share gives decision $0$, adaptive
-$\alpha=(1/32,1)$ gives $1$.
+(i) Prop.~1 with the realised nonnegative sequence and the prefix condition.
+(iii) Affinity and nonnegativity; for strict negativity, a zero column can map
+the corresponding component to zero, which is a tie, not a negative score.
+(ii) Counterexample: $K=2$, $r=32$, $d=(1,-1)$, $\log=((1,1),(1,9))$; fixed
+share gives decision $0$, adaptive $\alpha=(1/32,1)$ gives $1$.
 \end{proof}
 
-\begin{proposition}[Non-composability and the sufficient state]
-The filter state $p_t$ ($O(K)$ numbers) determines every sign query and every
-future update. A suffix certified for one $d$ is not in general sufficient
-for another $d'$ or for future updates; the union of suffixes over a finite
-family $D$ is sufficient for $D$.
+\begin{proposition}[Non-composability and task-sufficiency of the state]
+For fixed-share (or any positive-column $T_i$), the state $p_t$ (or its positive
+normalisation, $O(K)$ numbers) determines every sign query and every future
+update up to a positive scale.  A suffix certified for one $d$ is not in
+general sufficient for another $d'$ or for future updates.  For a finite family
+$D$, the union of the per-query suffixes is a (longest) suffix and is
+task-sufficient: every query in $D$ gets the same answer.  The state is a
+sufficient statistic for these tasks, but \emph{minimality is not claimed}; the
+vector of signs of all $2^K$ contrasts is a coarser sufficient statistic.
 \end{proposition}
 \begin{proof}
-State sufficiency: sign$(d^\top p_t)$ and $p_{t+1}=T D_{t+1}p_t$. Suffix
-non-composability by the adaptive counterexample and the construction of two
-logs with equal suffix and different prefix states. Union: apply each scan.
+Sign$(d^\top p_t)$ and $p_{t+1}=T D_{t+1}p_t$ are functions of $p_t$; positive
+rescaling leaves every sign unchanged.  Suffix non-composability is the Phase-5
+counterexample.  If the union is the longest certified suffix, each shorter
+certificate stops before the extra rows and its sign is independent of the
+positive prefix, so replaying the longest suffix gives the same decision.
+Dropping an interior (non-prefix) row, or deleting rows under a zero-state
+transition, is not covered by this argument.
 \end{proof}
 
 \begin{proposition}[Memory formation: impossibility and task-aware sufficiency]
-Let $\mathcal X$ finite with all point tests $\mathbf1\{X=x\}$. Any
-finite-valued $F$ with zero error for all tests is injective on $\mathcal X$,
-so $\mathbb E|F(X)|\ge\log_2|\mathcal X|$. For a fixed finite family
-$\mathcal Q_K$ of binary queries with answers $Y$, the answer vector $Y$ ($K$
-bits) is sufficient; and for a reader with error $\varepsilon_i$ per query,
-$I(X;M)\ge H(Y\mid M)\ge H(Y)-K-\sum_i h(\varepsilon_i)$ (Fano + chain rule).
+Let $\mathcal X$ be finite and uniform, and include all point tests
+$\mathbf1\{X=x\}$.  If a finite-valued $F$ has zero error for all tests, it is
+injective on $\mathcal X$, so any one-shot code with distinct codewords has
+expected length at least $\log_2|\mathcal X|$ bits.  For a fixed finite family
+$\mathcal Q_K$ of binary queries with answer vector $Y=(Y_1,\dots,Y_K)$, $Y$ is
+task-sufficient (at most $K$ bits; $H(Y)$ bits suffice for a lossless code).
+If a reader seeing $M$ has error $\varepsilon_i$ on $Y_i$, then
+\[
+  H(Y\mid M)\le \sum_{i=1}^K h(\varepsilon_i),\qquad
+  I(X;M)\ge I(Y;M)=H(Y)-H(Y\mid M)\ge H(Y)-\sum_i h(\varepsilon_i).
+\]
+For equal errors $\varepsilon$, this is $I(X;M)\ge H(Y)-K h(\varepsilon)$;
+for one balanced query it is $1-h(\varepsilon)$.  The inequality
+$I(X;M)\ge H(Y\mid M)$ is false in general: take $M$ constant and $Y=X$.
 \end{proposition}
 \begin{proof}
-As in MEMORY\_FORMATION\_MATHEMATICS.tex: pigeonhole for injectivity; data
-processing + Fano for the bound; sufficiency trivial.
+Pigeonhole gives injectivity and the uniform code-length bound.  $Y-X-M$ is a
+Markov chain, so data processing gives $I(Y;M)\le I(X;M)$.  The chain rule is
+$H(Y\mid M)=\sum_i H(Y_i\mid Y_{<i},M)$.  For each context
+$(y_{<i},m)$ let $e_i(y_{<i},m)$ be the conditional error; Fano gives
+$H(Y_i\mid Y_{<i}=y_{<i},M=m)\le h(e_i(y_{<i},m))$.  Averaging over the
+context and using concavity of $h$ (Jensen) gives
+$H(Y_i\mid Y_{<i},M)\le h(\mathbb E e_i)=h(\varepsilon_i)$, where
+$\varepsilon_i$ is the marginal per-query error.  The counterexample has
+$I(X;M)=0$ and $H(Y\mid M)=H(X)>0$.
 \end{proof}
 
 \begin{proposition}[Identity: exact possible-world extrema]

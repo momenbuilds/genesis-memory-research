@@ -78,3 +78,4 @@ P9,reasoning diag,dev20,ledger,20,14,0.7,,multi-hop 4/8
 P9,reasoning diag,dev20,ledger_det,19,14,0.737,,multi-hop 4/7
 P10,MemoryBench LoCoMo,dev20,supermemory_local_existing,20,16,0.800,2446,matched 40q; read-only existing Phase-7 DB
 P10,MemoryBench LoCoMo,reserved20,supermemory_local_existing,20,18,0.900,3089,matched 40q; same 18 as genesis7
+P11,MemoryBench LoCoMo,independent conv42,genesis7,20,14,0.700,1504,precommitted conv-42 q0-19; one conversation; no matched baseline

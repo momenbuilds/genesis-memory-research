@@ -30,11 +30,11 @@ retrieval; adaptive early exit) and the Phase-8 Supermemory/MemoryBench audit.
    (Reverse-mode structure applied to this filter; the linearity is elementary
    — the contribution is the explicit certificate identity.)
 2. **Certificate-validity characterisation for adaptive transitions**:
-   exact for any nonnegative transition schedule that is precomputable
-   (timestamps); breaks for causal-past evidence-dependent transitions (explicit
-   counterexample); edit-invalidation; family-robust sign test; hierarchical
-   block-skip bound; non-composability of per-query certificates vs the
-   sufficient filter state.
+   exact for a precomputable nonnegative schedule under the Phase-11
+   nonzero-prefix condition (zero-state transitions break it); breaks for
+   causal-past evidence-dependent transitions (explicit counterexample); edit-invalidation; family-robust sign test; hierarchical
+   block-skip bound; non-composability of per-query certificates vs the task-sufficient
+   filter state (minimality not claimed).
 3. **Sound scalable approximations and an explicit rejected bound**: interval,
    affine (zonotope), symmetric influence bound; the naive triangle bound is
    rejected as unsound in general (multi-affine cross-terms). Negative result:

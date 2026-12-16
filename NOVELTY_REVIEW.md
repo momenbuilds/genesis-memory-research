@@ -1,4 +1,4 @@
-# Novelty review (consolidated, Phases 1–9)
+# Novelty review (consolidated, Phases 1–11)
 
 ## Established prior work (not ours)
 - Fixed-share / exponentially weighted mixtures for tracking experts
@@ -19,31 +19,44 @@
   hierarchical extraction, evidence ledgers: standard patterns; no novelty
   claimed for the mechanisms themselves.
 
-## Our defensible contributions (small; explicit)
+## Our defensible contributions (small; explicit — no priority claimed)
+
+**Phase 11 audit.** No new mathematical theorem is claimed.  The backward
+certificate is established pointwise-dominance inference; single-edit
+linearity, diagonal-plus-rank-one composition, Fano/chain bounds and assignment
+extrema are standard or elementary.  The audited contributions are boundary
+cases, negative results, the corrected recurrence/complexity separation and the
+matched empirical comparisons.  Do not cite ``novelty'' or priority from this
+file without the audit in `PHASE_11_ERRATA.md`.
 1. **Exact single-edit influence identity** for the fixed-share filter:
    score is exactly linear in each emission,
    $s(e_j)=\sum_k c_{j,k}a_{j-1,k}e_{j,k}$, hence an exact O(K) edit-robustness
    certificate; verified exhaustively. Elementary proof (each emission appears
    once) but not previously written for this filter; application-level.
-2. **Certificate validity characterisation:** exact for any nonnegative
-   transition schedule precomputable from metadata (time gaps); breaks for
+2. **Certificate validity characterisation:** exact for a precomputable
+   nonnegative transition schedule (time gaps) under the Phase-11
+   nonzero-prefix condition (arbitrary zero-state transitions break it); breaks for
    causal-past evidence-dependent schedules (explicit counterexample);
    edit invalidation; family-robust endpoint test; hierarchical block-skip
-   bound; per-query suffix is non-composable vs the sufficient filter state.
+   bound; per-query suffix is non-composable vs the task-sufficient filter
+   state (minimality not claimed).
 3. **Sound scalable bounds + rejection:** interval, affine/zonotope, symmetric
    influence bound; proof that naive fixed-point triangle bound is unsound in
    general; minimality of the suffix fails for the paired alphabet; full
    robustness envelope exponential. Complexity correction: diagonal+rank-one
-   step matrix, dense compositions, O(K²t) sequential materialisation, segment
-   tree O(K³t) build / O(K² log t) matvec query.
+   step matrix, correct composition, O(K²t) sequential arithmetic operations
+   (bit complexity is larger), segment tree O(K³t) build / O(K² log t) matvec
+   query.
 4. **Memory-formation theory (elementary):** impossibility of universal
    lossless question compression ($\log|X|$ bits); finite query-family answer
-   vector sufficiency + Fano/chain lower bound; certificate-union exact
-   sufficient statistic; rate-distortion hierarchy; recoverable compression.
+   vector task-sufficiency + the corrected Fano/chain lower bound;
+   certificate-suffix union task-sufficiency (positive-transition caveat);
+   rate-distortion hierarchy; recoverable compression.  None of this is claimed
+   as new mathematics, and the coding assumption is stated.
 5. **Empirical diagnostics:** matched-condition LongMemEval-S comparisons;
    turn-level retrieval matching full/hybrid at ~87% fewer reader tokens;
    CoT+hybrid 95.0% on a fresh confirmatory set; multi-answer-session failure
-   taxonomy; the first quantified extraction-quality analysis of self-hosted
+   taxonomy; a quantified extraction-quality analysis of self-hosted
    Supermemory (1,221 memories); turn-level gold-recall diagnosis; formatting
    vs selection ablation (all token win = formatting); dense-only turn
    retrieval (v7) improving multi-hop 3/8→7/8 dev, 2/6→4/6 reserved.

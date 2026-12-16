@@ -9,7 +9,7 @@ Budget guard: `GENESIS_BUDGET_USD=4.70`, proxy `GENESIS_LEDGER_CAP=4.70`
 
 ## Tests (offline, free)
 ```
-python3 -B -m unittest discover -s tests          # 20 tests
+python3 -B -m unittest discover -s tests          # 31 tests (Phase 11 adds math/certificate tests)
 python3 -B phase8/identity_v2.py                  # identity replication (120 n=6 + scale)
 ```
 
@@ -74,6 +74,25 @@ cd ../genesis && python3 -B phase10/analyze_matched.py   # offline analysis
 Provider contract and registration copies: `phase10/memorybench/README.md`.
 The provider never posts documents; after the runs locomo0/1/2 still had
 19/19/32 documents. Results: `phase10/MATCHED_SUPERMEMORY.md`.
+
+## Phase 11 — corrections, offline audit, latency and independent split
+```
+python3 -B -m unittest discover -s tests          # 31 tests
+python3 -B phase11/verify_offline.py              # Phase-10 stats + failure audit, no network
+python3 -B phase11/latency_index.py               # cached-vector index study; refuses paid calls
+python3 -B phase11/analyze_failures.py            # conv-30 q4/q11 development examples
+```
+Mathematical corrections: `PHASE_11_ERRATA.md`; corrected proofs in
+`VERIFIED_PROOFS.tex` and `MEMORY_FORMATION_MATHEMATICS.tex`; regression tests in
+`tests/test_certificate_nonnegative.py`, `tests/test_matrix.py`,
+`tests/test_exact_extrema.py`, `tests/test_information_bounds.py`.
+Independent split: `phase11/indep_split_manifest.json` (conv-42 q0-19), run
+`mb-p11-indep-conv42b`; archive report in `phase11/memorybench/runs/`.  The first
+attempt failed on an embedding timeout; the provider now caches embeddings
+(`GENESIS_EMBED_CACHE`) and the successful run is the one reported.  The RAG
+baseline was aborted and is not evidence.  Phase-10 paired analysis is now
+self-contained: `phase10/analyze_matched.py` reads archived
+`report_summary.json` files first (verified with `GENESIS_MB_RUNS=/nonexistent`).
 
 ## Figures
 ```

@@ -1,0 +1,15 @@
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Starting MemoryBench run: rag + locomo
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Run ID: mb-p11-indep-conv42-rag
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Judge: deepseek-v4.1-flash, Answering Model: deepseek-v4.1-flash-1214-uncensored
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Force: false, Phases: ingest, indexing, search, answer, evaluate, report
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Sampling config received: {"mode":"limit","limit":20}
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Limit: 20 questions
+[0m[2026-12-16T00:08:47.011Z] [36mINFO[0m Created checkpoint (initializing)
+[0m[2026-12-16T00:08:47.013Z] [36mINFO[0m Loaded 1 conversations from LoCoMo
+[0m[2026-12-16T00:08:47.014Z] [36mINFO[0m Processed 20 questions
+[0m[2026-12-16T00:08:47.015Z] [36mINFO[0m New run path: isNewRun=true, sampling={"mode":"limit","limit":20}, limit=undefined
+[0m[2026-12-16T00:08:47.015Z] [36mINFO[0m Using sampling mode: limit
+[0m[2026-12-16T00:08:47.015Z] [36mINFO[0m Sampling selected 20 questions from 20 total
+[0m[2026-12-16T00:08:47.016Z] [36mINFO[0m Initialized RAG memory provider (OpenClaw/QMD-style with LLM extraction + hybrid search)
+[0m[2026-12-16T00:08:47.016Z] [36mINFO[0m Ingesting 1 containers for 20 questions (concurrency: 10)...
+[0m[2026-12-16T00:08:47.017Z] [36mINFO[0m [ingest] Processing 1 items with concurrency 10

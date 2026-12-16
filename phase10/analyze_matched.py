@@ -1,14 +1,15 @@
 """Phase 10: paired analysis of the matched 40-question Supermemory comparison.
 
-Reads the MemoryBench reports only; no network and no paid calls.
-Genesis v7 reports were produced in Phase 9; the Supermemory arms are
-`supermemory_existing` (read-only overlay on the Phase-7 self-hosted store).
+Reads the archived MemoryBench report summaries (or an external sibling run
+when present); no network and no paid calls.  Genesis v7 reports were produced
+in Phase 9; the Supermemory arms are `supermemory_existing` (read-only overlay
+on the Phase-7 self-hosted store).
 """
-import json, math, hashlib
+import json, math, hashlib, os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MB = ROOT.parent / "memorybench" / "data" / "runs"
+MB = Path(os.environ.get("GENESIS_MB_RUNS", str(ROOT.parent / "memorybench" / "data" / "runs")))
 OUT = Path(__file__).resolve().parent
 
 ARMS = {
@@ -18,9 +19,22 @@ ARMS = {
 
 
 def load(run_id):
-    report = json.load(open(MB / run_id / "report.json"))
-    rows = {e["questionId"]: e for e in report["evaluations"]}
-    return report, rows
+    """Load a report from the archive first; fall back to the external run dir.
+
+    The archive copies `report_summary.json` next to this script, so the paired
+    analysis is reproducible without the sibling MemoryBench checkout.
+    """
+    candidates = [
+        OUT / "memorybench" / "runs" / run_id / "report_summary.json",
+        MB / run_id / "report.json",
+    ]
+    for path in candidates:
+        if path.exists():
+            report = json.load(open(path))
+            report["_source"] = str(path)
+            rows = {e["questionId"]: e for e in report["evaluations"]}
+            return report, rows
+    raise FileNotFoundError(f"no archived or external report for {run_id}")
 
 
 def sign_test(wins, losses):

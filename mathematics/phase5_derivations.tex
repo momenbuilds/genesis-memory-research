@@ -1,4 +1,8 @@
 \section*{Phase 5: certificate validity under adaptive and edited transitions}
+\noindent\textbf{Phase 11 errata.}  Prop.~1 needs the nonzero-prefix condition;
+arbitrary nonnegative transitions with a zero state can break the strict-negative
+exit (see \texttt{VERIFIED\_PROOFS.tex}).  Statements about dropping rows cover
+an older prefix under positive transitions, not arbitrary interior deletion.
 
 Let $K$ procedures, score $s=d^\top T_tD_t\cdots T_1D_1\mathbf 1$, $d=2x-\mathbf 1$,
 $D_i$ positive diagonal, $T_i$ nonnegative. Backward scan: $b\leftarrow d$; for
@@ -7,9 +11,11 @@ $\max_jb_j<0$ return 0; (c) $b\leftarrow D_ib$; at exhaustion return
 $\mathbf 1\{\sum_jb_j\ge0\}$.
 
 \subsection*{1. Known results (recap)}
-\textbf{Prop. 1.} If every $T_i$ is nonnegative and every $D_i$ positive, the scan
-returns $\mathbf 1\{s\ge0\}$. (Same sign induction as Phase~4: $b\ge0\Rightarrow
-D_ib\ge0$ and any nonnegative factor maps the nonnegative orthant into itself.)
+\textbf{Prop. 1.} If every $T_i$ is nonnegative, every $D_i$ positive, and the
+realised prefix state is nonzero at every strict-negative test (e.g.\ each $T_i$
+has no zero column, or fixed share is used), the scan returns
+$\mathbf 1\{s\ge0\}$.  The zero-state counterexample in
+\texttt{VERIFIED\_PROOFS.tex} shows the condition is needed.
 
 \subsection*{2. Precomputable adaptive schedules are exact}
 \textbf{Prop. 2.} Suppose each $T_i=T(\theta_i)$ where $\theta_i$ is computable

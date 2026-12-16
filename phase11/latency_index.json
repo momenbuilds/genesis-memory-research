@@ -1,0 +1,133 @@
+{
+  "turns": 419,
+  "questions": 20,
+  "models": {
+    "text-embedding-3-small": {
+      "dim": 1536,
+      "stored_mib": 2.46,
+      "save_ms": 1.156,
+      "cold_load_ms": 1.254,
+      "index_only_ms": {
+        "mean": 0.1066,
+        "median": 0.0979,
+        "p95": 0.1354,
+        "max": 0.2523
+      },
+      "all_20": {
+        "n": 20,
+        "recall": {
+          "5": 0.484,
+          "10": 0.645,
+          "20": 0.71,
+          "30": 0.774,
+          "60": 0.839
+        },
+        "mrr": 0.549,
+        "all_gold_at_30": 15
+      },
+      "multi_hop": {
+        "n": 8,
+        "recall": {
+          "5": 0.235,
+          "10": 0.471,
+          "20": 0.588,
+          "30": 0.647,
+          "60": 0.765
+        },
+        "mrr": 0.292,
+        "all_gold_at_30": 4
+      },
+      "_query_order": [
+        "When did Caroline go to the LGBTQ support group?",
+        "When did Melanie paint a sunrise?",
+        "What fields would Caroline be likely to pursue in her educaton?",
+        "What did Caroline research?",
+        "What is Caroline's identity?",
+        "When did Melanie run a charity race?",
+        "When is Melanie planning on going camping?",
+        "What is Caroline's relationship status?",
+        "When did Caroline give a speech at a school?",
+        "When did Caroline meet up with her friends, family, and mentors?",
+        "How long has Caroline had her current group of friends for?",
+        "Where did Caroline move from 4 years ago?",
+        "How long ago was Caroline's 18th birthday?",
+        "What career path has Caroline decided to persue?",
+        "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+        "What activities does Melanie partake in?",
+        "When did Melanie sign up for a pottery class?",
+        "When is Caroline going to the transgender conference?",
+        "Where has Melanie camped?",
+        "What do Melanie's kids like?"
+      ]
+    },
+    "text-embedding-3-large": {
+      "dim": 3072,
+      "stored_mib": 4.91,
+      "save_ms": 3.664,
+      "cold_load_ms": 6.406,
+      "index_only_ms": {
+        "mean": 0.5134,
+        "median": 0.3573,
+        "p95": 1.3946,
+        "max": 2.1765
+      },
+      "all_20": {
+        "n": 20,
+        "recall": {
+          "5": 0.548,
+          "10": 0.645,
+          "20": 0.71,
+          "30": 0.71,
+          "60": 0.839
+        },
+        "mrr": 0.568,
+        "all_gold_at_30": 13
+      },
+      "multi_hop": {
+        "n": 8,
+        "recall": {
+          "5": 0.353,
+          "10": 0.529,
+          "20": 0.647,
+          "30": 0.647,
+          "60": 0.765
+        },
+        "mrr": 0.47,
+        "all_gold_at_30": 4
+      },
+      "_query_order": [
+        "When did Caroline go to the LGBTQ support group?",
+        "When did Melanie paint a sunrise?",
+        "What fields would Caroline be likely to pursue in her educaton?",
+        "What did Caroline research?",
+        "What is Caroline's identity?",
+        "When did Melanie run a charity race?",
+        "When is Melanie planning on going camping?",
+        "What is Caroline's relationship status?",
+        "When did Caroline give a speech at a school?",
+        "When did Caroline meet up with her friends, family, and mentors?",
+        "How long has Caroline had her current group of friends for?",
+        "Where did Caroline move from 4 years ago?",
+        "How long ago was Caroline's 18th birthday?",
+        "What career path has Caroline decided to persue?",
+        "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+        "What activities does Melanie partake in?",
+        "When did Melanie sign up for a pottery class?",
+        "When is Caroline going to the transgender conference?",
+        "Where has Melanie camped?",
+        "What do Melanie's kids like?"
+      ]
+    }
+  },
+  "reference": {
+    "genesis7_membench_search_ms": {
+      "dev": 3990,
+      "reserved": 3007
+    },
+    "supermemory_local_search_ms": {
+      "dev": 145,
+      "reserved": 70
+    },
+    "note": "Genesis search includes the remote text-embedding query call; the index-only numbers above exclude it. Supermemory's local bge search is a different store/architecture, shown for context."
+  }
+}

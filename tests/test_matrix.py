@@ -1,8 +1,8 @@
 import unittest
 from itertools import product
 from src.context.matrix import (
-    step_matrix, compose, state_from_matrix, score_from_matrix, SegmentTree,
-    matmul,
+    step_matrix, compose, compose_recurrence, state_from_matrix,
+    score_from_matrix, SegmentTree, matmul,
 )
 from src.memory.filter import transition, replay
 
@@ -38,6 +38,18 @@ class TestMatrix(unittest.TestCase):
                     for row in log:
                         p = transition([x * l for x, l in zip(p, row)], r)
                     self.assertEqual(state_from_matrix(M), p)
+
+    def test_composition_recurrence_matches_matmul(self):
+        import random
+        rng = random.Random(7)
+        for K in (2, 3, 4):
+            for t in range(0, 6):
+                for _ in range(20):
+                    log = [tuple(rng.randrange(1, 10) for _ in range(K))
+                           for _ in range(t)]
+                    for r in (1, 2, 32):
+                        self.assertEqual(compose_recurrence(log, r), compose(log, r),
+                                         (K, t, r, log))
 
     def test_segment_tree_product(self):
         # sub-range product must equal direct composition

@@ -29,8 +29,8 @@ executable and interactive memory mechanisms do not beat simple baselines).
    Darwiche 2014); imprecise HMM backward inference; zonotope abstract
    interpretation; decision-theoretic memory value; cascaded retrieval; LoCoMo,
    LongMemEval, MemoryBench, Supermemory.
-3. **The certificate** — Prop. 1 (backward sign test, any nonnegative
-   transitions), Prop. 2 (rectangular suffix minimality), Prop. 3 (majority),
+3. **The certificate** — Prop. 1 (backward sign test, nonzero-prefix condition; zero-state
+   counterexample for arbitrary nonnegative transitions), Prop. 2 (rectangular suffix minimality), Prop. 3 (majority),
    worst case; the paired-alphabet counterexample.
 4. **Edited memories** — exact single-edit influence identity; multi-edit:
    interval / affine / symmetric influence bounds, rejection of the triangle
@@ -38,7 +38,8 @@ executable and interactive memory mechanisms do not beat simple baselines).
 5. **Adaptive and edited transitions** — precomputable schedules; causal-past
    counterexample; family-robust test; edit invalidation; block skipping.
 6. **Memory formation theory** — impossibility of universal lossless question
-   compression; finite query-family sufficiency + Fano bound; certificate union;
+   compression; finite query-family task-sufficiency + the corrected Fano bound;
+   certificate-suffix union (positive-transition caveat);
    rate-distortion hierarchy; recoverable compression; expected usefulness;
    interference.
 7. **Systems** — turn-level memory, compact rendering; Genesis v5→v7; the

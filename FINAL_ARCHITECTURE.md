@@ -38,6 +38,7 @@ across every row.
 | reserved 20 | **genesis7** | **18/20** | **0.90** | **4/6** | 13/13 | 1,728 | 90%/3007ms/1728 |
 | dev 20 | supermemory (self-hosted, existing DB) | 16/20 | 0.80 | 6/8 | 8/10 | 2,446 | 80%/145ms/2446 |
 | reserved 20 | **supermemory (self-hosted, existing DB)** | **18/20** | **0.90** | 4/6 | 13/13 | 3,089 | 90%/70ms/3089 |
+| independent conv-42 20 (q0-19) | genesis7 (precommitted) | 14/20 | 0.70 | 3/5 | 10/11 | 1,504 | 70%/1069ms/1504 |
 
 Paired: dev v7 − genesis = +4 wins/0 losses (18 vs 14, sign p=0.125);
 reserved v7 − genesis = +2/0 (18 vs 16, sign p=0.50); pooled 6-0 (sign
@@ -101,3 +102,14 @@ recall diagnosis.
   difference**. Genesis needs 1,614/1,728 context tokens vs 2,446/3,089;
   Supermemory search is 145/70 ms vs 3,990/3,007 ms (local embeddings).
   Supermemory local remains a strong comparator, not a beaten baseline.
+- **Conversation-level generalisation is not uniform (Phase 11).** A
+  precommitted conv-42 sample gives v7 14/20 (0.70; Wilson [0.48,0.86]), with
+  open-domain 1/4.  Fisher vs the 18/20 dev result is p=0.235 (n.s.); one
+  conversation, no matched baseline, so neither a failure nor a generalisation
+  claim is warranted.  The honest statement is 0.90 on conv-26/30 and 0.70 on
+  conv-42.
+- **Latency (Phase 11, offline).** Index-only top-30 over 419 turns is 0.11 ms
+  (small) / 0.51 ms (large) mean; persistent float32 matrices are 2.46/4.91 MiB
+  and load in 1.3/6.4 ms.  The 3–4 s v7 search is the remote embedding call, not
+  the index.  A local embedding provider and persisted turn vectors are the
+  actionable latency work; approximate indexing is unnecessary at this scale.

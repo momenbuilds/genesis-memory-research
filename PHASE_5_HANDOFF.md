@@ -1,5 +1,10 @@
 # PHASE_5_HANDOFF — diagnosis, certificate integration, and what we actually built
 
+> **Phase 11 note.** The mathematical claims in this historical handoff are
+> superseded by `PHASE_11_ERRATA.md`: the backward certificate needs the
+> nonzero-prefix condition, the Fano display was corrected, and ``not a Genesis
+> contribution'' / novelty statements are audited there.
+
 Author: DeepSeek (takeover agent) · 2026-12-15 · branch `deepseek-handoff`
 
 ---
@@ -29,8 +34,9 @@ Author: DeepSeek (takeover agent) · 2026-12-15 · branch `deepseek-handoff`
    +8.3pp (6 discordant wins vs 1 loss, sign p=0.125). No Genesis component beat
    hybrid retrieval.
 5. **Math:** characterized exactly when the certificate survives adaptive
-   transitions: it does for any nonnegative transition schedule that is
-   precomputable (time gaps); it does **not** for causal-past evidence-adaptive
+   transitions: it does for a precomputable nonnegative transition schedule (time gaps)
+   under the Phase-11 nonzero-prefix condition; arbitrary zero-state
+   nonnegative transitions can fail; it does **not** for causal-past evidence-adaptive
    transitions unless a family bound is used (concrete counterexample), and any
    edit retroactively invalidates certificates. Added hierarchical block-skip
    bound and the non-additive-utility limitation.
@@ -187,9 +193,8 @@ not comparable to the vendor 94% (different reader, judge, prompts, subset).
    (e.g. time-gap α_i = 1−e^(−λΔτ)). Fixed share is the special case.
 2. **Prop. 3 (family-robust test).** Unknown transition family:
    test sign fixed for all T in family; for the affine family
-   T(α)=(1−α)I+α11ᵀ/K it suffices to test α at the two endpoints; also if the
-   backward vector is already sign-fixed before Tᵀ, any nonnegative T preserves
-   it.
+   T(α)=(1−α)I+α11ᵀ/K it suffices to test α at the two endpoints; also a nonnegative sign-fixed vector (b≥0) before Tᵀ is preserved by any
+   nonnegative T; a strict-negative vector needs no zero columns.
 3. **Prop. 4 (evidence-dependent adaptation breaks the backward scan).**
    If T_i depends on unread e_{<i}, T_iᵀb is unknown at backward step i. Using a
    nominal T can flip the decision: counterexample K=2, r=32 vs

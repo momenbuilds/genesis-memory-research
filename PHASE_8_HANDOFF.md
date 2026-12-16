@@ -1,5 +1,9 @@
 # PHASE_8_HANDOFF — memory formation, Supermemory analysis, Genesis v6
 
+> **Phase 11 note.** The Fano/chain display, the ``exact sufficient statistic''
+> wording and the ``first quantified extraction-quality'' priority claim are
+> superseded by `PHASE_11_ERRATA.md`; no priority is established.
+
 Author: DeepSeek (takeover agent) · branch `deepseek-phase8` (from
 `deepseek-phase7`) · 2026-12-15
 
@@ -67,13 +71,13 @@ did not address reader-side aggregation.
 ## 4. Mathematics
 
 `MEMORY_FORMATION_MATHEMATICS.tex`: (A) universal lossless question compression
-is impossible (injectivity ⇒ ≥ log|X| bits); (B) finite query family ⇒ answer
-vector (K bits) is a sufficient statistic; Fano/chain-rule lower bounds on
-I(X;M) under error ε; (C) filter state (O(K) numbers) is sufficient for all
+is impossible (injectivity ⇒ ≥ log|X| bits); (B) finite query family ⇒ answer vector (at most K bits) is task-sufficient;
+the correct data-processing/Fano bound is I(X;M)≥H(Y)−Σh(ε_i) (Phase 11); (C) filter state (O(K) numbers) is sufficient for all
 sign queries and future updates; per-query backward certificate suffix is
 query-conditioned and non-composable (Phase-5 counterexample); union of
-certificates over a query family is an exact sufficient statistic with
-computable compression ratio (matches the Phase-2 75–93% droppable rows);
+certificate suffixes over a query family is task-sufficient under positive
+transitions (Phase 11); the 75–93% droppable-row figure is the measured
+consolidation result, not a universal deletion theorem;
 hierarchical levels L0–L4 as rate-distortion coarsenings (only L0 reversible);
 recoverable compression with pointers; expected-usefulness = empirical risk
 over a prior task distribution \hat P; interference R; the kept
@@ -124,7 +128,8 @@ negatives). No priority claim; no superiority claim.
    (nonnegative precomputable schedules preserve the exact backward certificate;
    causal-past evidence-dependent schedules break it — concrete counterexample;
    the per-query certificate is not composable, while the filter state is
-   sufficient for all queries and updates). Accompanied by sound scalable
+   task-sufficient for all sign queries and future updates (minimality not
+   claimed)). Accompanied by sound scalable
    bounds (interval, affine/zonotope), a rejected unsound bound, and negative
    results (minimality fails under the paired alphabet; full envelope is
    exponential). The core stopping rule itself is established (SDP / imprecise
@@ -137,7 +142,7 @@ negatives). No priority claim; no superiority claim.
    subset; (b) failure taxonomy showing retrieval saturates and errors are
    multi-answer-session aggregation / relative-date reasoning / abstention —
    reproduced in MemoryBench LoCoMo multi-hop (4/5 failures have the gold
-   evidence in context); (c) the first quantified extraction-quality analysis
+   evidence in context); (c) a quantified extraction-quality analysis (no priority claim)
    of the self-hosted Supermemory memory store (1,221 memories): numbers/dates
    preserved, 38% proper-noun coverage, 3/18 literal gold-answer memories,
    no provenance pointers; (d) direct comparisons: 18-question LoCoMo temporal

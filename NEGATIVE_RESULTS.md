@@ -29,3 +29,11 @@
 | 25 | 9 | Supermemory entity loss: 38% mid-sentence proper-noun coverage; literal gold answer in 3/18 memories; no provenance pointers | `phase8/sm_memories.json` |
 | 26 | 9 | Original identity held-out seed unrecoverable (only sha256 committed) — blocked; replaced by fresh v2 protocol | `phase7/seed.sha256`, `phase8/seed_v2.*` |
 | 27 | 9 | Accounting gap: MemoryBench `/responses` calls were forwarded but not logged; estimated $0.130 unlogged; guard added | `phase8/ledger_phase8.json` |
+
+| 28 | 11 | Old Fano display `I(X;M) >= H(Y|M)` is false (M constant, Y=X gives 0 >= H(X)); corrected to `H(Y|M) <= sum h(eps_i)` and `I(X;M) >= H(Y)-sum h(eps_i)` | `tests/test_information_bounds.py` |
+| 29 | 11 | Backward certificate fails for arbitrary nonnegative transitions with a zero prefix state (T1=0, T2=[[1,1],[0,0]], d=(-1,1): forward 1, backward 0); nonzero-prefix/positive-column assumption added; safe fallback | `tests/test_certificate_nonnegative.py` |
+| 30 | 11 | "Any injective code length >= H(X)" fails for one-shot non-prefix codewords (lengths 1,2,2,3,3: avg 2.2 < log2 5); coding assumption corrected | `tests/test_information_bounds.py` |
+| 31 | 11 | Matrix recurrence `d_i(1^T P)` was wrong; correct `1(d_i P)`; operation counts are not bit complexity (integer bits grow with t) | `tests/test_matrix.py` |
+| 32 | 11 | Genesis v7 independent conv-42 split: 14/20 (0.70), below the 18/20 dev/reserved; Fisher vs 18/20 p=0.235 (n.s.), no matched baseline; do not claim uniform conversation-level generalisation | `phase11/INDEPENDENT_SPLIT.md` |
+| 33 | 11 | Reserved q4: Genesis did not retrieve the dance-competition turn; Supermemory retrieved it but its reader omitted it; q11: both miss the January start and gold says six months vs five calendar months (label ambiguity) | `phase11/FAILURES_CONV30.md` |
+| 34 | 11 | First conv-42 ingest failed on an embedding timeout; RAG baseline was aborted before producing results; both preserved, not used as evidence | `phase11/run_indep_conv42.log`, `phase11/run_indep_conv42_rag.log` |

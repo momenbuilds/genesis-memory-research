@@ -22,6 +22,7 @@ embeddings `text-embedding-3-small`, LoCoMo prompt, `searchLimit=30`.
 | reserved 20 | **genesis7** | **18/20** | **0.90** | 13/13 | **4/6** | 1,728 | 90%/3007ms/1728 |
 | dev 20 | supermemory (self-hosted, existing DB) | 16/20 | 0.80 | 8/10 | 6/8 | 2,446 | 80%/145ms/2446 |
 | reserved 20 | **supermemory (self-hosted, existing DB)** | **18/20** | **0.90** | 13/13 | 4/6 | 3,089 | 90%/70ms/3089 |
+| independent conv-42 20 (q0-19) | genesis7 (precommitted) | 14/20 | 0.70 | 10/11 | 3/5 | 1,504 | 70%/1069ms/1504 |
 
 **Matched 40-question comparison (Phase 10).** Same reader, judge, prompts,
 `searchLimit=30`, and questions; Supermemory is the actual Phase-7 self-hosted
@@ -32,6 +33,14 @@ questions), pooled 3-1 (p=0.625). **No statistically detectable difference.**
 Genesis uses 34–44% fewer reader tokens; Supermemory's search is 21–43× faster
 because its embeddings run locally. This is the matched comparison that was
 open in Phase 9.
+
+**Independent conversation-level split (Phase 11).** A precommitted 20-question
+sample from conv-42 (untouched by Phases 7/9/10) gives Genesis v7 14/20 (0.70;
+95% Wilson [0.48,0.86]), open-domain 1/4, multi-hop 3/5, temporal 10/11.  The
+point estimate is below dev/reserved 18/20, but the difference is not
+significant at n=20 (Fisher p=0.235; vs pooled 36/40 p=0.070).  No matched
+baseline completed on this split.  Treat 90% as **conversation-dependent**, not
+a general level.
 
 ### A2. LoCoMo temporal pilot (18 "when" questions, 3 conversations, frozen)
 
