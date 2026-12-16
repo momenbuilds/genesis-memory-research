@@ -1,0 +1,14 @@
+{
+ "phase16_start_ledger_usd": 7.4184,
+ "ledger_now_usd": 7.5359,
+ "phase16_spend_usd": 0.1175,
+ "stage_b_cap_usd": 0.4,
+ "development_cap_usd": 2.0,
+ "reserved_final_usd": 5.0,
+ "absolute_cap_usd": 19.6995,
+ "ledger_guard_usd": 19.44,
+ "historical_adjustment_usd": 0.1298,
+ "reconciled_usd": 7.6657,
+ "calls": 12058,
+ "note": "Stage A free; Stage B fact extraction and equal-character ablation. No cached request repeated. Agent inference excluded."
+}

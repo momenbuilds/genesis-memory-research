@@ -4,9 +4,10 @@ Audited long-conversation memory research. This repository contains the code,
 frozen protocols, run records, negative results, proofs and draft paper for the
 Genesis memory project. It is a research log, not a product release.
 
-**Status:** Phase 15 (representation granularity).  Sentence multi-vector
-memory improved exposed LoCoMo development questions (14→20/30 list, 28→34/48
-full) but failed a frozen synthetic held-out test (19→18/50).  **Genesis v7
+**Status:** Phase 16.  The Phase-15 synthetic benchmark was invalidated by a
+documented speaker-attribution defect; its result is withdrawn.  A corrected
+world-state benchmark validates sentence decomposition as a mechanism, and an
+equal-character ablation keeps v11 promising but unconfirmed.  **Genesis v7
 remains the strongest validated default.**
 
 ## What is actually demonstrated
@@ -19,13 +20,15 @@ remains the strongest validated default.**
 | LoCoMo conv-41 dev (60 q) | v7 / Supermemory local | 44/60 / 44/60 | 1,635 / 2,603 | paired 5–5, p=1.0 |
 | Phase-14 dev (48 q, exposed) | v10 coverage compiler | offline gate failed | — | keep v7 |
 | Phase-15 dev list (30 q, exposed) | v11 sentence multi-vector | 20/30 vs v7 14/30 | 1.21× | paired 1/7, p=0.070 |
-| Phase-15 synthetic (50 q, frozen) | v11 router | 18/50 vs v7 19/50 | 2.47× | **not promoted** |
+| Phase-15 synthetic (50 q) | v11 router | 18/50 vs v7 19/50 | 2.47× | **invalid: erratum** |
+| Phase-16 world eval | sentence vs turn | support 0.938 vs 0.900 | 300-word cap | mechanism test |
+| Phase-16 equal-char | v11 18/30 vs v7 14/30 | p=0.219 | equal chars | unconfirmed |
 
 No state-of-the-art or competitor-win claim is made. The frozen six were used
 for diagnosis after execution and are **not** an untouched confirmation set.
 See `phase13/PHASE13_FAILURE_ANALYSIS.md` and `phase14/PRECOMMIT.md`.
 
-## Why v7, and why v10 failed
+## Why v7, and why candidates failed
 
 v7 indexes each turn as a document `[date] speaker: text`, retrieves by dense
 similarity, and sends a compact context to an unchanged reader. The largest
@@ -38,8 +41,11 @@ points of gold-item coverage at ≤1.5× context. The compiler reached 44.8% vs
 v7's 44.9%; fixed top-60 reached 51.9% but at 2.9× context. The gate failed, so
 no paid v10 run was advanced.  Phase 15 then tested sentence multi-vector
 indexing: strong on exposed development list questions, but it failed the
-frozen synthetic held-out gate, so v7 remains the default.  Records:
-`phase14/OFFLINE_RESULTS.md`, `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md`.
+frozen synthetic held-out gate, so v7 remains the default.  That gate was later
+invalidated by a generator attribution defect (`PHASE_15_BENCHMARK_ERRATUM.md`);
+Phase 16 replaces it with a world-state benchmark.  Records:
+`phase14/OFFLINE_RESULTS.md`, `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md`,
+`phase16/WORLD_BENCHMARK.md`.
 
 ## Repository layout
 

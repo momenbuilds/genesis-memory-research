@@ -100,7 +100,12 @@ Context 1.21×.  This passed the targeted gate.
 Paired 1/7, p=0.0703, 1.13× context.  The gain is concentrated in list/count
 questions, as expected from the mechanism.
 
-## Held-out synthetic test (frozen before run)
+## Held-out synthetic test — WITHDRAWN
+
+**Do not interpret this section as evidence against v11.**  The generator had a
+systematic speaker-attribution defect, empty evidence, single-sentence facts and
+a non-token-matched budget; see `../PHASE_15_BENCHMARK_ERRATUM.md`.  The numbers
+below are preserved only as a record of the original, invalid experiment.
 
 `phase15/synth_protocol.json`, 50 questions, generated with seed 20261216,
 facts grouped into multi-fact turns and buried in 200-turn histories.
@@ -110,11 +115,11 @@ facts grouped into multi-fact turns and buried in 200-turn histories.
 | v7 | **19/50** | 0.423 | 2,311 |
 | multi-vector router | 18/50 | 0.473 | 5,715 |
 
-The representation raises literal coverage (+5 points) but **loses one answer**
-at 2.47× context.  The synthetic benchmark is strict and not a standard
-leaderboard, but it was frozen before evaluation and it fails the precommitted
-+3-question gate.  The LoCoMo development gain is therefore **not confirmed**
-on this independent mechanism test.
+The representation raised literal coverage (+5 points) but lost one answer at
+2.47× context.  Because attribution was wrong for half the facts, the experiment
+cannot support that conclusion.  The LoCoMo development gain remains
+**unconfirmed**, not refuted.  Phase 16 replaces this test with a validated
+world-state benchmark.
 
 ## Decision
 
@@ -122,5 +127,7 @@ on this independent mechanism test.
 - Retain multi-vector sentence indexing as a promising but unconfirmed arm for
   list/count questions; do not claim a general improvement.
 - Do not open the sealed LongMemEval-S set for this candidate.
+- Treat the Phase-15 synthetic result as invalid; use the Phase-16 world-state
+  benchmark for representation mechanism checks.
 - The next mechanism must address why extra evidence did not convert into
   reader correctness (longer context, judge strictness, or noisy retrieval).

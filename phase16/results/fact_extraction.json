@@ -1,0 +1,840 @@
+{
+ "n": 25,
+ "recall": 1.0,
+ "speaker_accuracy": 1.0,
+ "hallucinated_values": 1,
+ "spend": 0.0,
+ "rows": [
+  {
+   "turn": "s1:t0",
+   "speaker": "Ari",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cameras",
+    "coins",
+    "model cars",
+    "vinyl records"
+   ],
+   "extracted": [
+    "coins",
+    "vinyl records",
+    "cameras",
+    "model cars"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Ari\",\"predicate\":\"collects\",\"object\":\"coins\",\"speaker\":\"Ari\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I collect coins.\"},{\"subject\":\"Ari\",\"predicate\":\"collects\",\""
+  },
+  {
+   "turn": "s1:t1",
+   "speaker": "Ari",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cairo",
+    "denver",
+    "osaka",
+    "perth"
+   ],
+   "extracted": [
+    "osaka",
+    "perth",
+    "denver",
+    "cairo"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari"
+   ],
+   "times": [
+    "2023-02-10",
+    "2023-03-10",
+    "2023-04-10",
+    "2023-05-10"
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Ari\",\"predicate\":\"visited\",\"object\":\"Osaka\",\"speaker\":\"Ari\",\"time\":\"2023-02-10\",\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I visited Osaka on 2023-02-10.\"},{\"subject\":\"Ari\",\"pr"
+  },
+  {
+   "turn": "s1:t2",
+   "speaker": "Ari",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "birdwatching",
+    "climbing",
+    "miso",
+    "painting"
+   ],
+   "extracted": [
+    "birdwatching",
+    "painting",
+    "climbing",
+    "miso"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Ari\",\"predicate\":\"hobby is\",\"object\":\"birdwatching\",\"speaker\":\"Ari\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"My hobby is birdwatching.\"},{\"subject\":\"Ari\",\"predica"
+  },
+  {
+   "turn": "s1:t3",
+   "speaker": "Ari",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "clover",
+    "falafel",
+    "pierogi",
+    "tamales"
+   ],
+   "extracted": [
+    "a pet named clover",
+    "tamales",
+    "falafel",
+    "pierogi"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Ari\",\"predicate\":\"adopted\",\"object\":\"a pet named Clover\",\"speaker\":\"Ari\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I adopted a pet named Clover.\"},{\"subject\":\"Ari\""
+  },
+  {
+   "turn": "s1:t4",
+   "speaker": "Ari",
+   "gold_n": 4,
+   "extracted_n": 5,
+   "gold_values": [
+    "lima",
+    "nurse",
+    "ramen",
+    "tamales"
+   ],
+   "extracted": [
+    "nurse",
+    "ramen",
+    "tamales",
+    "lima",
+    "lima"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari",
+    "Ari"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Ari\",\"predicate\":\"works as\",\"object\":\"nurse\",\"speaker\":\"Ari\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I work as a nurse.\"},{\"subject\":\"Ari\",\"predicate\":\"used to l"
+  },
+  {
+   "turn": "s1:t5",
+   "speaker": "Bea",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "comics",
+    "jerseys",
+    "model cars",
+    "vinyl records"
+   ],
+   "extracted": [
+    "model cars",
+    "comics",
+    "vinyl records",
+    "jerseys"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Bea",
+    "Bea",
+    "Bea",
+    "Bea"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Bea\",\"predicate\":\"collects\",\"object\":\"model cars\",\"speaker\":\"Bea\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I collect model cars.\"},{\"subject\":\"Bea\",\"predicate\":\"c"
+  },
+  {
+   "turn": "s1:t6",
+   "speaker": "Bea",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cairo",
+    "kyoto",
+    "osaka",
+    "oslo"
+   ],
+   "extracted": [
+    "osaka",
+    "oslo",
+    "kyoto",
+    "cairo"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Bea",
+    "Bea",
+    "Bea",
+    "Bea"
+   ],
+   "times": [
+    "2023-02-10",
+    "2023-03-10",
+    "2023-04-10",
+    "2023-05-10"
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Bea\",\"predicate\":\"visited\",\"object\":\"Osaka\",\"speaker\":\"Bea\",\"time\":\"2023-02-10\",\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I visited Osaka on 2023-02-10.\"},{\"subject\":\"Bea\",\"pr"
+  },
+  {
+   "turn": "s1:t7",
+   "speaker": "Bea",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "chess",
+    "climbing",
+    "clover",
+    "pottery"
+   ],
+   "extracted": [
+    "chess",
+    "climbing",
+    "pottery",
+    "clover"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Bea",
+    "Bea",
+    "Bea",
+    "Bea"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Bea\",\"predicate\":\"hobby is\",\"object\":\"chess\",\"speaker\":\"Bea\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"My hobby is chess.\"},{\"subject\":\"Bea\",\"predicate\":\"hobby is\""
+  },
+  {
+   "turn": "s1:t8",
+   "speaker": "Bea",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "dumplings",
+    "falafel",
+    "miso",
+    "paella"
+   ],
+   "extracted": [
+    "a pet named miso",
+    "paella",
+    "falafel",
+    "dumplings"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Bea",
+    "Bea",
+    "Bea",
+    "Bea"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"I\",\"predicate\":\"adopted\",\"object\":\"a pet named Miso\",\"speaker\":\"Bea\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I adopted a pet named Miso.\"},{\"subject\":\"I\",\"predic"
+  },
+  {
+   "turn": "s1:t9",
+   "speaker": "Bea",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "baker",
+    "lima",
+    "paella",
+    "tamales"
+   ],
+   "extracted": [
+    "a baker",
+    "tamales",
+    "paella",
+    "lima"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Bea",
+    "Bea",
+    "Bea",
+    "Bea"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Bea\",\"predicate\":\"work as\",\"object\":\"a baker\",\"speaker\":\"Bea\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I work as a baker.\"},{\"subject\":\"Bea\",\"predicate\":\"used to "
+  },
+  {
+   "turn": "s1:t10",
+   "speaker": "Cyrus",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cameras",
+    "comics",
+    "postcards",
+    "vinyl records"
+   ],
+   "extracted": [
+    "vinyl records",
+    "cameras",
+    "postcards",
+    "comics"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Cyrus",
+    "Cyrus",
+    "Cyrus",
+    "Cyrus"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Cyrus\",\"predicate\":\"collect\",\"object\":\"vinyl records\",\"speaker\":\"Cyrus\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I collect vinyl records.\"},{\"subject\":\"Cyrus\",\"pr"
+  },
+  {
+   "turn": "s1:t11",
+   "speaker": "Cyrus",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cairo",
+    "denver",
+    "oslo",
+    "perth"
+   ],
+   "extracted": [
+    "cairo",
+    "oslo",
+    "perth",
+    "denver"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Cyrus",
+    "Cyrus",
+    "Cyrus",
+    "Cyrus"
+   ],
+   "times": [
+    "2023-02-10",
+    "2023-03-10",
+    "2023-04-10",
+    "2023-05-10"
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Cyrus\",\"predicate\":\"visited\",\"object\":\"Cairo\",\"speaker\":\"Cyrus\",\"time\":\"2023-02-10\",\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I visited Cairo on 2023-02-10.\"},{\"subject\":\"Cyru"
+  },
+  {
+   "turn": "s1:t12",
+   "speaker": "Cyrus",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "birdwatching",
+    "clover",
+    "pottery",
+    "running"
+   ],
+   "extracted": [
+    "pottery",
+    "birdwatching",
+    "running",
+    "a pet named clover"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Cyrus",
+    "Cyrus",
+    "Cyrus",
+    "Cyrus"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Cyrus\",\"predicate\":\"has hobby\",\"object\":\"pottery\",\"speaker\":\"Cyrus\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"My hobby is pottery.\"},{\"subject\":\"Cyrus\",\"predicate\""
+  },
+  {
+   "turn": "s1:t13",
+   "speaker": "Cyrus",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "falafel",
+    "miso",
+    "ramen",
+    "tamales"
+   ],
+   "extracted": [
+    "miso",
+    "falafel",
+    "tamales",
+    "ramen"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Cyrus",
+    "Cyrus",
+    "Cyrus",
+    "Cyrus"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Cyrus\",\"predicate\":\"adopted a pet named\",\"object\":\"Miso\",\"speaker\":\"Cyrus\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I adopted a pet named Miso.\"},{\"subject\":\"Cyru"
+  },
+  {
+   "turn": "s1:t14",
+   "speaker": "Cyrus",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "falafel",
+    "lima",
+    "nurse",
+    "pierogi"
+   ],
+   "extracted": [
+    "nurse",
+    "pierogi",
+    "falafel",
+    "lima"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Cyrus",
+    "Cyrus",
+    "Cyrus",
+    "Cyrus"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Cyrus\",\"predicate\":\"works as\",\"object\":\"nurse\",\"speaker\":\"Cyrus\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I work as a nurse.\"},{\"subject\":\"Cyrus\",\"predicate\":\"use"
+  },
+  {
+   "turn": "s1:t15",
+   "speaker": "Dana",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cameras",
+    "jerseys",
+    "model cars",
+    "postcards"
+   ],
+   "extracted": [
+    "model cars",
+    "postcards",
+    "cameras",
+    "jerseys"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Dana",
+    "Dana",
+    "Dana",
+    "Dana"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Dana\",\"predicate\":\"collects\",\"object\":\"model cars\",\"speaker\":\"Dana\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I collect model cars.\"},{\"subject\":\"Dana\",\"predicate\""
+  },
+  {
+   "turn": "s1:t16",
+   "speaker": "Dana",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "denver",
+    "lima",
+    "osaka",
+    "oslo"
+   ],
+   "extracted": [
+    "oslo",
+    "denver",
+    "osaka",
+    "lima"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Dana",
+    "Dana",
+    "Dana",
+    "Dana"
+   ],
+   "times": [
+    "2023-02-10",
+    "2023-03-10",
+    "2023-04-10",
+    "2023-05-10"
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Dana\",\"predicate\":\"visited\",\"object\":\"Oslo\",\"speaker\":\"Dana\",\"time\":\"2023-02-10\",\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I visited Oslo on 2023-02-10.\"},{\"subject\":\"Dana\",\"p"
+  },
+  {
+   "turn": "s1:t17",
+   "speaker": "Dana",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "birdwatching",
+    "climbing",
+    "pixel",
+    "pottery"
+   ],
+   "extracted": [
+    "pottery",
+    "climbing",
+    "birdwatching",
+    "pixel"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Dana",
+    "Dana",
+    "Dana",
+    "Dana"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Dana\",\"predicate\":\"hobby\",\"object\":\"pottery\",\"speaker\":\"Dana\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"My hobby is pottery.\"},{\"subject\":\"Dana\",\"predicate\":\"hobby"
+  },
+  {
+   "turn": "s1:t18",
+   "speaker": "Dana",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "clover",
+    "falafel",
+    "paella",
+    "ramen"
+   ],
+   "extracted": [
+    "a pet named clover",
+    "falafel",
+    "ramen",
+    "paella"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Dana",
+    "Dana",
+    "Dana",
+    "Dana"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Dana\",\"predicate\":\"adopted\",\"object\":\"a pet named Clover\",\"speaker\":\"Dana\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I adopted a pet named Clover.\"},{\"subject\":\"Da"
+  },
+  {
+   "turn": "s1:t19",
+   "speaker": "Dana",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "baker",
+    "dumplings",
+    "falafel",
+    "perth"
+   ],
+   "extracted": [
+    "baker",
+    "dumplings",
+    "falafel",
+    "perth"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Dana",
+    "Dana",
+    "Dana",
+    "Dana"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Dana\",\"predicate\":\"works as\",\"object\":\"baker\",\"speaker\":\"Dana\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I work as a baker.\"},{\"subject\":\"Dana\",\"predicate\":\"used t"
+  },
+  {
+   "turn": "s1:t20",
+   "speaker": "Eli",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cameras",
+    "coins",
+    "jerseys",
+    "postcards"
+   ],
+   "extracted": [
+    "cameras",
+    "coins",
+    "jerseys",
+    "postcards"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Eli\",\"predicate\":\"collects\",\"object\":\"cameras\",\"speaker\":\"Eli\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I collect cameras.\"},{\"subject\":\"Eli\",\"predicate\":\"collect"
+  },
+  {
+   "turn": "s1:t21",
+   "speaker": "Eli",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "cairo",
+    "kyoto",
+    "lima",
+    "perth"
+   ],
+   "extracted": [
+    "perth",
+    "lima",
+    "kyoto",
+    "cairo"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli"
+   ],
+   "times": [
+    "2023-02-10",
+    "2023-03-10",
+    "2023-04-10",
+    "2023-05-10"
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Eli\",\"predicate\":\"visited\",\"object\":\"Perth\",\"speaker\":\"Eli\",\"time\":\"2023-02-10\",\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I visited Perth on 2023-02-10.\"},{\"subject\":\"Eli\",\"pr"
+  },
+  {
+   "turn": "s1:t22",
+   "speaker": "Eli",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "birdwatching",
+    "painting",
+    "pixel",
+    "running"
+   ],
+   "extracted": [
+    "running",
+    "birdwatching",
+    "painting",
+    "pixel"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"I\",\"predicate\":\"hobby\",\"object\":\"running\",\"speaker\":\"Eli\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"My hobby is running.\"},{\"subject\":\"I\",\"predicate\":\"hobby\",\"obje"
+  },
+  {
+   "turn": "s1:t23",
+   "speaker": "Eli",
+   "gold_n": 4,
+   "extracted_n": 4,
+   "gold_values": [
+    "clover",
+    "paella",
+    "pierogi",
+    "ramen"
+   ],
+   "extracted": [
+    "a pet named clover",
+    "ramen",
+    "pierogi",
+    "paella"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 0,
+   "raw": "[{\"subject\":\"Eli\",\"predicate\":\"adopted\",\"object\":\"a pet named Clover\",\"speaker\":\"Eli\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I adopted a pet named Clover.\"},{\"subject\":\"Eli\""
+  },
+  {
+   "turn": "s1:t24",
+   "speaker": "Eli",
+   "gold_n": 4,
+   "extracted_n": 5,
+   "gold_values": [
+    "baker",
+    "oslo",
+    "ramen",
+    "tamales"
+   ],
+   "extracted": [
+    "baker",
+    "tamales",
+    "ramen",
+    "oslo",
+    "visit to oslo"
+   ],
+   "recall": 1.0,
+   "speakers": [
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli",
+    "Eli"
+   ],
+   "times": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hallucinated_values": 1,
+   "raw": "[{\"subject\":\"Eli\",\"predicate\":\"work as\",\"object\":\"baker\",\"speaker\":\"Eli\",\"time\":null,\"negated\":false,\"modality\":\"asserted\",\"source_quote\":\"I work as a baker.\"},{\"subject\":\"Eli\",\"predicate\":\"used to li"
+  }
+ ]
+}

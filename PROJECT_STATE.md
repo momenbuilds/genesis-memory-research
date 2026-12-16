@@ -1,19 +1,20 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 15)
+# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 16)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
 
 ## Current milestone
 
-**Phase 15 complete for its precommitted stage.** Sentence multi-vector memory
-improved exposed LoCoMo development list questions (14→20/30; full 28→34/48,
-1.13x context, p=0.070) but failed the frozen synthetic held-out gate (19→18/50
-at 2.47x context). **v11 not promoted; v7 remains the strongest validated
-default.** Sealed LongMemEval-S set not opened. Encoder/depth confound resolved:
-local BGE-base top-30 is 39/60 vs remote 44/60. Phase-15 spend 0.2392 (ledger
-7.4184; reconciled 7.5482). Read `PHASE_15_HANDOFF.md`.
+**Phase 16 complete for its precommitted stage.** Phase-15 synthetic benchmark
+withdrawn by erratum (speaker-attribution defect). Corrected world-state
+benchmark validates sentence decomposition (support 0.900→0.938 where facts
+span sentences) and an oracle fact index (1.000 support at 5–13% of turn
+words). Equal-character ablation: v11 18/30 vs v7 14/30 (p=0.219), so v11 is
+promising but unconfirmed. **v7 remains the validated default.** Sealed
+LongMemEval-S not opened. Phase-16 spend 0.1175 (ledger 7.5359; reconciled
+7.6657). Read `PHASE_16_HANDOFF.md` and `PHASE_15_BENCHMARK_ERRATUM.md`.
 
-## Prior milestone## Prior milestone
+## Prior milestone## Prior milestone## Prior milestone
 
 **Phase 13 complete on branch `deepseek-phase13` (from Phase 12).**
 Frozen six: v7 86/120 (71.7%), hybrid 80/120 (66.7%), RAG 81/120 (67.5%).

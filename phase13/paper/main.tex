@@ -9,7 +9,7 @@
 \title{Project Genesis: Audited Long-Conversation Memory\\
 \large Coverage Failures, Matched Baselines, and Negative Results}
 \author{Genesis research log}
-\date{Phase 15 draft}
+\date{Phase 16 draft}
 
 \begin{document}
 \maketitle
@@ -187,16 +187,40 @@ reader improved from 14/30 to 20/30 at 1.21 times context (paired 1/7,
 $p=0.0703$), and list-routed multi-vector improved the full set from 28/48 to
 34/48 at 1.13 times context.
 
-The gain did not generalize to a procedurally generated benchmark frozen before
-its evaluation (50 questions, multi-fact turns, 200-turn histories): v7 scored
-19/50 and the router 18/50, while literal coverage rose from 0.423 to 0.473 at
-2.47 times context.  The precommitted promotion gate failed, so v7 remains the
-default and the sealed LongMemEval-S set was not opened.  A 20-row audit shows
-that literal item coverage is a lower bound and that count answers can
-false-positive; semantic coverage and the official judge are reported
-separately.  The encoder/depth factorial shows local BGE-base at top-30 scores
-39/60 versus remote 44/60, so the earlier local top-20 result mixed depth and
-encoder effects.
+A Phase-15 procedurally generated benchmark initially appeared to refute the
+gain (19/50 vs 18/50).  A Phase-16 audit found a systematic speaker-attribution
+defect: half of the fact-bearing turns were spoken by a distractor while the
+expected answers attributed the facts to the queried person.  All evidence
+annotations were empty, all fact turns were single sentences, and the budget was
+not token-matched.  \emph{That result is withdrawn and is not evidence against the method}
+(\texttt{PHASE\_15\_BENCHMARK\_ERRATUM.md}).  The development gain remains
+unconfirmed, not disproven; the sealed LongMemEval-S set was not opened.  A
+20-row audit shows that literal item coverage is a lower bound and that count
+answers can false-positive; semantic coverage and the official judge are
+reported separately.  The encoder/depth factorial shows local BGE-base at
+top-30 scores 39/60 versus remote 44/60, so the earlier local top-20 result
+mixed depth and encoder effects.
+
+\section{Phase 16: benchmark integrity and fact-level retrieval}
+The Phase-15 synthetic benchmark was withdrawn after an audit found a
+systematic speaker-attribution defect and empty evidence annotations.  A new
+benchmark generates an explicit world state first and renders text from it; all
+40 questions per representation are answered by executable queries and every
+source turn is checked for speaker attribution (dev seed 1601, frozen eval seed
+1604, zero validation errors).  On the frozen evaluation, sentence-level
+indexing raises support coverage from 0.900 to 0.938 in the multi-sentence and
+contradiction variants, while an entity-predicate fact index reaches 1.000
+support using 5--13\% of the turn context; the latter is an oracle over correct
+facts, not a deployable extractor.  A source-grounded Haiku extraction pilot
+obtained 1.00 object/speaker accuracy on 25 templated turns at \$0.008; this is
+a pipeline validation, not a claim about messy conversations.
+
+An equal-character ablation of the Phase-15 development gain gives 18/30 for
+multi-vector versus 14/30 for v7 at the same character budget (paired 1/5,
+$p=0.219$).  Multiple embeddings therefore contribute beyond extra context, but
+the result misses the precommitted $p\le0.20$ threshold and the sample has six
+discordant questions.  v11 remains promising and unconfirmed; v7 remains the
+default, and the sealed LongMemEval-S set was not opened.
 
 \section{Data exposure}
 The frozen six were used for diagnosis after execution and are no longer an

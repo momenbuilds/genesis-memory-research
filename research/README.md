@@ -11,6 +11,9 @@ Chronological records live in `phase2/` … `phase14/`. Start with:
 - `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md` — Phase-15 representation result
 - `phase15/SEMANTIC_INTERFERENCE_MATHEMATICS.tex` — restricted interference math
 - `phase15/METRIC_AUDIT.md` — evidence-metric validation
+- `PHASE_15_BENCHMARK_ERRATUM.md` — withdrawn synthetic benchmark
+- `phase16/WORLD_BENCHMARK.md` — corrected world-state benchmark
+- `phase16/FACT_EXTRACTION.md` — source-grounded extraction pilot
 - `phase12/CLAIMS_REGISTER.md` — claims and limits
 - `paper/` — draft manuscript
 

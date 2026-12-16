@@ -4,7 +4,7 @@
 |---|---|---|---|
 | C13 | Sentence multi-vector improves LoCoMo dev list accuracy 14→20/30 | `results/paid_list_compare.json`, p=0.0703 | preliminary, exposed dev |
 | C14 | List-routed multi-vector improves full dev 28→34/48 | `results/paid_full_router.json`, p=0.0703, 1.13× context | preliminary, exposed dev |
-| C15 | The gain generalizes to a held-out set | synthetic 19→18/50, 2.47× context | **rejected** |
+| C15 | The gain generalizes to a held-out set | synthetic 19→18/50, 2.47× context | **INVALID (erratum); generator attribution defect** |
 | C16 | Local BGE-base matches remote accuracy at matched depth | 39/60 vs 44/60 top-30 | rejected |
 | C17 | Encoder difference alone explains the Phase-14 local gap | depth + encoder both matter | corrected |
 | C18 | Literal item coverage measures answer completeness | 18/20 audit; numeric and alias failures | limited metric |

@@ -1,5 +1,5 @@
-# Draft manuscript (Phase 15)
+# Draft manuscript (Phase 16)
 
-`genesis_phase15_draft.pdf` is a working draft. It has **not** been submitted
-to arXiv or any external service. It reports negative and preliminary results
-and corrected mathematical claims; see `phase15/CLAIMS_REGISTER.md`.
+`genesis_phase16_draft.pdf` is a working draft. It is **not** submitted to
+arXiv or any external service. It includes the Phase-15 erratum and only
+verified mechanism results; see `phase16/CLAIMS_REGISTER.md`.

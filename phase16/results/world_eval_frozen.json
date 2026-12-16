@@ -1,0 +1,162 @@
+{
+ "A_one_per_turn|turn": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "A_one_per_turn|sentence": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "A_one_per_turn|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 15.925
+ },
+ "A_one_per_turn|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "B_multi_separate_sentences|turn": {
+  "support_cov": 0.9,
+  "answer_cov": 0.875,
+  "words": 295.75
+ },
+ "B_multi_separate_sentences|sentence": {
+  "support_cov": 0.938,
+  "answer_cov": 0.875,
+  "words": 313.625
+ },
+ "B_multi_separate_sentences|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 21.55
+ },
+ "B_multi_separate_sentences|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "C_multi_single_sentence|turn": {
+  "support_cov": 0.9,
+  "answer_cov": 0.875,
+  "words": 293.0
+ },
+ "C_multi_single_sentence|sentence": {
+  "support_cov": 0.938,
+  "answer_cov": 0.875,
+  "words": 341.625
+ },
+ "C_multi_single_sentence|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 25.3
+ },
+ "C_multi_single_sentence|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 506.0
+ },
+ "D_related|turn": {
+  "support_cov": 0.9,
+  "answer_cov": 0.875,
+  "words": 299.375
+ },
+ "D_related|sentence": {
+  "support_cov": 0.9,
+  "answer_cov": 0.875,
+  "words": 302.125
+ },
+ "D_related|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 15.925
+ },
+ "D_related|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "E_unrelated|turn": {
+  "support_cov": 0.887,
+  "answer_cov": 0.875,
+  "words": 289.0
+ },
+ "E_unrelated|sentence": {
+  "support_cov": 0.938,
+  "answer_cov": 0.875,
+  "words": 342.625
+ },
+ "E_unrelated|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 39.5
+ },
+ "E_unrelated|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "F_contradictions|turn": {
+  "support_cov": 0.912,
+  "answer_cov": 0.875,
+  "words": 296.75
+ },
+ "F_contradictions|sentence": {
+  "support_cov": 0.938,
+  "answer_cov": 0.875,
+  "words": 319.5
+ },
+ "F_contradictions|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 27.125
+ },
+ "F_contradictions|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "G_distributed|turn": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "G_distributed|sentence": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "G_distributed|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 15.925
+ },
+ "G_distributed|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ },
+ "H_aliases|turn": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "H_aliases|sentence": {
+  "support_cov": 0.917,
+  "answer_cov": 0.875,
+  "words": 299.75
+ },
+ "H_aliases|fact_index": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 15.925
+ },
+ "H_aliases|full": {
+  "support_cov": 1.0,
+  "answer_cov": 0.875,
+  "words": 431.0
+ }
+}

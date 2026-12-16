@@ -1,0 +1,24 @@
+{
+ "dev_seed": 1601,
+ "eval_seed": 1604,
+ "budget_words": 300,
+ "dev_sha256": "1d9bb271988d9e6cdf1ae43ab83b703bb0506d8d1bc61673a9c70bbef8875f69",
+ "eval_sha256": "f1ee21178304f01a69037f565be9d0c11b4385c834cc2c82f8e7a02a4c1dfa69",
+ "generator_sha256": "9655b8cff55c19642632f6961c8a4ffc49d7d18ec7ba9769c786986e463391e5",
+ "validation": {
+  "dev_errors": 0,
+  "eval_errors": 0
+ },
+ "status": "eval hash frozen before deterministic evaluation",
+ "queries": 40,
+ "modes": [
+  "A_one_per_turn",
+  "B_multi_separate_sentences",
+  "C_multi_single_sentence",
+  "D_related",
+  "E_unrelated",
+  "F_contradictions",
+  "G_distributed",
+  "H_aliases"
+ ]
+}
