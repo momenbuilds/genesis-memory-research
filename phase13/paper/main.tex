@@ -133,8 +133,15 @@ deduplicated and truncated by marginal coverage under a character budget.
 On the disjoint conv-41 development set, an offline simulation with a local
 encoder raises full-gold coverage at 30 turns from 37/60 (dense) and 37/60
 (hybrid) to 40/60, and at 60 turns to 43/60, while staying below the RAG
-baseline's context volume.  Reader-level validation is reported separately on
-the same development set; the frozen partition is not used for tuning.
+baseline's context volume.
+
+Reader-level validation is negative.  With 60 precommitted conv-41 questions,
+v7 scores 44/60, the rewritten prompt 45/60, and coverage retrieval 46/60
+(paired v7 vs coverage: 2 wins, 4 losses, 54 ties, $p=0.687$), while context
+grows from 1,635 to 4,077 tokens.  The two-question net gain is not
+distinguishable from noise and does not justify a frozen confirmation run.
+We therefore keep v7 and record coverage retrieval as promising offline but
+unvalidated at the reader.
 
 \section{Related and negative results}
 Compact date/speaker formatting, turn-level retrieval and hybrid fusion are
@@ -142,8 +149,10 @@ standard.  Extra context, adaptive gating and a paid reader did not help in
 earlier phases.  Local CPU embeddings are 200--800 times faster at query time
 but were not adopted without a reader-level comparison.  The self-hosted
 Supermemory store ties v7 on the matched 40-question comparison (34/40 vs
-36/40, paired 3--1, sign $p=0.625$); no difference is detectable at this
-sample size, and we do not claim a win.
+36/40, paired 3--1, sign $p=0.625$) and again on the disjoint conv-41
+development set (both 44/60, paired 5--5, $p=1.0$); v7 uses fewer context
+tokens but Supermemory's local embeddings retrieve faster.  No difference is
+detectable at these sample sizes, and we do not claim a win.
 
 \section{Limitations}
 Six conversations and one reader/judge remain a small sample; conversations

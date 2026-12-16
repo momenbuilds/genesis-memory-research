@@ -13,8 +13,8 @@ from src.llm.explabs import PRICES, EMBED_PRICES
 
 UP = "https://api.experientiallabs.ai"
 LOG = os.path.join(cache.CACHE_DIR, "sm_calls.jsonl")
-BUDGET = float(os.environ.get("GENESIS_BUDGET_USD", "5.0"))
-LEDGER_CAP = float(os.environ.get("GENESIS_LEDGER_CAP", "4.70"))  # conservative: ledger 4.70 + $0.13 unlogged est = 4.83 < 5.00
+BUDGET = float(os.environ.get("GENESIS_BUDGET_USD", "19.6995"))
+LEDGER_CAP = float(os.environ.get("GENESIS_LEDGER_CAP", "19.44"))  # Phase-13 cap: 19.44 + 0.1298 historical = 19.5698 < 19.6995
 
 
 def _cost(model, usage):

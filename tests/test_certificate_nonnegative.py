@@ -143,3 +143,30 @@ class TestInitialState(unittest.TestCase):
                     got = decide_transitions(log, votes, transitions, initial)
                     want = forward_transitions(log, votes, transitions, initial)
                     self.assertEqual(got[0], want, (K, t, log, votes, initial))
+
+
+class TestPositiveRowCondition(unittest.TestCase):
+    def test_positive_rows_need_strict_initial(self):
+        # Every row of T has a positive entry, but p0=(1,0) and T p0 = 0.
+        T1 = [[0, 1], [0, 1]]  # every row positive, but T1 p0 = 0
+        T2 = [[1, 1], [1, 1]]  # every row positive; T2^T d < 0
+        log = [(1, 1), (1, 1)]
+        votes = (0, 0)  # d = (-1, -1)
+        initial = [1, 0]
+        self.assertEqual(forward_transitions(log, votes, [T1, T2], initial), 1)
+        self.assertEqual(backward_transitions(log, votes, [T1, T2], initial)[0], 0)
+        # The safe wrapper uses positive columns, so it falls back and is exact.
+        self.assertEqual(decide_transitions(log, votes, [T1, T2], initial)[0], 1)
+
+    def test_positive_rows_with_strict_initial_are_safe(self):
+        rng = random.Random(31)
+        for K in (2, 3):
+            for _ in range(50):
+                T = [[rng.randrange(2) for _ in range(K)] for _ in range(K)]
+                for i in range(K):  # every row has a positive entry
+                    T[i][rng.randrange(K)] = 1
+                p0 = [rng.randrange(1, 4) for _ in range(K)]  # strictly positive
+                log = [tuple(rng.randrange(1, 10) for _ in range(K))]
+                votes = tuple(rng.randrange(2) for _ in range(K))
+                self.assertEqual(backward_transitions(log, votes, [T], p0)[0],
+                                 forward_transitions(log, votes, [T], p0))

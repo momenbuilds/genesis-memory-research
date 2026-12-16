@@ -66,13 +66,22 @@ universal winner; conversation variance is material.
 | reserved 20 (conv-30) | 18/20 | 15/20 | — | 18/20 | 1,728 |
 | pooled dev+res | 36/40 | — | — | 34/40 | — |
 | independent conv-42 | 14/20 | **15/20** | **15/20** | not run (no DB) | 1,504 |
+| frozen six (Phase 13) | **86/120 (71.7%)** | 80/120 (66.7%) | 81/120 (67.5%) | — | 1,619 |
+| frozen six ctx / search | 1,619 / 1,092 ms | 1,589 / 1,116 ms | 8,727 / 2,316 ms | — | — |
+| dev 60 (conv-41) | 44/60 | — | — | 44/60 | 1,635 |
+| dev 60 v8 / v9 | 45/60 / 46/60 | v9 ctx 4,077 | — | — | — |
 
 - Supermemory matched: pooled 3–1, sign p=0.625; no detectable difference.
 - Conv-42: paired v7 vs hybrid 2–3 (p=1.0), vs RAG 1–2 (p=1.0). Hybrid 5/5
   multi-hop; RAG 11/11 temporal; v7 10/11 temporal. **No v7 advantage on the
   third conversation**; compact hybrid is stronger there at 1,522 tokens.
-- Multi-conversation protocol frozen (conv-43/44/47/48/49/50, 20 q each, two
-  systems) but **not executed**; projected ≈$0.72, above guard.
+- Frozen six (conv-43/44/47/48/49/50) executed: v7 86/120, hybrid 80/120,
+  RAG 81/120 at 5.4x context; paired v7 vs RAG 17–12 (p=0.458).
+  Conversation-cluster 95% CI for v7 [62.5%, 82.5%]. No universal win.
+- conv-41 dev: v7 44/60, v8 prompt 45/60, v9 coverage 46/60 (p=0.687,
+  2.5x context); Supermemory 44/60 (p=1.0). Coverage not adopted.
+- Local embeddings on conv-41: 5-11 ms/query vs 1,070 ms remote v7; all-gold@30
+  39-41/60; not adopted without reader-level validation.
 
 ## Local embeddings (offline, no paid calls)
 
@@ -97,22 +106,22 @@ CPU ONNX bge-base/bge-small/E5-small on the Intel i9:
 
 | item | USD |
 |---|---|
-| ledger now (live) | **see cache; 5.8264 after conv-47 RAG** |
+| ledger now (live) | **6.9933** (after dev arms) |
 | historical unlogged estimate | +0.1298 |
-| reconciled estimate | ledger + 0.1298 |
+| reconciled estimate | **7.1231** |
 | absolute cap | **19.6995** |
 | ledger guard | **19.44** |
 
-Phase-13 spend so far ≈1.26 (frozen 2×6 + RAG batch), all cached; no paid
+Phase-13 spend so far ≈2.42 (frozen 2×6 + RAG + dev 4 arms), all cached; no paid
 request is repeated. Details: `phase13/PHASE_13_HANDOFF.md`.
 
 ## Remaining
 
-- Finish RAG conv-48/49/50, analyze paired v7 vs RAG.
-- Run dev arms (v7/8/9) on conv-41; then Supermemory-existing on conv-41.
-- Local embedding validation on conv-41 (offline) and manuscript update.
-- One frozen confirmation run only after development; no tuning on frozen six.
-- Do not exceed ledger guard 19.44.
+- No further paid runs required for the current claims; dev gains were not
+  significant, so no frozen confirmation run is justified.
+- Optional future work: targeted list-question coverage arm with more dev
+  conversations; local-encoder reader comparison; hosted Supermemory API.
+- Do not exceed ledger guard 19.44; do not tune on the frozen six.
 
 ## Pointers
 

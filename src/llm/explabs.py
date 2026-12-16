@@ -35,7 +35,7 @@ EMBED_PRICES = {  # USD per 1M input tokens
     "text-embedding-ada-002": 0.10,
 }
 
-BUDGET_USD = float(os.environ.get("GENESIS_BUDGET_USD", "5.0"))
+BUDGET_USD = float(os.environ.get("GENESIS_BUDGET_USD", "19.44"))
 
 
 def _key():

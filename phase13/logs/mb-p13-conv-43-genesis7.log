@@ -1,0 +1,77 @@
+[0m[2026-12-16T16:28:07.359Z] [36mINFO[0m Continuing run mb-p13-conv-43-genesis7 (genesis7/locomo)
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Starting MemoryBench run: genesis7 + locomo
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Run ID: mb-p13-conv-43-genesis7
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Judge: deepseek-v4.1-flash, Answering Model: deepseek-v4.1-flash-1214-uncensored
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Force: false, Phases: ingest, indexing, search, answer, evaluate, report
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Sampling config received: {"mode":"limit","limit":20}
+[0m[2026-12-16T16:28:07.361Z] [36mINFO[0m Limit: 20 questions
+[0m[2026-12-16T16:28:07.362Z] [36mINFO[0m Loaded 1 conversations from LoCoMo
+[0m[2026-12-16T16:28:07.363Z] [36mINFO[0m Processed 20 questions
+[0m[2026-12-16T16:28:07.372Z] [36mINFO[0m Resuming from checkpoint: 20/20 ingested, 20/20 evaluated
+[0m[2026-12-16T16:28:07.390Z] [36mINFO[0m No questions pending ingestion
+[0m[2026-12-16T16:28:07.391Z] [36mINFO[0m No questions pending indexing
+[0m[2026-12-16T16:28:07.391Z] [36mINFO[0m No questions pending search
+[0m[2026-12-16T16:28:07.392Z] [36mINFO[0m No questions pending answering
+[0m[2026-12-16T16:28:07.392Z] [36mINFO[0m Initialized OpenAI judge with model: deepseek-v4.1-flash (deepseek-v4.1-flash)
+[0m[2026-12-16T16:28:07.392Z] [36mINFO[0m No questions pending evaluation
+[32m✓[0m Report saved to data/runs/mb-p13-conv-43-genesis7/report.json
+
+============================================================
+MEMORYBENCH RESULTS
+============================================================
+Provider: genesis7
+Benchmark: locomo
+Run ID: mb-p13-conv-43-genesis7
+Data Source: mb-p13-conv-43-genesis7
+Judge: deepseek-v4.1-flash
+Answering Model: deepseek-v4.1-flash-1214-uncensored
+------------------------------------------------------------
+
+SUMMARY:
+  Total Questions: 20
+  Correct: 11
+  Accuracy: 55.00%
+  Accuracy without adversarial: 55.00% (11/20, comparable to published numbers)
+
+  Quality:  55%
+  Latency:  984ms (avg)
+  Tokens:   1,778 (avg context sent to answering model)
+
+  MemScore: 55% / 984ms / 1778tok
+------------------------------------------------------------
+
+LATENCY (ms):
+                    min     max    mean  median     p95     p99
+  Ingest:         94392   94392   94392   94392   94392   94392
+  Indexing:           0       0       0       0       0       0
+  Search:           802    1273     984     954    1273    1273
+  Answer:          1724   34115    8631    5788   34115   34115
+  Evaluate:        2541  225527   39697   21468  225527  225527
+  Total:          99586  355043  143704  124320  355043  355043
+------------------------------------------------------------
+
+RETRIEVAL QUALITY (K=10):
+  Hit@K:      95.0%
+  Precision:  22.5%
+  Recall:     95.0%
+  F1:         34.1%
+  MRR:        0.620
+  NDCG:       0.707
+------------------------------------------------------------
+
+BY QUESTION TYPE:
+  multi-hop (Multi-hop: answer spread across sessions):
+    Total: 11, Correct: 7, Accuracy: 63.64%
+    Latency: search=961ms, answer=6252ms, total=124320ms (median)
+    Retrieval: Hit@10=91%, P=25%, R=91%, MRR=0.60
+  open-domain (Open-domain: needs commonsense/world knowledge):
+    Total: 5, Correct: 2, Accuracy: 40.00%
+    Latency: search=944ms, answer=5299ms, total=125857ms (median)
+    Retrieval: Hit@10=100%, P=26%, R=100%, MRR=0.46
+  temporal (Temporal reasoning):
+    Total: 4, Correct: 2, Accuracy: 50.00%
+    Latency: search=932ms, answer=3812ms, total=106406ms (median)
+    Retrieval: Hit@10=100%, P=13%, R=100%, MRR=0.88
+============================================================
+
+[32m✓[0m Run complete!

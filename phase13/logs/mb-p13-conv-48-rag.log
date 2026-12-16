@@ -1,0 +1,140 @@
+[0m[2026-12-16T16:52:39.043Z] [36mINFO[0m Starting MemoryBench run: rag + locomo
+[0m[2026-12-16T16:52:39.043Z] [36mINFO[0m Run ID: mb-p13-conv-48-rag
+[0m[2026-12-16T16:52:39.043Z] [36mINFO[0m Judge: deepseek-v4.1-flash, Answering Model: deepseek-v4.1-flash-1214-uncensored
+[0m[2026-12-16T16:52:39.044Z] [36mINFO[0m Force: false, Phases: ingest, indexing, search, answer, evaluate, report
+[0m[2026-12-16T16:52:39.044Z] [36mINFO[0m Sampling config received: {"mode":"limit","limit":20}
+[0m[2026-12-16T16:52:39.044Z] [36mINFO[0m Limit: 20 questions
+[0m[2026-12-16T16:52:39.044Z] [36mINFO[0m Created checkpoint (initializing)
+[0m[2026-12-16T16:52:39.046Z] [36mINFO[0m Loaded 1 conversations from LoCoMo
+[0m[2026-12-16T16:52:39.048Z] [36mINFO[0m Processed 20 questions
+[0m[2026-12-16T16:52:39.050Z] [36mINFO[0m New run path: isNewRun=true, sampling={"mode":"limit","limit":20}, limit=undefined
+[0m[2026-12-16T16:52:39.050Z] [36mINFO[0m Using sampling mode: limit
+[0m[2026-12-16T16:52:39.050Z] [36mINFO[0m Sampling selected 20 questions from 20 total
+[0m[2026-12-16T16:52:39.050Z] [36mINFO[0m Initialized RAG memory provider (OpenClaw/QMD-style with LLM extraction + hybrid search)
+[0m[2026-12-16T16:52:39.051Z] [36mINFO[0m Ingesting 1 containers for 20 questions (concurrency: 10)...
+[0m[2026-12-16T16:52:39.051Z] [36mINFO[0m [ingest] Processing 1 items with concurrency 10
+[36m[████████████████████][0m 100% Ingested conv-48-mb-p13-conv-48-rag (189695ms)
+[32m✓[0m Ingest phase complete
+[0m[2026-12-16T16:55:48.775Z] [36mINFO[0m Awaiting indexing for 1 containers (20 questions), 31 episodes (concurrency: 50)...
+[36m[░░░░░░░░░░░░░░░░░░░░][0m 0% Indexing: 0/31 episodes[0m[2026-12-16T16:55:48.775Z] [36mINFO[0m [indexing] Processing 1 items with concurrency 50
+[36m[████████████████████][0m 100% Indexing: 31/31 episodes[36m[████████████████████][0m 100% Indexing: 31/31 episodes
+[32m✓[0m Indexing phase complete
+[0m[2026-12-16T16:55:48.782Z] [36mINFO[0m Searching 20 questions (concurrency: 20)...
+[0m[2026-12-16T16:55:48.782Z] [36mINFO[0m [search] Processing 20 items with concurrency 20
+[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Searched conv-48-q1 (1430ms)[36m[█████░░░░░░░░░░░░░░░][0m 25% Searched conv-48-q4 (1549ms)[36m[███░░░░░░░░░░░░░░░░░][0m 15% Searched conv-48-q2 (1597ms)[36m[██████░░░░░░░░░░░░░░][0m 30% Searched conv-48-q5 (1646ms)[36m[███████████░░░░░░░░░][0m 55% Searched conv-48-q10 (1649ms)[36m[████████░░░░░░░░░░░░][0m 40% Searched conv-48-q7 (1741ms)[36m[█████████░░░░░░░░░░░][0m 45% Searched conv-48-q8 (1785ms)[36m[████████████░░░░░░░░][0m 60% Searched conv-48-q11 (1788ms)[36m[█████████████░░░░░░░][0m 65% Searched conv-48-q12 (1816ms)[36m[████████████████░░░░][0m 80% Searched conv-48-q15 (1821ms)[36m[█████████████████░░░][0m 85% Searched conv-48-q16 (1848ms)[36m[██████████████████░░][0m 90% Searched conv-48-q17 (1919ms)[36m[████░░░░░░░░░░░░░░░░][0m 20% Searched conv-48-q3 (1994ms)[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Searched conv-48-q0 (2137ms)[36m[██████████████░░░░░░][0m 70% Searched conv-48-q13 (2255ms)[36m[███████████████░░░░░][0m 75% Searched conv-48-q14 (2354ms)[36m[██████████░░░░░░░░░░][0m 50% Searched conv-48-q9 (2451ms)[36m[███████████████████░][0m 95% Searched conv-48-q18 (2479ms)[36m[████████████████████][0m 100% Searched conv-48-q19 (2505ms)
+[36m[███████░░░░░░░░░░░░░][0m 35% Searched conv-48-q6 (2551ms)[32m✓[0m Search phase complete
+[0m[2026-12-16T16:55:51.345Z] [36mINFO[0m Generating answers for 20 questions using deepseek-v4.1-flash-1214-uncensored (concurrency: 20)...
+[0m[2026-12-16T16:55:51.345Z] [36mINFO[0m [answer] Processing 20 items with concurrency 20
+AI SDK Warning System: To turn off warning logging, set the AI_SDK_LOG_WARNINGS global to false.
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█████░░░░░░░░░░░░░░░][0m 25% Answered conv-48-q4 (4295ms, 9742 tokens: 465 base + 9277 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█████████████░░░░░░░][0m 65% Answered conv-48-q12 (4535ms, 9755 tokens: 464 base + 9291 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█████████████████░░░][0m 85% Answered conv-48-q16 (4528ms, 9848 tokens: 464 base + 9384 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████████░░░░░░░░][0m 60% Answered conv-48-q11 (5004ms, 9833 tokens: 457 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████░░░░░░░░░░░░░░][0m 30% Answered conv-48-q5 (5148ms, 9744 tokens: 467 base + 9277 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███████████░░░░░░░░░][0m 55% Answered conv-48-q10 (5166ms, 9837 tokens: 461 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████████████░░░░][0m 80% Answered conv-48-q15 (5520ms, 9845 tokens: 461 base + 9384 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████████████████][0m 100% Answered conv-48-q19 (5477ms, 9741 tokens: 464 base + 9277 context)
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Answered conv-48-q0 (6151ms, 9790 tokens: 472 base + 9318 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████░░░░░░░░░░░░░░░░][0m 20% Answered conv-48-q3 (6191ms, 9740 tokens: 463 base + 9277 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████████░░░░░░░░░░][0m 50% Answered conv-48-q9 (7120ms, 9837 tokens: 461 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███████████████░░░░░][0m 75% Answered conv-48-q14 (7254ms, 9837 tokens: 461 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███████░░░░░░░░░░░░░][0m 35% Answered conv-48-q6 (7974ms, 9843 tokens: 467 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████░░░░░░░░░░░░][0m 40% Answered conv-48-q7 (8134ms, 9852 tokens: 468 base + 9384 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████████████░░░░░░][0m 70% Answered conv-48-q13 (8559ms, 9835 tokens: 459 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████████████████░░][0m 90% Answered conv-48-q17 (11166ms, 9849 tokens: 465 base + 9384 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███████████████████░][0m 95% Answered conv-48-q18 (11445ms, 9850 tokens: 466 base + 9384 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Answered conv-48-q1 (12448ms, 9840 tokens: 464 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███░░░░░░░░░░░░░░░░░][0m 15% Answered conv-48-q2 (13765ms, 9837 tokens: 461 base + 9376 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█████████░░░░░░░░░░░][0m 45% Answered conv-48-q8 (40905ms, 9842 tokens: 466 base + 9376 context)[32m✓[0m Answer phase complete
+[0m[2026-12-16T16:56:32.616Z] [36mINFO[0m Initialized OpenAI judge with model: deepseek-v4.1-flash (deepseek-v4.1-flash)
+[0m[2026-12-16T16:56:32.616Z] [36mINFO[0m Evaluating 20 questions with openai (concurrency: 20)...
+[0m[2026-12-16T16:56:32.616Z] [36mINFO[0m [evaluate] Processing 20 items with concurrency 20
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████████░░░░░░░░░░][0m 50% Evaluated conv-48-q9: correct | Hit@10=1, MRR=1.00 (3131ms)[36m[███████████░░░░░░░░░][0m 55% Evaluated conv-48-q10: correct | Hit@10=1, MRR=1.00 (3167ms)[36m[█████░░░░░░░░░░░░░░░][0m 25% Evaluated conv-48-q4: correct | Hit@10=1, MRR=1.00 (3192ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████░░░░░░░░░░░░░░░░][0m 20% Evaluated conv-48-q3: correct | Hit@10=1, MRR=1.00 (3202ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████░░░░░░░░░░░░][0m 40% Evaluated conv-48-q7: correct | Hit@10=1, MRR=1.00 (3377ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████░░░░░░░░░░░░░░][0m 30% Evaluated conv-48-q5: correct | Hit@10=1, MRR=1.00 (3536ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Evaluated conv-48-q0: correct | Hit@10=1, MRR=1.00 (3715ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[████████████░░░░░░░░][0m 60% Evaluated conv-48-q11: correct | Hit@10=1, MRR=1.00 (4446ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[██████████████████░░][0m 90% Evaluated conv-48-q17: correct | Hit@10=1, MRR=1.00 (4598ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
+[36m[███░░░░░░░░░░░░░░░░░][0m 15% Evaluated conv-48-q2: correct | Hit@10=1, MRR=1.00 (4868ms)[36m[████████████████████][0m 100% Evaluated conv-48-q19: incorrect | Hit@10=1, MRR=1.00 (5034ms)
+[36m[█████████████░░░░░░░][0m 65% Evaluated conv-48-q12: incorrect | Hit@10=1, MRR=0.33 (5820ms)[36m[███████████████████░][0m 95% Evaluated conv-48-q18: incorrect | Hit@10=0, MRR=0.00 (5916ms)[36m[███████░░░░░░░░░░░░░][0m 35% Evaluated conv-48-q6: correct | Hit@10=1, MRR=1.00 (6321ms)[36m[███████████████░░░░░][0m 75% Evaluated conv-48-q14: incorrect | Hit@10=1, MRR=0.50 (6820ms)[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Evaluated conv-48-q1: correct | Hit@10=1, MRR=1.00 (7762ms)[36m[█████████████████░░░][0m 85% Evaluated conv-48-q16: correct | Hit@10=1, MRR=0.50 (8765ms)[36m[████████████████░░░░][0m 80% Evaluated conv-48-q15: correct | Hit@10=1, MRR=1.00 (8878ms)[36m[██████████████░░░░░░][0m 70% Evaluated conv-48-q13: correct | Hit@10=1, MRR=0.50 (21819ms)[36m[█████████░░░░░░░░░░░][0m 45% Evaluated conv-48-q8: correct | Hit@10=1, MRR=1.00 (27402ms)[32m✓[0m Evaluate phase complete
+[32m✓[0m Report saved to data/runs/mb-p13-conv-48-rag/report.json
+
+============================================================
+MEMORYBENCH RESULTS
+============================================================
+Provider: rag
+Benchmark: locomo
+Run ID: mb-p13-conv-48-rag
+Data Source: mb-p13-conv-48-rag
+Judge: deepseek-v4.1-flash
+Answering Model: deepseek-v4.1-flash-1214-uncensored
+------------------------------------------------------------
+
+SUMMARY:
+  Total Questions: 20
+  Correct: 16
+  Accuracy: 80.00%
+  Accuracy without adversarial: 80.00% (16/20, comparable to published numbers)
+
+  Quality:  80%
+  Latency:  1966ms (avg)
+  Tokens:   9,351 (avg context sent to answering model)
+
+  MemScore: 80% / 1966ms / 9351tok
+------------------------------------------------------------
+
+LATENCY (ms):
+                    min     max    mean  median     p95     p99
+  Ingest:        189695  189695  189695  189695  189695  189695
+  Indexing:           0       0       0       0       0       0
+  Search:          1430    2551    1966    1848    2551    2551
+  Answer:          4295   40905    9039    7120   40905   40905
+  Evaluate:        3131   27402    7088    5034   27402   27402
+  Total:         198731  259787  207788  204836  259787  259787
+------------------------------------------------------------
+
+RETRIEVAL QUALITY (K=10):
+  Hit@K:      95.0%
+  Precision:  23.0%
+  Recall:     95.0%
+  F1:         33.1%
+  MRR:        0.842
+  NDCG:       0.869
+------------------------------------------------------------
+
+BY QUESTION TYPE:
+  temporal (Temporal reasoning):
+    Total: 9, Correct: 8, Accuracy: 88.89%
+    Latency: search=1816ms, answer=6191ms, total=201866ms (median)
+    Retrieval: Hit@10=100%, P=10%, R=100%, MRR=0.93
+  multi-hop (Multi-hop: answer spread across sessions):
+    Total: 6, Correct: 4, Accuracy: 66.67%
+    Latency: search=2354ms, answer=8559ms, total=211335ms (median)
+    Retrieval: Hit@10=100%, P=38%, R=100%, MRR=0.83
+  open-domain (Open-domain: needs commonsense/world knowledge):
+    Total: 3, Correct: 2, Accuracy: 66.67%
+    Latency: search=1788ms, answer=5148ms, total=200933ms (median)
+    Retrieval: Hit@10=67%, P=13%, R=67%, MRR=0.67
+  single-hop (Single-hop fact recall):
+    Total: 2, Correct: 2, Accuracy: 100.00%
+    Latency: search=1848ms, answer=5520ms, total=205914ms (median)
+    Retrieval: Hit@10=100%, P=50%, R=100%, MRR=0.75
+============================================================
+
+[32m✓[0m Run complete!
