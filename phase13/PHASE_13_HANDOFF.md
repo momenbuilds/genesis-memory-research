@@ -74,10 +74,25 @@ benchmark/embedding calls through the accounting proxy). Track separately;
 OpenCode model pricing is configured separately and must not be added to the
 $19.6995 experimental cap.
 
+## Final status (this resume)
+
+- RAG complete: 81/120 (67.5%), 8,727 tokens, 2,316 ms; v7 vs RAG 17–12,
+  p=0.458.  Frozen v7 86/120, hybrid 80/120.
+- Dev conv-41: v7 44/60, v8 prompt 45/60, v9 coverage 46/60 (p=0.687, 2.5x
+  context), Supermemory 44/60 (p=1.0).  Coverage negative result recorded;
+  no frozen confirmation run.
+- Local embeddings: 5.1/11.2 ms query, all-gold@30 39/41 of 60; not adopted.
+- Ledger after all Phase-13 runs: **6.9933** (reconciled 7.1231).  Guard 19.44.
+- Tests: 37 unittest checks pass.  Manuscript compiled:
+  `phase13/paper/main.pdf`; coverage note `phase13/COVERAGE_MATH.pdf`.
+- Public repository: https://github.com/momenbuilds/genesis-memory-research
+  (branch `main` = `deepseek-phase13`).
+- OpenCode 1.18.35 configured: 128k context, 32k output, auto-compaction;
+  restart required.  Agent cost is tracked separately (`AGENT_COST.md`).
+
 ## Next actions
 
-1. RAG complete; analyze paired v7 vs RAG across six conversations.
-2. Run dev arms on conv-41 (v7 reference, genesis8, genesis9), then decide
-   whether coverage retrieval beats v7 at comparable tokens.
-3. Local embedding validation on conv-41 (offline, free) with the ONNX venv.
-4. Update manuscript, PROJECT_STATE, commit, then one frozen confirmation run.
+1. None required for current claims.  Optional: more dev conversations to
+   resolve the coverage/targeted-list hypothesis; local-encoder reader
+   comparison; hosted Supermemory API.
+2. Never tune on the frozen six; keep the ledger guard.
