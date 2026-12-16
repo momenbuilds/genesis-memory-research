@@ -21,7 +21,7 @@ By type:
 | single-hop | 15/15 | 15/15 | 15/15 | 13/15 |
 | adversarial | 2/7 | 1/7 | 1/7 | 4/7 |
 
-Paired discordance: v7 vs v8 2 wins / 1 loss (54 ties); v7 vs v9 2 wins /
+Paired discordance: v7 vs v8 1 win / 2 losses (57 ties, p=1.0); v7 vs v9 2 wins /
 4 losses (54 ties; sign p=0.6875).  The +1 and +2 net gains are not
 statistically distinguishable from zero.  v9's gain costs 2.5x context and
 ~13% more spend; its temporal gains coincide with the v8 prompt, not with

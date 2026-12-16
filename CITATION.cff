@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research log, cite it as below."
+title: "Project Genesis: Audited Long-Conversation Memory Research"
+authors:
+  - family-names: "Adel"
+    given-names: "Momen"
+    alias: "momenbuilds"
+    email: "momenadelbusiness@gmail.com"
+type: software
+license-url: "https://github.com/momenbuilds/genesis-memory-research/blob/main/LICENSE"
+repository-code: "https://github.com/momenbuilds/genesis-memory-research"
+url: "https://github.com/momenbuilds/genesis-memory-research"
+abstract: >-
+  Audited evaluation of long-conversation memory systems, including a frozen
+  LoCoMo partition, matched RAG and Supermemory baselines, a coverage-failure
+  analysis, negative results, and a draft manuscript.
+version: "0.14.0"
+date-released: "2026-12-16"

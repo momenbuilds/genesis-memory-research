@@ -1,0 +1,37 @@
+{
+ "v7": {
+  "n": 48,
+  "item_coverage": 0.449,
+  "full_evidence": 0.479,
+  "mean_chars": 3138.0,
+  "mean_ms": 0.01
+ },
+ "k60": {
+  "n": 48,
+  "item_coverage": 0.519,
+  "full_evidence": 0.625,
+  "mean_chars": 9237.0,
+  "mean_ms": 0.01
+ },
+ "rrf": {
+  "n": 48,
+  "item_coverage": 0.423,
+  "full_evidence": 0.458,
+  "mean_chars": 3130.0,
+  "mean_ms": 0.0
+ },
+ "mmr": {
+  "n": 48,
+  "item_coverage": 0.448,
+  "full_evidence": 0.458,
+  "mean_chars": 3125.0,
+  "mean_ms": 0.0
+ },
+ "v10": {
+  "n": 48,
+  "item_coverage": 0.448,
+  "full_evidence": 0.458,
+  "mean_chars": 4521.0,
+  "mean_ms": 22.09
+ }
+}

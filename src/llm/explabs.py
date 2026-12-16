@@ -28,6 +28,7 @@ PRICES = {
     "deepseek-v4.1-flash-1214-uncensored": (0.225, 0.90),
     "deepseek-v4.1-flash-1214-uncensored:free": (0.0, 0.0),
     "deepseek-v4-flash": (0.19, 0.51),
+    "claude-haiku-5.5": (0.105, 0.50),
 }
 EMBED_PRICES = {  # USD per 1M input tokens
     "text-embedding-3-small": 0.02,

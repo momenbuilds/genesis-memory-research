@@ -1,0 +1,222 @@
+{
+ "frozen": true,
+ "purpose": "Phase-14 development only; LoCoMo conversations are exposed, disclosed in EXPOSURE_LOG.md",
+ "source": "phase13/data/locomo10.original.json",
+ "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+ "conversations": [
+  "conv-26",
+  "conv-30",
+  "conv-41",
+  "conv-42"
+ ],
+ "questions": [
+  {
+   "conv": "conv-26",
+   "index": 15
+  },
+  {
+   "conv": "conv-26",
+   "index": 23
+  },
+  {
+   "conv": "conv-26",
+   "index": 32
+  },
+  {
+   "conv": "conv-26",
+   "index": 34
+  },
+  {
+   "conv": "conv-26",
+   "index": 38
+  },
+  {
+   "conv": "conv-26",
+   "index": 40
+  },
+  {
+   "conv": "conv-26",
+   "index": 52
+  },
+  {
+   "conv": "conv-26",
+   "index": 70
+  },
+  {
+   "conv": "conv-26",
+   "index": 75
+  },
+  {
+   "conv": "conv-26",
+   "index": 78
+  },
+  {
+   "conv": "conv-26",
+   "index": 100
+  },
+  {
+   "conv": "conv-26",
+   "index": 102
+  },
+  {
+   "conv": "conv-30",
+   "index": 24
+  },
+  {
+   "conv": "conv-41",
+   "index": 7
+  },
+  {
+   "conv": "conv-41",
+   "index": 11
+  },
+  {
+   "conv": "conv-41",
+   "index": 15
+  },
+  {
+   "conv": "conv-41",
+   "index": 23
+  },
+  {
+   "conv": "conv-41",
+   "index": 25
+  },
+  {
+   "conv": "conv-41",
+   "index": 28
+  },
+  {
+   "conv": "conv-41",
+   "index": 29
+  },
+  {
+   "conv": "conv-41",
+   "index": 32
+  },
+  {
+   "conv": "conv-41",
+   "index": 35
+  },
+  {
+   "conv": "conv-41",
+   "index": 36
+  },
+  {
+   "conv": "conv-41",
+   "index": 37
+  },
+  {
+   "conv": "conv-41",
+   "index": 44
+  },
+  {
+   "conv": "conv-42",
+   "index": 4
+  },
+  {
+   "conv": "conv-42",
+   "index": 5
+  },
+  {
+   "conv": "conv-42",
+   "index": 19
+  },
+  {
+   "conv": "conv-42",
+   "index": 27
+  },
+  {
+   "conv": "conv-42",
+   "index": 42
+  },
+  {
+   "conv": "conv-42",
+   "index": 46
+  },
+  {
+   "conv": "conv-42",
+   "index": 47
+  },
+  {
+   "conv": "conv-42",
+   "index": 49
+  },
+  {
+   "conv": "conv-42",
+   "index": 52
+  },
+  {
+   "conv": "conv-42",
+   "index": 53
+  },
+  {
+   "conv": "conv-42",
+   "index": 58
+  },
+  {
+   "conv": "conv-42",
+   "index": 61
+  },
+  {
+   "conv": "conv-26",
+   "index": 0
+  },
+  {
+   "conv": "conv-30",
+   "index": 0
+  },
+  {
+   "conv": "conv-41",
+   "index": 0
+  },
+  {
+   "conv": "conv-42",
+   "index": 2
+  },
+  {
+   "conv": "conv-26",
+   "index": 1
+  },
+  {
+   "conv": "conv-30",
+   "index": 1
+  },
+  {
+   "conv": "conv-41",
+   "index": 1
+  },
+  {
+   "conv": "conv-42",
+   "index": 3
+  },
+  {
+   "conv": "conv-26",
+   "index": 82
+  },
+  {
+   "conv": "conv-30",
+   "index": 2
+  },
+  {
+   "conv": "conv-41",
+   "index": 65
+  }
+ ],
+ "n": 48,
+ "strata": {
+  "list_count": 37,
+  "temporal": 8,
+  "single_hop": 3
+ },
+ "systems": [
+  "genesis7",
+  "genesis10",
+  "genesis_c",
+  "rag"
+ ],
+ "reader": "deepseek-v4.1-flash-1214-uncensored",
+ "judge": "deepseek-v4.1-flash",
+ "searchLimit": 30,
+ "sample_sha256": "310ec770d799fd53626a7dc4d75d677c9f6f07dc9e368f0337db8403dcf7cd45"
+}

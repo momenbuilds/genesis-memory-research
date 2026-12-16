@@ -11,15 +11,22 @@
 
 \section{Why top-$k$ ranking is the wrong objective for list questions}
 
-Let a question $q$ have a finite set of \emph{evidence atoms} $E(q)$: the
-distinct turns (or facts) that a correct answer must consult.  A retriever
-returns a set $S$ of turns under a budget $B$ (characters or tokens).  For a
-list question, all atoms are required; for a single-fact question, one atom
-suffices.
+Let a question $q$ have a finite set of \emph{evidence items} $E(q)$: the
+distinct facts or answer items that a correct answer must contain.  Each item
+$a$ is supported by one or more source turns $\operatorname{supp}(a)$, because
+the same fact can be restated across sessions.  A retriever returns a set $S$
+of turns under a budget $B$ (characters or tokens).  For a list question all
+items are required; for a single-fact question one item suffices.  Selecting a
+turn is not the same as covering an item, and covering a turn is only a proxy
+for covering the fact it supports.
 
-\begin{definition}[Coverage]
-$C(S)=\sum_{a\in E(q)} w_a\,\mathbf 1[a\in S]$, with $w_a\ge 0$; the
-\emph{full-coverage event} is $E(q)\subseteq S$.
+\begin{definition}[Turn-proxy coverage]
+For weights $w_a\ge0$, define
+$\widehat C(S)=\sum_{a\in E(q)} w_a\,\mathbf 1[\operatorname{supp}(a)\cap S\ne\varnothing]$.
+The \emph{full item-coverage event} is $\widehat C(S)=\sum_a w_a$.
+At deployment $E(q)$ and $\operatorname{supp}(a)$ are unknown; any computable
+objective replaces them by an estimate $\widehat E(q)$, and a guarantee for the
+estimate is not a guarantee for true answer completeness.
 \end{definition}
 
 Ranking by query--turn similarity maximises the expected similarity of the
@@ -28,34 +35,38 @@ evidence atom occupies a distinct top rank, which fails whenever one answer
 item is spread over several sessions or shares few surface terms with the
 question.
 
-\begin{proposition}[Greedy coverage guarantee]
-$C$ is monotone and submodular.  Under a cardinality or knapsack budget, the
-greedy selection that repeatedly adds the turn with the largest marginal
-coverage satisfies
+\begin{proposition}[Cardinality-only greedy guarantee]
+$\widehat C$ is monotone and submodular.  If every selected turn has unit cost
+and the budget is a cardinality $k$, the greedy selection that repeatedly adds
+the turn with the largest marginal coverage satisfies
 \[
-C(S_{\text{greedy}})\ \ge\ \Bigl(1-\frac1e\Bigr)\,C(S^\star),
+\widehat C(S_{\text{greedy}})\ \ge\ \Bigl(1-\frac1e\Bigr)\,\widehat C(S^\star).
 \]
-and no polynomial-time algorithm can do better in general unless
-$\mathrm P=\mathrm{NP}$.
+This is the classical Nemhauser--Wolsey--Fisher result.  The guarantee does
+\emph{not} carry over unchanged to arbitrary knapsack costs: with unequal turn
+costs the problem is NP-hard, cost-effectiveness greedy has only a weaker
+guarantee (or none), and our character budget is a knapsack, not a cardinality
+constraint.  We therefore use coverage greedy as a heuristic, not as a
+certified optimum.
 \end{proposition}
 \begin{proof}[Sketch]
 Monotonicity and diminishing returns are immediate from the indicator
-definition.  The $(1-1/e)$ bound is the classical Nemhauser--Wolsey--Fisher
-result; the inapproximability is the standard max-coverage reduction.
+definition; the unit-cost bound is Nemhauser--Wolsey--Fisher.  For arbitrary
+costs, reducing from max coverage gives NP-hardness, and the unit-cost proof
+does not apply because marginal gain per unit cost need not diminish.
 \end{proof}
 
-\begin{proposition}[Full-coverage decay]
-If, under an i.i.d.\ top-$k$ retriever, each atom is covered independently
-with probability $p$, then
-\[
-\Pr[E(q)\subseteq S]=p^{|E(q)|},
-\qquad
-\mathbb E[\text{draws to cover }E(q)]=|E(q)|\,H_{|E(q)|}.
-\]
-Thus for a list of $m=5$ atoms and per-atom recall $p=0.8$, full coverage is
-only $0.33$; the coupon-collector term shows that enumerating all items needs
-roughly $m\log m$ independent draws, not $m$.
+\begin{proposition}[Illustrative decay under strong assumptions]
+\emph{Assume} a top-$k$ retriever covers each item independently with the same
+probability $p$, and that draws are uniform and independent.  Then
+$\Pr[\widehat C(S)=\sum_a w_a]=p^{|E(q)|}$ and the expected number of
+independent draws to cover all items is $|E(q)|H_{|E(q)|}$ (coupon collector).
+For $m=5$ and $p=0.8$ this gives $0.33$.
 \end{proposition}
+\noindent These are assumptions, not properties of dense retrieval.  Real
+retrieval is dependent across turns, heterogeneous across items, and
+non-uniform; the calculation only illustrates why full coverage can decay
+quickly with list length.
 
 \paragraph{Consequence.}
 A retriever evaluated by hit@$k$ (at least one evidence turn) can look strong
@@ -73,11 +84,12 @@ S \;=\; \underbrace{\operatorname{top}\text{-}k}_{\text{relevance}}\;\cup\;
 \underbrace{\bigcup_{r\in \operatorname{top}\text{-}k}\ \text{window}_{\pm2}(r)}_{\text{local context}}\;\cup\;
 \underbrace{\operatorname{BM25}(T(q))}_{\text{lexical sweep}},
 \]
-deduplicated and truncated by marginal coverage under $B$.  The first term
-preserves precision, the second recovers adjacent turns that carry the rest of
-an enumeration, and the third recovers atoms that share an entity but not the
-question's wording.  Greedy truncation inherits the
-$(1-1/e)$ guarantee above.
+deduplicated and truncated by estimated marginal coverage under $B$.  The
+first term preserves precision, the second recovers adjacent turns that may
+carry the rest of an enumeration, and the third recovers turns that share an
+entity but not the question's wording.  Because $E(q)$ is unknown and the
+budget is a knapsack, this is a heuristic: it inherits no $(1-1/e)$ guarantee,
+and its estimated coverage is not true answer completeness.
 
 \paragraph{Testable prediction.}
 On the development conversation (conv-41, disjoint from the frozen six), a

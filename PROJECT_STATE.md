@@ -1,18 +1,26 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 13 resume)
+# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 14)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
 
 ## Current milestone
 
-**Phase 13 in progress on branch `deepseek-phase13` (from Phase 12).**
-Frozen six-conversation evaluation complete: v7 86/120 (71.7%), compact
-hybrid 80/120 (66.7%); RAG batch in progress.  Read
+**Phase 14 complete for its precommitted stage.** Query-conditioned v10 failed
+the offline coverage gate (0.448 vs 0.449 at 1.45x context); v7 retained; no
+paid v10 or independent-set run. Local BGE-base reader accuracy 35/60 vs 44/60
+remote; stronger reader 16/20 vs 15/20. Phase-14 spend 0.1859 (ledger 7.1792;
+reconciled 7.3090). Read `PHASE_14_HANDOFF.md`.
+
+## Prior milestone
+
+**Phase 13 complete on branch `deepseek-phase13` (from Phase 12).**
+Frozen six: v7 86/120 (71.7%), hybrid 80/120 (66.7%), RAG 81/120 (67.5%).
+Read
 `phase13/PHASE_13_HANDOFF.md` and `phase13/PHASE13_FAILURE_ANALYSIS.md` first.
 
 ### Phase 13 so far
-- Verified accounting: ledger 5.5966 at resume (+0.1298 historical = 5.7264);
-  guard 19.44; absolute cap 19.6995. RAG conv-44/47 deltas logged.
+- Verified accounting at resume: ledger 5.5966; final Phase-13 ledger 6.9933
+  (+0.1298 = 7.1231). Guard 19.44; absolute cap 19.6995.
 - Failure audit (no paid calls): dominant mechanism is incomplete evidence
   coverage on list/count questions (12/34 errors; all had strict-subset gold
   items in context), then temporal granularity (9), entity/commonsense (8),
@@ -34,7 +42,7 @@ final consolidation) complete.** Branch `deepseek-phase12` from Phase 11.
 - Fixed `decide_transitions`/`backward_transitions` initial-state bug: the
   exhaustion test is `b^T p_0`, not `sum(b)`. Reproduced counterexample
   (`log=[(1,1)]`, `votes=(0,1)`, `T=I`, `p0=[2,1]`) now returns 0; exhaustive,
-  randomized and empty-history tests added. **35 tests pass** (31 + initial-state
+  randomized and empty-history tests added. **43 offline tests pass** (Phase-14 suite added; 31 + initial-state
   tests).
 - Coding theorem corrected: entropy bound needs fixed-length/uniquely decodable
   codes; one-shot non-prefix distinct codewords can beat `log2|X|` (1,2,2,3,3

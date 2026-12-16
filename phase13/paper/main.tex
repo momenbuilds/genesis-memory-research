@@ -9,7 +9,7 @@
 \title{Project Genesis: Audited Long-Conversation Memory\\
 \large Coverage Failures, Matched Baselines, and Negative Results}
 \author{Genesis research log}
-\date{Phase 13 draft}
+\date{Phase 14 draft}
 
 \begin{document}
 \maketitle
@@ -26,9 +26,12 @@ shows that the largest single failure mechanism is incomplete evidence
 coverage on list and counting questions: in all 12 such errors the retrieved
 context contained only a strict subset of the gold items, while the reader
 remained faithful to what it saw.  We formalise this as a budgeted maximum
-coverage problem, derive a greedy guarantee, and test a coverage-oriented
-retriever on a disjoint development conversation.  We also report the
-negative results that constrain the design space.
+coverage problem, state the conditions under which a greedy guarantee holds,
+and test a coverage-oriented retriever on a disjoint development conversation.  We also report the
+negative results that constrain the design space, including a Phase-14
+query-conditioned compiler that failed its precommitted coverage gate, a
+local-encoder accuracy regression, and a stronger-reader diagnostic that did
+not recover the remaining errors.
 \end{abstract}
 
 \section{Introduction}
@@ -45,8 +48,9 @@ Our contributions are:
       including matched hybrid and RAG baselines;
 \item an error decomposition showing coverage, not context volume, is the
       dominant retrievable failure;
-\item a coverage-oriented selection rule with a submodular guarantee and an
-      offline validation on a disjoint development conversation;
+\item a coverage-oriented selection rule, its restricted cardinality
+      guarantee, and an offline plus reader-level validation on a disjoint
+      development conversation;
 \item a set of negative results (formatting, extra context, adaptive gating,
       local embeddings without reader validation) that we do not hide.
 \end{enumerate}
@@ -114,14 +118,17 @@ supports an inference but not a literal string (a plausible but wrong game
 title; a refusal to name a brand that the context describes).
 
 \section{Coverage-oriented retrieval}
-Let $E(q)$ be the evidence atoms a question needs and $S$ the selected turns.
-Coverage $C(S)=\sum_{a\in E(q)} w_a \mathbf 1[a\in S]$ is monotone and
-submodular, so greedy selection under a budget satisfies
-$C(S_{\text{greedy}})\ge(1-1/e)C(S^\star)$, and the problem is NP-hard in
-general.  Ranking by query similarity optimises a different objective.  If
-atoms are covered independently with probability $p$, full coverage of $m$
-items is $p^m$; the expected number of independent draws is $mH_m$.  A list
-of five items at $p=0.8$ is fully covered only one time in three.
+Let $E(q)$ be the evidence items a question needs, each supported by one or
+more source turns, and let $S$ be the selected turns.  Turn-proxy coverage is
+monotone and submodular, so under a \emph{cardinality} budget greedy is
+$(1-1/e)$-approximate.  Our character budget is a knapsack: that guarantee
+does not carry over to arbitrary costs, and we use coverage greedy only as a
+heuristic.  Crucially, $E(q)$ and its support sets are unknown at deployment;
+any guarantee is over an estimated objective, not over true completeness.
+Ranking by query similarity optimises a different objective.  If items were
+covered independently with equal probability $p$, full coverage of $m$ items
+would be $p^m$ with coupon-collector expectation $mH_m$; this is an
+illustrative assumption, not a property of dense retrieval.
 
 We therefore select
 \[
@@ -136,12 +143,46 @@ encoder raises full-gold coverage at 30 turns from 37/60 (dense) and 37/60
 baseline's context volume.
 
 Reader-level validation is negative.  With 60 precommitted conv-41 questions,
-v7 scores 44/60, the rewritten prompt 45/60, and coverage retrieval 46/60
-(paired v7 vs coverage: 2 wins, 4 losses, 54 ties, $p=0.687$), while context
-grows from 1,635 to 4,077 tokens.  The two-question net gain is not
+v7 scores 44/60, the rewritten prompt 45/60, and coverage retrieval 46/60.
+The v7 vs v8 pair is 1 win, 2 losses and 57 ties ($p=1.0$); v7 vs coverage is
+2 wins, 4 losses and 54 ties ($p=0.6875$).  Context grows from 1,635 to 4,077
+tokens for the coverage arm.  The two-question net gain is not
 distinguishable from noise and does not justify a frozen confirmation run.
 We therefore keep v7 and record coverage retrieval as promising offline but
 unvalidated at the reader.
+
+\section{Phase 14: query-conditioned compiler and negative result}
+We tested whether routing a question to a specialised acquisition operation is
+better than fixed top-$k$: point lookup (dense top-20), enumeration
+(entity/predicate candidate union plus novelty-greedy selection under a
+character cap), temporal (dated neighbours), and composition (subquery
+decomposition with reciprocal-rank fusion).  The development set contains 48
+questions across four LoCoMo conversations deliberately enriched for
+list/count questions (37); all LoCoMo conversations are exposed, so this is
+development, never confirmation.
+
+Offline, with the same local encoder, gold-item coverage was 0.449 for v7,
+0.448 for the router, 0.423 for RRF, 0.448 for MMR, and 0.519 for fixed
+top-60 at 2.9 times the context.  The precommitted gate required a ten-point
+coverage gain at no more than 1.5 times context; it failed.  No paid v10 run
+was advanced and the sealed independent LongMemEval subset was not opened.
+
+Diagnostics on 20 precommitted conv-41 questions gave 15/20 for the current
+reader and 16/20 for a stronger, cheaper reader on actual v7 context; both
+scored 14/20 on a minimal oracle of annotated evidence turns.  The oracle is
+not a full session and this does not prove reader saturation, but a stronger
+reader is not the main lever at this sample size.  A matched local BGE-base
+retriever scored 35/60 against 44/60 for remote embeddings with the same
+reader, judge and format, so local-first retrieval trades substantial accuracy
+for query latency; it is not adopted.
+
+\section{Data exposure}
+The frozen six were used for diagnosis after execution and are no longer an
+untouched confirmation set.  All ten LoCoMo conversations are exposed.  The
+Phase-14 development set is therefore explicitly developmental.  A 60-question
+LongMemEval-S subset was sealed before any Phase-14 run; 240 eligible
+LongMemEval-S indices remain for future candidates.  Full log:
+\texttt{phase14/EXPOSURE\_LOG.md}.
 
 \section{Related and negative results}
 Compact date/speaker formatting, turn-level retrieval and hybrid fusion are

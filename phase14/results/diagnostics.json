@@ -1,0 +1,884 @@
+{
+ "reader_conditions": [
+  {
+   "model": "deepseek-v4.1-flash-1214-uncensored",
+   "condition": "actual",
+   "correct": 15,
+   "n": 20,
+   "rows": [
+    {
+     "qid": "conv-41-q0",
+     "correct": true,
+     "answer": "Her mom.",
+     "ctx_chars": 4401
+    },
+    {
+     "qid": "conv-41-q1",
+     "correct": true,
+     "answer": "Kickboxing and taekwondo.",
+     "ctx_chars": 4509
+    },
+    {
+     "qid": "conv-41-q2",
+     "correct": true,
+     "answer": "Late December 2022.",
+     "ctx_chars": 5802
+    },
+    {
+     "qid": "conv-41-q3",
+     "correct": false,
+     "answer": "At the homeless shelter.",
+     "ctx_chars": 4953
+    },
+    {
+     "qid": "conv-41-q4",
+     "correct": false,
+     "answer": "Financially strained after job loss",
+     "ctx_chars": 4959
+    },
+    {
+     "qid": "conv-41-q5",
+     "correct": true,
+     "answer": "Maria\u2019s aunt (her auntie).",
+     "ctx_chars": 6115
+    },
+    {
+     "qid": "conv-41-q6",
+     "correct": true,
+     "answer": "February 24, 2023.",
+     "ctx_chars": 4088
+    },
+    {
+     "qid": "conv-41-q7",
+     "correct": true,
+     "answer": "Military aptitude test",
+     "ctx_chars": 4051
+    },
+    {
+     "qid": "conv-41-q8",
+     "correct": true,
+     "answer": "Yes, John is patriotic.",
+     "ctx_chars": 6485
+    },
+    {
+     "qid": "conv-41-q9",
+     "correct": true,
+     "answer": "Late March 2023",
+     "ctx_chars": 4187
+    },
+    {
+     "qid": "conv-41-q10",
+     "correct": true,
+     "answer": "Political science.",
+     "ctx_chars": 4233
+    },
+    {
+     "qid": "conv-41-q11",
+     "correct": true,
+     "answer": "Broken windshield and car breakdown.",
+     "ctx_chars": 4976
+    },
+    {
+     "qid": "conv-41-q12",
+     "correct": false,
+     "answer": "April 2023",
+     "ctx_chars": 5888
+    },
+    {
+     "qid": "conv-41-q13",
+     "correct": false,
+     "answer": "Peach cobbler and cakes.",
+     "ctx_chars": 4625
+    },
+    {
+     "qid": "conv-41-q14",
+     "correct": true,
+     "answer": "April 2023",
+     "ctx_chars": 5643
+    },
+    {
+     "qid": "conv-41-q15",
+     "correct": true,
+     "answer": "Joined church; bought cross necklace.",
+     "ctx_chars": 5999
+    },
+    {
+     "qid": "conv-41-q16",
+     "correct": false,
+     "answer": "A ring-toss tournament.",
+     "ctx_chars": 6633
+    },
+    {
+     "qid": "conv-41-q17",
+     "correct": true,
+     "answer": "Around 2013.",
+     "ctx_chars": 6652
+    },
+    {
+     "qid": "conv-41-q18",
+     "correct": true,
+     "answer": "Hiking and mountaineering.",
+     "ctx_chars": 6265
+    },
+    {
+     "qid": "conv-41-q19",
+     "correct": true,
+     "answer": "Oregon and Florida.",
+     "ctx_chars": 5073
+    }
+   ]
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214-uncensored",
+   "condition": "oracle",
+   "correct": 14,
+   "n": 20,
+   "rows": [
+    {
+     "qid": "conv-41-q0",
+     "correct": true,
+     "answer": "Her mom.",
+     "ctx_chars": 128
+    },
+    {
+     "qid": "conv-41-q1",
+     "correct": true,
+     "answer": "Taekwondo and kickboxing",
+     "ctx_chars": 246
+    },
+    {
+     "qid": "conv-41-q2",
+     "correct": true,
+     "answer": "Late December 2022.",
+     "ctx_chars": 301
+    },
+    {
+     "qid": "conv-41-q3",
+     "correct": false,
+     "answer": "At the homeless shelter.",
+     "ctx_chars": 747
+    },
+    {
+     "qid": "conv-41-q4",
+     "correct": true,
+     "answer": "He is financially well-off.",
+     "ctx_chars": 128
+    },
+    {
+     "qid": "conv-41-q5",
+     "correct": true,
+     "answer": "Maria\u2019s aunt.",
+     "ctx_chars": 458
+    },
+    {
+     "qid": "conv-41-q6",
+     "correct": false,
+     "answer": "Not mentioned in memories.",
+     "ctx_chars": 188
+    },
+    {
+     "qid": "conv-41-q7",
+     "correct": true,
+     "answer": "Military aptitude test.",
+     "ctx_chars": 387
+    },
+    {
+     "qid": "conv-41-q8",
+     "correct": true,
+     "answer": "Yes, he is patriotic.",
+     "ctx_chars": 375
+    },
+    {
+     "qid": "conv-41-q9",
+     "correct": false,
+     "answer": "Not mentioned in memories.",
+     "ctx_chars": 160
+    },
+    {
+     "qid": "conv-41-q10",
+     "correct": true,
+     "answer": "Public policy or political science.",
+     "ctx_chars": 183
+    },
+    {
+     "qid": "conv-41-q11",
+     "correct": false,
+     "answer": "John's car broke down.",
+     "ctx_chars": 433
+    },
+    {
+     "qid": "conv-41-q12",
+     "correct": true,
+     "answer": "In 2022.",
+     "ctx_chars": 437
+    },
+    {
+     "qid": "conv-41-q13",
+     "correct": false,
+     "answer": "Peach cobbler.",
+     "ctx_chars": 418
+    },
+    {
+     "qid": "conv-41-q14",
+     "correct": true,
+     "answer": "April 2023",
+     "ctx_chars": 116
+    },
+    {
+     "qid": "conv-41-q15",
+     "correct": true,
+     "answer": "Joined church; bought cross necklace",
+     "ctx_chars": 485
+    },
+    {
+     "qid": "conv-41-q16",
+     "correct": true,
+     "answer": "Chili cook-off and ring-toss tournament.",
+     "ctx_chars": 365
+    },
+    {
+     "qid": "conv-41-q17",
+     "correct": true,
+     "answer": "Around 2013.",
+     "ctx_chars": 274
+    },
+    {
+     "qid": "conv-41-q18",
+     "correct": false,
+     "answer": "Mountaineering trip with workmates.",
+     "ctx_chars": 548
+    },
+    {
+     "qid": "conv-41-q19",
+     "correct": true,
+     "answer": "Florida and Oregon",
+     "ctx_chars": 421
+    }
+   ]
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "condition": "actual",
+   "correct": 16,
+   "n": 20,
+   "rows": [
+    {
+     "qid": "conv-41-q0",
+     "correct": true,
+     "answer": "Her mom.",
+     "ctx_chars": 4401
+    },
+    {
+     "qid": "conv-41-q1",
+     "correct": true,
+     "answer": "Kickboxing and taekwondo.",
+     "ctx_chars": 4509
+    },
+    {
+     "qid": "conv-41-q2",
+     "correct": true,
+     "answer": "Late December 2022 (about a week before Jan 1).",
+     "ctx_chars": 5802
+    },
+    {
+     "qid": "conv-41-q3",
+     "correct": false,
+     "answer": "Maria has made friends at the **homeless shelter** (where she volunteers) and at a **nearby church**.",
+     "ctx_chars": 4953
+    },
+    {
+     "qid": "conv-41-q4",
+     "correct": false,
+     "answer": "Struggling financially\u2014jobless and strained.",
+     "ctx_chars": 4959
+    },
+    {
+     "qid": "conv-41-q5",
+     "correct": true,
+     "answer": "Her auntie.",
+     "ctx_chars": 6115
+    },
+    {
+     "qid": "conv-41-q6",
+     "correct": true,
+     "answer": "Maria met Jean on **February 24, 2023**. Her message timestamped 2023-02-25 says she met Jean \"while volunteering yesterday,\" so the meeting was the day before.",
+     "ctx_chars": 4088
+    },
+    {
+     "qid": "conv-41-q7",
+     "correct": true,
+     "answer": "The military aptitude test.",
+     "ctx_chars": 4051
+    },
+    {
+     "qid": "conv-41-q8",
+     "correct": true,
+     "answer": "Yes, he's patriotic and pro-military.",
+     "ctx_chars": 6485
+    },
+    {
+     "qid": "conv-41-q9",
+     "correct": true,
+     "answer": "Late March 2023.",
+     "ctx_chars": 4187
+    },
+    {
+     "qid": "conv-41-q10",
+     "correct": true,
+     "answer": "Political science or public policy.",
+     "ctx_chars": 4233
+    },
+    {
+     "qid": "conv-41-q11",
+     "correct": true,
+     "answer": "Broken windshield and a breakdown.",
+     "ctx_chars": 4976
+    },
+    {
+     "qid": "conv-41-q12",
+     "correct": true,
+     "answer": "**December 2022**\u2014he got back from the family road trip on December 16, 2022, and later described it as exploring the Pacific Northwest coast and its national parks.",
+     "ctx_chars": 5888
+    },
+    {
+     "qid": "conv-41-q13",
+     "correct": false,
+     "answer": "Peach cobbler (and she was baking cakes).",
+     "ctx_chars": 4625
+    },
+    {
+     "qid": "conv-41-q14",
+     "correct": true,
+     "answer": "April 2023.",
+     "ctx_chars": 5643
+    },
+    {
+     "qid": "conv-41-q15",
+     "correct": true,
+     "answer": "Joined a church, bought a cross necklace.",
+     "ctx_chars": 5999
+    },
+    {
+     "qid": "conv-41-q16",
+     "correct": false,
+     "answer": "A ring-toss tournament.",
+     "ctx_chars": 6633
+    },
+    {
+     "qid": "conv-41-q17",
+     "correct": true,
+     "answer": "**Around 2013.** John said Max was part of his family for 10 years, and he was talking about Max's loss in June 2023.",
+     "ctx_chars": 6652
+    },
+    {
+     "qid": "conv-41-q18",
+     "correct": true,
+     "answer": "Hiking and mountaineering trips with workmates.",
+     "ctx_chars": 6265
+    },
+    {
+     "qid": "conv-41-q19",
+     "correct": true,
+     "answer": "Florida and Oregon.",
+     "ctx_chars": 5073
+    }
+   ]
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "condition": "oracle",
+   "correct": 14,
+   "n": 20,
+   "rows": [
+    {
+     "qid": "conv-41-q0",
+     "correct": true,
+     "answer": "Her mom.",
+     "ctx_chars": 128
+    },
+    {
+     "qid": "conv-41-q1",
+     "correct": true,
+     "answer": "Taekwondo and kickboxing.",
+     "ctx_chars": 246
+    },
+    {
+     "qid": "conv-41-q2",
+     "correct": true,
+     "answer": "Late December 2022, the week before Jan 1, 2023.",
+     "ctx_chars": 301
+    },
+    {
+     "qid": "conv-41-q3",
+     "correct": false,
+     "answer": "At her volunteer work.",
+     "ctx_chars": 747
+    },
+    {
+     "qid": "conv-41-q4",
+     "correct": true,
+     "answer": "Likely wealthy or well-off.",
+     "ctx_chars": 128
+    },
+    {
+     "qid": "conv-41-q5",
+     "correct": true,
+     "answer": "Her aunt (auntie).",
+     "ctx_chars": 458
+    },
+    {
+     "qid": "conv-41-q6",
+     "correct": false,
+     "answer": "Not mentioned in memories.",
+     "ctx_chars": 188
+    },
+    {
+     "qid": "conv-41-q7",
+     "correct": true,
+     "answer": "Military aptitude test",
+     "ctx_chars": 387
+    },
+    {
+     "qid": "conv-41-q8",
+     "correct": true,
+     "answer": "Yes, he wants to serve his country.",
+     "ctx_chars": 375
+    },
+    {
+     "qid": "conv-41-q9",
+     "correct": false,
+     "answer": "Not mentioned in the memories.",
+     "ctx_chars": 160
+    },
+    {
+     "qid": "conv-41-q10",
+     "correct": true,
+     "answer": "Public policy or political science.",
+     "ctx_chars": 183
+    },
+    {
+     "qid": "conv-41-q11",
+     "correct": false,
+     "answer": "Car broke down; specific damages not stated.",
+     "ctx_chars": 433
+    },
+    {
+     "qid": "conv-41-q12",
+     "correct": true,
+     "answer": "2022.",
+     "ctx_chars": 437
+    },
+    {
+     "qid": "conv-41-q13",
+     "correct": false,
+     "answer": "Peach cobbler.",
+     "ctx_chars": 418
+    },
+    {
+     "qid": "conv-41-q14",
+     "correct": true,
+     "answer": "April 2023",
+     "ctx_chars": 116
+    },
+    {
+     "qid": "conv-41-q15",
+     "correct": true,
+     "answer": "Joined a church; bought a cross necklace.",
+     "ctx_chars": 485
+    },
+    {
+     "qid": "conv-41-q16",
+     "correct": true,
+     "answer": "Chili cook-off and ring-toss tournament.",
+     "ctx_chars": 365
+    },
+    {
+     "qid": "conv-41-q17",
+     "correct": true,
+     "answer": "**Answer: Around 2013**\n\nThe memory is dated 2023-06-03. John says Max was part of the family for 10 years before they said goodbye, so he likely got Max about 10 years earlier, around 2013. The memory doesn't state the exact date.",
+     "ctx_chars": 274
+    },
+    {
+     "qid": "conv-41-q18",
+     "correct": false,
+     "answer": "Mountaineering trip with workmates.",
+     "ctx_chars": 548
+    },
+    {
+     "qid": "conv-41-q19",
+     "correct": true,
+     "answer": "Florida and Oregon.",
+     "ctx_chars": 421
+    }
+   ]
+  }
+ ],
+ "local_embedding": {
+  "encoder": "bge-base-en-v1.5",
+  "correct": 35,
+  "n": 60,
+  "rows": [
+   {
+    "question": "Who did Maria have dinner with on May 3, 2023?",
+    "correct": true,
+    "answer": "Her mom.",
+    "ctx_chars": 2127
+   },
+   {
+    "question": "What martial arts has John done?",
+    "correct": true,
+    "answer": "Kickboxing and taekwondo.",
+    "ctx_chars": 2859
+   },
+   {
+    "question": "When did John join the online support group?",
+    "correct": true,
+    "answer": "Late December 2022.",
+    "ctx_chars": 3634
+   },
+   {
+    "question": "Where has Maria made friends?",
+    "correct": false,
+    "answer": "Among fellow volunteers.",
+    "ctx_chars": 2830
+   },
+   {
+    "question": "What might John's financial status be?",
+    "correct": false,
+    "answer": "Financially strained.",
+    "ctx_chars": 2827
+   },
+   {
+    "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+    "correct": true,
+    "answer": "Her aunt (auntie).",
+    "ctx_chars": 3533
+   },
+   {
+    "question": "When did Maria meet Jean?",
+    "correct": false,
+    "answer": "Not mentioned in memories.",
+    "ctx_chars": 2207
+   },
+   {
+    "question": "What test has John taken multiple times?",
+    "correct": true,
+    "answer": "Military aptitude test.",
+    "ctx_chars": 2771
+   },
+   {
+    "question": "Would John be considered a patriotic person?",
+    "correct": true,
+    "answer": "Yes, he is patriotic.",
+    "ctx_chars": 3539
+   },
+   {
+    "question": "When did John get his degree?",
+    "correct": true,
+    "answer": "Late March 2023",
+    "ctx_chars": 2352
+   },
+   {
+    "question": "What might John's degree be in?",
+    "correct": true,
+    "answer": "Public policy or political science.",
+    "ctx_chars": 2402
+   },
+   {
+    "question": "What damages have happened to John's car?",
+    "correct": false,
+    "answer": "It broke down.",
+    "ctx_chars": 3451
+   },
+   {
+    "question": "When did John take a road trip to the Pacific Northwest?",
+    "correct": false,
+    "answer": "April 2023.",
+    "ctx_chars": 3017
+   },
+   {
+    "question": "What desserts has Maria made?",
+    "correct": false,
+    "answer": "Peach cobbler and cakes.",
+    "ctx_chars": 2341
+   },
+   {
+    "question": "When did John start boot camp with his family?",
+    "correct": true,
+    "answer": "April 2023",
+    "ctx_chars": 3388
+   },
+   {
+    "question": "What has Maria done to feel closer to her faith?",
+    "correct": true,
+    "answer": "Joined church; bought cross necklace",
+    "ctx_chars": 3647
+   },
+   {
+    "question": "What events is Maria planning for the homeless shelter funraiser?",
+    "correct": false,
+    "answer": "A ring-toss tournament.",
+    "ctx_chars": 3618
+   },
+   {
+    "question": "When did John get his dog Max?",
+    "correct": true,
+    "answer": "Around 2013.",
+    "ctx_chars": 3161
+   },
+   {
+    "question": "What outdoor activities has John done with his colleagues?",
+    "correct": true,
+    "answer": "Hiking and mountaineering.",
+    "ctx_chars": 3616
+   },
+   {
+    "question": "What states has Maria vacationed at?",
+    "correct": false,
+    "answer": "Florida",
+    "ctx_chars": 3334
+   },
+   {
+    "question": "What events for veterans has John participated in?",
+    "correct": false,
+    "answer": "5K run, rights march, small party.",
+    "ctx_chars": 4027
+   },
+   {
+    "question": "When did Maria get in a car accident?",
+    "correct": false,
+    "answer": "July 3, 2023",
+    "ctx_chars": 2328
+   },
+   {
+    "question": "Around which US holiday did Maria get into a car accident?",
+    "correct": true,
+    "answer": "Fourth of July (Independence Day).",
+    "ctx_chars": 3576
+   },
+   {
+    "question": "Does John live close to a beach or the mountains?",
+    "correct": false,
+    "answer": "Not specified in memories.",
+    "ctx_chars": 3418
+   },
+   {
+    "question": "What activities has Maria done with her church friends?",
+    "correct": true,
+    "answer": "Picnic, games, and eating food.",
+    "ctx_chars": 3430
+   },
+   {
+    "question": "Would John be open to moving to another country?",
+    "correct": false,
+    "answer": "Yes, he is adaptable.",
+    "ctx_chars": 3085
+   },
+   {
+    "question": "When did Maria go hiking with her church friends?",
+    "correct": true,
+    "answer": "July 15\u201316, 2023.",
+    "ctx_chars": 3506
+   },
+   {
+    "question": "What food item did Maria drop off at the homeless shelter?",
+    "correct": true,
+    "answer": "Baked goods.",
+    "ctx_chars": 4048
+   },
+   {
+    "question": "What attributes describe John?",
+    "correct": false,
+    "answer": "Passionate, dedicated, adaptable, resilient, resourceful.",
+    "ctx_chars": 2509
+   },
+   {
+    "question": "When did Maria start volunteering at the homeless shelter?",
+    "correct": false,
+    "answer": "In 2022.",
+    "ctx_chars": 4037
+   },
+   {
+    "question": "When did Maria take up community work with her church friends?",
+    "correct": true,
+    "answer": "August 4, 2023.",
+    "ctx_chars": 3818
+   },
+   {
+    "question": "When did Maria receive a medal from the homeless shelter?",
+    "correct": true,
+    "answer": "Early August 2023.",
+    "ctx_chars": 4012
+   },
+   {
+    "question": "What causes has John done events for?",
+    "correct": false,
+    "answer": "Domestic abuse victims.",
+    "ctx_chars": 3328
+   },
+   {
+    "question": "When did Maria get Coco?",
+    "correct": true,
+    "answer": "Around July 28, 2023",
+    "ctx_chars": 1931
+   },
+   {
+    "question": "When did Maria adopt Shadow?",
+    "correct": true,
+    "answer": "Around August 6, 2023",
+    "ctx_chars": 2858
+   },
+   {
+    "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+    "correct": false,
+    "answer": "One dog.",
+    "ctx_chars": 3956
+   },
+   {
+    "question": "What job might Maria pursue in the future?",
+    "correct": false,
+    "answer": null,
+    "ctx_chars": 2299
+   },
+   {
+    "question": "What is John's main focus in local politics?",
+    "correct": true,
+    "answer": "Improving education and infrastructure.",
+    "ctx_chars": 4081
+   },
+   {
+    "question": "What kind of online group did John join?",
+    "correct": true,
+    "answer": "A service-focused online group.",
+    "ctx_chars": 3700
+   },
+   {
+    "question": "What activity did John's colleague, Rob, invite him to?",
+    "correct": false,
+    "answer": "Joining the fire-fighting brigade.",
+    "ctx_chars": 2666
+   },
+   {
+    "question": "What areas is John particularly interested in for policymaking?",
+    "correct": true,
+    "answer": "Education reform and infrastructure development.",
+    "ctx_chars": 3875
+   },
+   {
+    "question": "Why did John start blogging about politics and policies?",
+    "correct": true,
+    "answer": "To raise awareness and create change.",
+    "ctx_chars": 3658
+   },
+   {
+    "question": "What did John attend with his colleagues in March 2023?",
+    "correct": true,
+    "answer": "A convention.",
+    "ctx_chars": 2093
+   },
+   {
+    "question": "What did Maria do to feel closer to a community and her faith?",
+    "correct": true,
+    "answer": "She joined a nearby church.",
+    "ctx_chars": 3771
+   },
+   {
+    "question": "What does Maria need to spread the word about for the fundraiser for the volunteer shelter?",
+    "correct": false,
+    "answer": "Ring-toss tournament.",
+    "ctx_chars": 4122
+   },
+   {
+    "question": "What did Maria say it was like being at the waterfall in Oregon?",
+    "correct": true,
+    "answer": "Like a fairy tale.",
+    "ctx_chars": 2887
+   },
+   {
+    "question": "What kind of event did John and his family attend in June 2023?",
+    "correct": true,
+    "answer": "Live music event.",
+    "ctx_chars": 3058
+   },
+   {
+    "question": "How did the flood impact the homes in John's old area?",
+    "correct": true,
+    "answer": "Lots of homes were ruined.",
+    "ctx_chars": 4153
+   },
+   {
+    "question": "Why did John feel inspired to join the military after the visit to the hospital?",
+    "correct": true,
+    "answer": "Seeing veterans\u2019 resilience gave him hope.",
+    "ctx_chars": 3916
+   },
+   {
+    "question": "What did John do the week before August 3, 2023 involving his kids?",
+    "correct": true,
+    "answer": "Visited a military memorial.",
+    "ctx_chars": 2560
+   },
+   {
+    "question": "What did John do to help his community last year in his hometown?",
+    "correct": true,
+    "answer": "Helped renovate a community center.",
+    "ctx_chars": 4242
+   },
+   {
+    "question": "How does John describe the camping trip with Max?",
+    "correct": true,
+    "answer": "A blast; peaceful and awesome.",
+    "ctx_chars": 3605
+   },
+   {
+    "question": "What did the donations help John's community acquire on 16 August, 2023?",
+    "correct": true,
+    "answer": "A brand new fire truck.",
+    "ctx_chars": 3561
+   },
+   {
+    "question": "What is John's main focus in international politics?",
+    "correct": false,
+    "answer": "Education and infrastructure.",
+    "ctx_chars": 3112
+   },
+   {
+    "question": "What did Maria make for her home to remind her of a trip to France?",
+    "correct": false,
+    "answer": "A painting.",
+    "ctx_chars": 3527
+   },
+   {
+    "question": "How often does Maria work out with her family?",
+    "correct": true,
+    "answer": "Not mentioned.",
+    "ctx_chars": 3324
+   },
+   {
+    "question": "What important values does Maria want to teach her kids through adopting a rescue dog?",
+    "correct": false,
+    "answer": "Responsibility and compassion.",
+    "ctx_chars": 3364
+   },
+   {
+    "question": "How did the drought impact the homes in John's old area?",
+    "correct": false,
+    "answer": "No drought; flood ruined homes.",
+    "ctx_chars": 4236
+   },
+   {
+    "question": "What happened to Maria's job in August 2023?",
+    "correct": false,
+    "answer": null,
+    "ctx_chars": 1995
+   },
+   {
+    "question": "How is John's new puppy adjusting to its new home?",
+    "correct": false,
+    "answer": "John hasn't adopted a puppy yet.",
+    "ctx_chars": 3342
+   }
+  ]
+ },
+ "spend_usd": 0.0519
+}
