@@ -9,7 +9,7 @@
 \title{Project Genesis: Audited Long-Conversation Memory\\
 \large Coverage Failures, Matched Baselines, and Negative Results}
 \author{Genesis research log}
-\date{Phase 14 draft}
+\date{Phase 15 draft}
 
 \begin{document}
 \maketitle
@@ -175,6 +175,28 @@ reader is not the main lever at this sample size.  A matched local BGE-base
 retriever scored 35/60 against 44/60 for remote embeddings with the same
 reader, judge and format, so local-first retrieval trades substantial accuracy
 for query latency; it is not adopted.
+
+\section{Phase 15: representation granularity}
+We tested whether a turn is the right memory unit.  With the production remote
+encoder and production depth (top-30), sentence multi-vector indexing scores a
+turn by its best sentence view and reconstructs the full turn in context.
+Offline item coverage on the 48-question exposed development set rose from
+0.433 (v7) to 0.507 (multi-vector), with sentence and clause indexes at 0.473
+and 0.468; an event-cue index fell to 0.270.  On 30 list/count questions the
+reader improved from 14/30 to 20/30 at 1.21 times context (paired 1/7,
+$p=0.0703$), and list-routed multi-vector improved the full set from 28/48 to
+34/48 at 1.13 times context.
+
+The gain did not generalize to a procedurally generated benchmark frozen before
+its evaluation (50 questions, multi-fact turns, 200-turn histories): v7 scored
+19/50 and the router 18/50, while literal coverage rose from 0.423 to 0.473 at
+2.47 times context.  The precommitted promotion gate failed, so v7 remains the
+default and the sealed LongMemEval-S set was not opened.  A 20-row audit shows
+that literal item coverage is a lower bound and that count answers can
+false-positive; semantic coverage and the official judge are reported
+separately.  The encoder/depth factorial shows local BGE-base at top-30 scores
+39/60 versus remote 44/60, so the earlier local top-20 result mixed depth and
+encoder effects.
 
 \section{Data exposure}
 The frozen six were used for diagnosis after execution and are no longer an

@@ -58,3 +58,14 @@ class SDKTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MultiVectorTest(unittest.TestCase):
+    def test_sentence_view_and_router(self):
+        from phase15.representations.multi_vector import sentence_views, is_list_question
+        t = {"id": "a:1:0", "date": "2023-01-01", "speaker": "A",
+             "text": "I adopted a dog. I also like hiking."}
+        views = sentence_views(t)
+        self.assertEqual(len(views), 2)
+        self.assertTrue(is_list_question("What items does A collect?"))
+        self.assertFalse(is_list_question("When did A move?"))

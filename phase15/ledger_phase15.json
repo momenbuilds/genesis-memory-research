@@ -1,0 +1,43 @@
+{
+ "phase15_start_ledger_usd": 7.1792,
+ "ledger_now_usd": 7.4184,
+ "phase15_spend_usd": 0.2392,
+ "development_cap_usd": 2.5,
+ "reserved_final_usd": 5.0,
+ "absolute_cap_usd": 19.6995,
+ "ledger_guard_usd": 19.44,
+ "historical_adjustment_usd": 0.1298,
+ "reconciled_usd": 7.5482,
+ "calls": 11882,
+ "by_model": {
+  "text-embedding-3-small": {
+   "calls": 2587,
+   "cost_usd": 0.60703
+  },
+  "deepseek-v4.1-flash-1214-uncensored:free": {
+   "calls": 3015,
+   "cost_usd": 0.021415
+  },
+  "deepseek-v4.1-flash": {
+   "calls": 3795,
+   "cost_usd": 2.716016
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 2179,
+   "cost_usd": 4.051944
+  },
+  "text-embedding-3-large": {
+   "calls": 21,
+   "cost_usd": 0.002264
+  },
+  "gpt-4o-mini": {
+   "calls": 205,
+   "cost_usd": 0.0
+  },
+  "claude-haiku-5.5": {
+   "calls": 80,
+   "cost_usd": 0.019739
+  }
+ },
+ "note": "Stage A free; Stage B/C diagnostics and list/full/synthetic reader runs. No cached request repeated. Agent inference excluded."
+}

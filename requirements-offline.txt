@@ -1,0 +1,4 @@
+# Offline diagnostics and local-encoder reproduction (CPU).
+numpy>=1.26
+onnxruntime>=1.18
+tokenizers>=0.19

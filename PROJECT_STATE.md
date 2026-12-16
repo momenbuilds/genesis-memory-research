@@ -1,17 +1,19 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 14)
+# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 15)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
 
 ## Current milestone
 
-**Phase 14 complete for its precommitted stage.** Query-conditioned v10 failed
-the offline coverage gate (0.448 vs 0.449 at 1.45x context); v7 retained; no
-paid v10 or independent-set run. Local BGE-base reader accuracy 35/60 vs 44/60
-remote; stronger reader 16/20 vs 15/20. Phase-14 spend 0.1859 (ledger 7.1792;
-reconciled 7.3090). Read `PHASE_14_HANDOFF.md`.
+**Phase 15 complete for its precommitted stage.** Sentence multi-vector memory
+improved exposed LoCoMo development list questions (14→20/30; full 28→34/48,
+1.13x context, p=0.070) but failed the frozen synthetic held-out gate (19→18/50
+at 2.47x context). **v11 not promoted; v7 remains the strongest validated
+default.** Sealed LongMemEval-S set not opened. Encoder/depth confound resolved:
+local BGE-base top-30 is 39/60 vs remote 44/60. Phase-15 spend 0.2392 (ledger
+7.4184; reconciled 7.5482). Read `PHASE_15_HANDOFF.md`.
 
-## Prior milestone
+## Prior milestone## Prior milestone
 
 **Phase 13 complete on branch `deepseek-phase13` (from Phase 12).**
 Frozen six: v7 86/120 (71.7%), hybrid 80/120 (66.7%), RAG 81/120 (67.5%).
@@ -78,6 +80,9 @@ universal winner; conversation variance is material.
 | frozen six ctx / search | 1,619 / 1,092 ms | 1,589 / 1,116 ms | 8,727 / 2,316 ms | — | — |
 | dev 60 (conv-41) | 44/60 | — | — | 44/60 | 1,635 |
 | dev 60 v8 / v9 | 45/60 / 46/60 | v9 ctx 4,077 | — | — | — |
+| Phase-15 dev list 30 | 14/30 v7 | — | — | — | v11 **20/30**, 1.21x |
+| Phase-15 dev 48 router | 28/48 v7 | — | — | — | v11 **34/48**, 1.13x |
+| Phase-15 synthetic 50 | **19/50 v7** | — | — | — | v11 18/50, gate fail |
 
 - Supermemory matched: pooled 3–1, sign p=0.625; no detectable difference.
 - Conv-42: paired v7 vs hybrid 2–3 (p=1.0), vs RAG 1–2 (p=1.0). Hybrid 5/5

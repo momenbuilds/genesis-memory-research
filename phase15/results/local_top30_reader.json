@@ -1,0 +1,369 @@
+{
+ "encoder": "bge-base-en-v1.5",
+ "k": 30,
+ "correct": 39,
+ "n": 60,
+ "rows": [
+  {
+   "q": "Who did Maria have dinner with on May 3, 2023?",
+   "correct": true,
+   "answer": "Her mom.",
+   "chars": 2961
+  },
+  {
+   "q": "What martial arts has John done?",
+   "correct": true,
+   "answer": "Kickboxing and taekwondo.",
+   "chars": 4170
+  },
+  {
+   "q": "When did John join the online support group?",
+   "correct": true,
+   "answer": "December 2022",
+   "chars": 5796
+  },
+  {
+   "q": "Where has Maria made friends?",
+   "correct": true,
+   "answer": "Through volunteering and church.",
+   "chars": 4441
+  },
+  {
+   "q": "What might John's financial status be?",
+   "correct": false,
+   "answer": "Financially strained.",
+   "chars": 4193
+  },
+  {
+   "q": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+   "correct": true,
+   "answer": "Her auntie.",
+   "chars": 5554
+  },
+  {
+   "q": "When did Maria meet Jean?",
+   "correct": false,
+   "answer": "July 3, 2023",
+   "chars": 3220
+  },
+  {
+   "q": "What test has John taken multiple times?",
+   "correct": true,
+   "answer": "Military aptitude test.",
+   "chars": 4442
+  },
+  {
+   "q": "Would John be considered a patriotic person?",
+   "correct": true,
+   "answer": "Yes, John is patriotic.",
+   "chars": 4888
+  },
+  {
+   "q": "When did John get his degree?",
+   "correct": true,
+   "answer": "Late March 2023",
+   "chars": 3823
+  },
+  {
+   "q": "What might John's degree be in?",
+   "correct": true,
+   "answer": "Public policy or political science.",
+   "chars": 3844
+  },
+  {
+   "q": "What damages have happened to John's car?",
+   "correct": false,
+   "answer": "It broke down.",
+   "chars": 5333
+  },
+  {
+   "q": "When did John take a road trip to the Pacific Northwest?",
+   "correct": true,
+   "answer": "2022",
+   "chars": 4879
+  },
+  {
+   "q": "What desserts has Maria made?",
+   "correct": false,
+   "answer": "Peach cobbler and cakes.",
+   "chars": 3406
+  },
+  {
+   "q": "When did John start boot camp with his family?",
+   "correct": true,
+   "answer": "April 2023",
+   "chars": 5524
+  },
+  {
+   "q": "What has Maria done to feel closer to her faith?",
+   "correct": true,
+   "answer": "Joined church; bought cross necklace.",
+   "chars": 5127
+  },
+  {
+   "q": "What events is Maria planning for the homeless shelter funraiser?",
+   "correct": false,
+   "answer": "A ring-toss tournament.",
+   "chars": 5187
+  },
+  {
+   "q": "When did John get his dog Max?",
+   "correct": true,
+   "answer": "Around 2013.",
+   "chars": 4606
+  },
+  {
+   "q": "What outdoor activities has John done with his colleagues?",
+   "correct": true,
+   "answer": "Hiking and mountaineering.",
+   "chars": 5055
+  },
+  {
+   "q": "What states has Maria vacationed at?",
+   "correct": false,
+   "answer": "Florida",
+   "chars": 4647
+  },
+  {
+   "q": "What events for veterans has John participated in?",
+   "correct": false,
+   "answer": "Veterans party, rights march, 5K run.",
+   "chars": 5874
+  },
+  {
+   "q": "When did Maria get in a car accident?",
+   "correct": false,
+   "answer": "July 3, 2023",
+   "chars": 3731
+  },
+  {
+   "q": "Around which US holiday did Maria get into a car accident?",
+   "correct": true,
+   "answer": "Fourth of July",
+   "chars": 5283
+  },
+  {
+   "q": "Does John live close to a beach or the mountains?",
+   "correct": false,
+   "answer": "Not specified in memories.",
+   "chars": 4849
+  },
+  {
+   "q": "What activities has Maria done with her church friends?",
+   "correct": false,
+   "answer": "Picnic, games, charades, scavenger hunt.",
+   "chars": 4676
+  },
+  {
+   "q": "Would John be open to moving to another country?",
+   "correct": true,
+   "answer": "No, he prefers serving locally.",
+   "chars": 4611
+  },
+  {
+   "q": "When did Maria go hiking with her church friends?",
+   "correct": true,
+   "answer": "July 15\u201316, 2023",
+   "chars": 5007
+  },
+  {
+   "q": "What food item did Maria drop off at the homeless shelter?",
+   "correct": true,
+   "answer": "Baked goods.",
+   "chars": 6213
+  },
+  {
+   "q": "What attributes describe John?",
+   "correct": false,
+   "answer": "Passionate, dedicated, adaptable, resilient, resourceful.",
+   "chars": 4176
+  },
+  {
+   "q": "When did Maria start volunteering at the homeless shelter?",
+   "correct": true,
+   "answer": "Around August 2022.",
+   "chars": 5989
+  },
+  {
+   "q": "When did Maria take up community work with her church friends?",
+   "correct": true,
+   "answer": "August 4, 2023.",
+   "chars": 5809
+  },
+  {
+   "q": "When did Maria receive a medal from the homeless shelter?",
+   "correct": true,
+   "answer": "Early August 2023.",
+   "chars": 6258
+  },
+  {
+   "q": "What causes has John done events for?",
+   "correct": false,
+   "answer": "Domestic abuse, homelessness, kids in need.",
+   "chars": 4925
+  },
+  {
+   "q": "When did Maria get Coco?",
+   "correct": true,
+   "answer": "Around July 28, 2023.",
+   "chars": 2969
+  },
+  {
+   "q": "When did Maria adopt Shadow?",
+   "correct": true,
+   "answer": "Around August 6, 2023.",
+   "chars": 4453
+  },
+  {
+   "q": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+   "correct": false,
+   "answer": "One dog.",
+   "chars": 5954
+  },
+  {
+   "q": "What job might Maria pursue in the future?",
+   "correct": false,
+   "answer": null,
+   "chars": 3405
+  },
+  {
+   "q": "What is John's main focus in local politics?",
+   "correct": true,
+   "answer": "Improving education and infrastructure.",
+   "chars": 5752
+  },
+  {
+   "q": "What kind of online group did John join?",
+   "correct": true,
+   "answer": "A service-focused online group.",
+   "chars": 5431
+  },
+  {
+   "q": "What activity did John's colleague, Rob, invite him to?",
+   "correct": true,
+   "answer": "A beginner's yoga class.",
+   "chars": 4154
+  },
+  {
+   "q": "What areas is John particularly interested in for policymaking?",
+   "correct": true,
+   "answer": "Education reform and infrastructure development.",
+   "chars": 5232
+  },
+  {
+   "q": "Why did John start blogging about politics and policies?",
+   "correct": true,
+   "answer": "To raise awareness, create change",
+   "chars": 5079
+  },
+  {
+   "q": "What did John attend with his colleagues in March 2023?",
+   "correct": true,
+   "answer": "A convention.",
+   "chars": 3266
+  },
+  {
+   "q": "What did Maria do to feel closer to a community and her faith?",
+   "correct": true,
+   "answer": "Joined a nearby church.",
+   "chars": 5461
+  },
+  {
+   "q": "What does Maria need to spread the word about for the fundraiser for the volunteer shelter?",
+   "correct": false,
+   "answer": "The ring-toss tournament.",
+   "chars": 5859
+  },
+  {
+   "q": "What did Maria say it was like being at the waterfall in Oregon?",
+   "correct": true,
+   "answer": "Like a fairy tale\u2014magical.",
+   "chars": 4292
+  },
+  {
+   "q": "What kind of event did John and his family attend in June 2023?",
+   "correct": true,
+   "answer": "A live music event.",
+   "chars": 4553
+  },
+  {
+   "q": "How did the flood impact the homes in John's old area?",
+   "correct": true,
+   "answer": "Lots of homes were ruined.",
+   "chars": 6147
+  },
+  {
+   "q": "Why did John feel inspired to join the military after the visit to the hospital?",
+   "correct": true,
+   "answer": "Veterans\u2019 resilience and stories inspired him.",
+   "chars": 5938
+  },
+  {
+   "q": "What did John do the week before August 3, 2023 involving his kids?",
+   "correct": true,
+   "answer": "Visited a military memorial.",
+   "chars": 3989
+  },
+  {
+   "q": "What did John do to help his community last year in his hometown?",
+   "correct": true,
+   "answer": "Helped renovate a community center.",
+   "chars": 5912
+  },
+  {
+   "q": "How does John describe the camping trip with Max?",
+   "correct": true,
+   "answer": "A blast\u2014peaceful and awesome.",
+   "chars": 5055
+  },
+  {
+   "q": "What did the donations help John's community acquire on 16 August, 2023?",
+   "correct": true,
+   "answer": "A brand new fire truck.",
+   "chars": 5105
+  },
+  {
+   "q": "What is John's main focus in international politics?",
+   "correct": false,
+   "answer": "Education and infrastructure.",
+   "chars": 5105
+  },
+  {
+   "q": "What did Maria make for her home to remind her of a trip to France?",
+   "correct": false,
+   "answer": "A painting.",
+   "chars": 5026
+  },
+  {
+   "q": "How often does Maria work out with her family?",
+   "correct": true,
+   "answer": "Not mentioned.",
+   "chars": 5061
+  },
+  {
+   "q": "What important values does Maria want to teach her kids through adopting a rescue dog?",
+   "correct": false,
+   "answer": "Responsibility and compassion.",
+   "chars": 5014
+  },
+  {
+   "q": "How did the drought impact the homes in John's old area?",
+   "correct": false,
+   "answer": "No drought; flood ruined homes.",
+   "chars": 6189
+  },
+  {
+   "q": "What happened to Maria's job in August 2023?",
+   "correct": false,
+   "answer": "She volunteered at shelters.",
+   "chars": 3015
+  },
+  {
+   "q": "How is John's new puppy adjusting to its new home?",
+   "correct": false,
+   "answer": "No puppy yet; still considering.",
+   "chars": 5112
+  }
+ ],
+ "spend": 0.0477
+}

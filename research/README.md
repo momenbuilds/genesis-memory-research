@@ -8,6 +8,9 @@ Chronological records live in `phase2/` … `phase14/`. Start with:
 - `phase14/PRECOMMIT.md` — Phase-14 gates and stop rule
 - `phase14/OFFLINE_RESULTS.md` — v10 vs baselines
 - `phase14/DIAGNOSTICS.md` — reader and local-embedding diagnostics
+- `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md` — Phase-15 representation result
+- `phase15/SEMANTIC_INTERFERENCE_MATHEMATICS.tex` — restricted interference math
+- `phase15/METRIC_AUDIT.md` — evidence-metric validation
 - `phase12/CLAIMS_REGISTER.md` — claims and limits
 - `paper/` — draft manuscript
 

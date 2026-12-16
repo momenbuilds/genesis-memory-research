@@ -1,0 +1,4422 @@
+[
+ {
+  "sample_id": "synth-1",
+  "conversation": {
+   "session_1": [
+    {
+     "speaker": "Ari",
+     "text": "I collect comics, vinyl records and also cameras."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Last year I visited Perth and Oslo."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My hobbies are cooking, pottery and chess."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I adopted a rabbit named Clover and I often cook tamales."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I collect model cars too, and my other hobby is birdwatching."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I have been to Cairo and Osaka as well."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My second pet is a parrot named Kiwi and I like falafel and pierogi."
+    },
+    {
+     "speaker": "Sam",
+     "text": "One more hobby: painting."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I cleaned the kitchen."
+    }
+   ],
+   "session_1_date_time": "10:00 am on 2 March, 2023",
+   "session_2": [
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. My neighbour moved out."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I tried a new cafe. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. Work was busy but fine."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I watched a match."
+    }
+   ],
+   "session_2_date_time": "10:00 am on 3 March, 2023",
+   "session_3": [
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. We talked about a film."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I fixed a shelf."
+    }
+   ],
+   "session_3_date_time": "10:00 am on 4 March, 2023",
+   "session_4": [
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I slept badly. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I once thought about visiting Oslo but cancelled."
+    }
+   ],
+   "session_4_date_time": "10:00 am on 5 March, 2023",
+   "session_5": [
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I tried a new cafe. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. We talked about a film."
+    }
+   ],
+   "session_5_date_time": "10:00 am on 6 March, 2023",
+   "session_6": [
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I missed the bus."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I cleaned the kitchen. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The weather was strange today."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Traffic was terrible."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. My neighbour moved out."
+    }
+   ],
+   "session_6_date_time": "10:00 am on 7 March, 2023",
+   "session_7": [
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. Traffic was terrible."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My neighbour moved out. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The meeting ran late."
+    }
+   ],
+   "session_7_date_time": "10:00 am on 8 March, 2023",
+   "session_8": [
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. Traffic was terrible."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I finished a long book."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. The weather was strange today."
+    }
+   ],
+   "session_8_date_time": "10:00 am on 9 March, 2023",
+   "session_9": [
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I slept badly. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I watched a match."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. Traffic was terrible."
+    }
+   ],
+   "session_9_date_time": "10:00 am on 10 March, 2023",
+   "session_10": [
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I slept badly."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I called my cousin."
+    }
+   ],
+   "session_10_date_time": "10:00 am on 11 March, 2023",
+   "session_11": [
+    {
+     "speaker": "Ari",
+     "text": "I used to collect stamps, but not anymore."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I called my cousin."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I finished a long book."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. We talked about a film."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I slept badly. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I watched a match."
+    }
+   ],
+   "session_11_date_time": "10:00 am on 12 March, 2023",
+   "session_12": [
+    {
+     "speaker": "Ari",
+     "text": "My neighbour moved out. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I watched a match."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The meeting ran late. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The weather was strange today."
+    }
+   ],
+   "session_12_date_time": "10:00 am on 13 March, 2023",
+   "session_13": [
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I slept badly."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. The meeting ran late."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I finished a long book. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I watched a match."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The weather was strange today."
+    }
+   ],
+   "session_13_date_time": "10:00 am on 14 March, 2023",
+   "session_14": [
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The market was crowded."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. Traffic was terrible."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. My neighbour moved out."
+    }
+   ],
+   "session_14_date_time": "10:00 am on 15 March, 2023",
+   "session_15": [
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I missed the bus."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. My neighbour moved out."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. The weather was strange today."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. We talked about a film."
+    }
+   ],
+   "session_15_date_time": "10:00 am on 16 March, 2023",
+   "session_16": [
+    {
+     "speaker": "Ari",
+     "text": "The weather was strange today. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. We talked about a film."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. Work was busy but fine."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I tried a new cafe. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    }
+   ],
+   "session_16_date_time": "10:00 am on 17 March, 2023",
+   "session_17": [
+    {
+     "speaker": "Ari",
+     "text": "I slept badly. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. The meeting ran late."
+    },
+    {
+     "speaker": "Ari",
+     "text": "The market was crowded. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My neighbour moved out. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I cleaned the kitchen. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. Traffic was terrible."
+    }
+   ],
+   "session_17_date_time": "10:00 am on 18 March, 2023",
+   "session_18": [
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I fixed a shelf."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I cleaned the kitchen. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. We talked about a film."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My neighbour moved out. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I slept badly."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Ari",
+     "text": "We talked about a film. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. My neighbour moved out."
+    }
+   ],
+   "session_18_date_time": "10:00 am on 19 March, 2023",
+   "session_19": [
+    {
+     "speaker": "Ari",
+     "text": "I fixed a shelf. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Ari",
+     "text": "Traffic was terrible. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I finished a long book."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I watched a match. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. We talked about a film."
+    },
+    {
+     "speaker": "Ari",
+     "text": "I missed the bus. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I called my cousin."
+    },
+    {
+     "speaker": "Ari",
+     "text": "My neighbour moved out. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. My neighbour moved out."
+    }
+   ],
+   "session_19_date_time": "10:00 am on 20 March, 2023"
+  },
+  "qa": [
+   {
+    "question": "What items does Ari collect?",
+    "answer": "comics, vinyl records, cameras, model cars",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "Which places has Ari visited?",
+    "answer": "Perth, Oslo, Cairo, Osaka",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What hobbies does Ari have?",
+    "answer": "cooking, pottery, chess, birdwatching, painting",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What pets does Ari have?",
+    "answer": "a rabbit named Clover and a parrot named Kiwi",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What foods does Ari like?",
+    "answer": "tamales, falafel, pierogi",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many hobbies does Ari have?",
+    "answer": "5",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many pets does Ari have?",
+    "answer": "2",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What does Ari collect besides comics?",
+    "answer": "vinyl records, cameras, model cars",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What is Ari's first pet called?",
+    "answer": "Clover",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "Which places did Ari visit last year?",
+    "answer": "Perth, Oslo, Cairo, Osaka",
+    "evidence": [],
+    "category": 4
+   }
+  ]
+ },
+ {
+  "sample_id": "synth-2",
+  "conversation": {
+   "session_1": [
+    {
+     "speaker": "Bea",
+     "text": "I collect cameras, jerseys and also vinyl records."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Last year I visited Lima and Osaka."
+    },
+    {
+     "speaker": "Bea",
+     "text": "My hobbies are pottery, cooking and running."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I adopted a cat named Miso and I often cook tamales."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I collect comics too, and my other hobby is painting."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I have been to Perth and Cairo as well."
+    },
+    {
+     "speaker": "Bea",
+     "text": "My second pet is a parrot named Kiwi and I like falafel and dumplings."
+    },
+    {
+     "speaker": "Sam",
+     "text": "One more hobby: kayaking."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. My neighbour moved out."
+    }
+   ],
+   "session_1_date_time": "10:00 am on 2 March, 2023",
+   "session_2": [
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. Work was busy but fine."
+    },
+    {
+     "speaker": "Bea",
+     "text": "My neighbour moved out. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    }
+   ],
+   "session_2_date_time": "10:00 am on 3 March, 2023",
+   "session_3": [
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I called my cousin."
+    }
+   ],
+   "session_3_date_time": "10:00 am on 4 March, 2023",
+   "session_4": [
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I missed the bus."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. Work was busy but fine."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Work was busy but fine."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I once thought about visiting Cairo but cancelled."
+    }
+   ],
+   "session_4_date_time": "10:00 am on 5 March, 2023",
+   "session_5": [
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. The market was crowded."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I missed the bus."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I called my cousin."
+    }
+   ],
+   "session_5_date_time": "10:00 am on 6 March, 2023",
+   "session_6": [
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I tried a new cafe."
+    }
+   ],
+   "session_6_date_time": "10:00 am on 7 March, 2023",
+   "session_7": [
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. We talked about a film."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I slept badly."
+    }
+   ],
+   "session_7_date_time": "10:00 am on 8 March, 2023",
+   "session_8": [
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. Traffic was terrible."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I fixed a shelf."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The weather was strange today."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The meeting ran late."
+    }
+   ],
+   "session_8_date_time": "10:00 am on 9 March, 2023",
+   "session_9": [
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I watched a match."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Work was busy but fine. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I missed the bus."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. The market was crowded."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Traffic was terrible."
+    }
+   ],
+   "session_9_date_time": "10:00 am on 10 March, 2023",
+   "session_10": [
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. My neighbour moved out."
+    }
+   ],
+   "session_10_date_time": "10:00 am on 11 March, 2023",
+   "session_11": [
+    {
+     "speaker": "Bea",
+     "text": "I used to collect stamps, but not anymore."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. The meeting ran late."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I called my cousin."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I finished a long book. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. The meeting ran late."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. Traffic was terrible."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. The weather was strange today."
+    }
+   ],
+   "session_11_date_time": "10:00 am on 12 March, 2023",
+   "session_12": [
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. Traffic was terrible."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I fixed a shelf."
+    }
+   ],
+   "session_12_date_time": "10:00 am on 13 March, 2023",
+   "session_13": [
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Traffic was terrible. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. The weather was strange today."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I tried a new cafe. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. Traffic was terrible."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. My neighbour moved out."
+    }
+   ],
+   "session_13_date_time": "10:00 am on 14 March, 2023",
+   "session_14": [
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I fixed a shelf. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I tried a new cafe. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I slept badly."
+    }
+   ],
+   "session_14_date_time": "10:00 am on 15 March, 2023",
+   "session_15": [
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I tried a new cafe."
+    },
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I watched a match."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I fixed a shelf."
+    }
+   ],
+   "session_15_date_time": "10:00 am on 16 March, 2023",
+   "session_16": [
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I slept badly. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The meeting ran late. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I watched a match."
+    }
+   ],
+   "session_16_date_time": "10:00 am on 17 March, 2023",
+   "session_17": [
+    {
+     "speaker": "Bea",
+     "text": "My neighbour moved out. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I missed the bus."
+    },
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The market was crowded. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. Work was busy but fine."
+    }
+   ],
+   "session_17_date_time": "10:00 am on 18 March, 2023",
+   "session_18": [
+    {
+     "speaker": "Bea",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I finished a long book. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I called my cousin."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. Work was busy but fine."
+    },
+    {
+     "speaker": "Bea",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I slept badly."
+    }
+   ],
+   "session_18_date_time": "10:00 am on 19 March, 2023",
+   "session_19": [
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. My neighbour moved out."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I missed the bus. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I fixed a shelf."
+    },
+    {
+     "speaker": "Bea",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I slept badly."
+    },
+    {
+     "speaker": "Bea",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The market was crowded."
+    },
+    {
+     "speaker": "Bea",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    }
+   ],
+   "session_19_date_time": "10:00 am on 20 March, 2023"
+  },
+  "qa": [
+   {
+    "question": "What items does Bea collect?",
+    "answer": "cameras, jerseys, vinyl records, comics",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "Which places has Bea visited?",
+    "answer": "Lima, Osaka, Perth, Cairo",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What hobbies does Bea have?",
+    "answer": "pottery, cooking, running, painting, kayaking",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What pets does Bea have?",
+    "answer": "a cat named Miso and a parrot named Kiwi",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What foods does Bea like?",
+    "answer": "tamales, falafel, dumplings",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many hobbies does Bea have?",
+    "answer": "5",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many pets does Bea have?",
+    "answer": "2",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What does Bea collect besides cameras?",
+    "answer": "jerseys, vinyl records, comics",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What is Bea's first pet called?",
+    "answer": "Miso",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "Which places did Bea visit last year?",
+    "answer": "Lima, Osaka, Perth, Cairo",
+    "evidence": [],
+    "category": 4
+   }
+  ]
+ },
+ {
+  "sample_id": "synth-3",
+  "conversation": {
+   "session_1": [
+    {
+     "speaker": "Cyrus",
+     "text": "I collect model cars, sneakers and also cameras."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Last year I visited Kyoto and Osaka."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "My hobbies are painting, cooking and climbing."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I adopted a dog named Pixel and I often cook paella."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I collect jerseys too, and my other hobby is chess."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I have been to Oslo and Lima as well."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "My second pet is a rabbit named Clover and I like dumplings and pierogi."
+    },
+    {
+     "speaker": "Sam",
+     "text": "One more hobby: kayaking."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I finished a long book."
+    }
+   ],
+   "session_1_date_time": "10:00 am on 2 March, 2023",
+   "session_2": [
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The market was crowded."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. Traffic was terrible."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I cleaned the kitchen."
+    }
+   ],
+   "session_2_date_time": "10:00 am on 3 March, 2023",
+   "session_3": [
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I called my cousin."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. The meeting ran late."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I slept badly."
+    }
+   ],
+   "session_3_date_time": "10:00 am on 4 March, 2023",
+   "session_4": [
+    {
+     "speaker": "Cyrus",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. Traffic was terrible."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I once thought about visiting Oslo but cancelled."
+    }
+   ],
+   "session_4_date_time": "10:00 am on 5 March, 2023",
+   "session_5": [
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I tried a new cafe."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I called my cousin. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I finished a long book."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Traffic was terrible."
+    }
+   ],
+   "session_5_date_time": "10:00 am on 6 March, 2023",
+   "session_6": [
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "My neighbour moved out. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I finished a long book."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. Traffic was terrible."
+    }
+   ],
+   "session_6_date_time": "10:00 am on 7 March, 2023",
+   "session_7": [
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I fixed a shelf. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I fixed a shelf. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. We talked about a film."
+    }
+   ],
+   "session_7_date_time": "10:00 am on 8 March, 2023",
+   "session_8": [
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Work was busy but fine. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I cleaned the kitchen. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. My neighbour moved out."
+    }
+   ],
+   "session_8_date_time": "10:00 am on 9 March, 2023",
+   "session_9": [
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I finished a long book."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "My neighbour moved out. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I fixed a shelf."
+    }
+   ],
+   "session_9_date_time": "10:00 am on 10 March, 2023",
+   "session_10": [
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. We talked about a film."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Work was busy but fine. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I cleaned the kitchen. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. We talked about a film."
+    }
+   ],
+   "session_10_date_time": "10:00 am on 11 March, 2023",
+   "session_11": [
+    {
+     "speaker": "Cyrus",
+     "text": "I used to collect stamps, but not anymore."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I finished a long book."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. The meeting ran late."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I called my cousin. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. The meeting ran late."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I called my cousin."
+    }
+   ],
+   "session_11_date_time": "10:00 am on 12 March, 2023",
+   "session_12": [
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I called my cousin."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I fixed a shelf."
+    }
+   ],
+   "session_12_date_time": "10:00 am on 13 March, 2023",
+   "session_13": [
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "My neighbour moved out. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I missed the bus."
+    }
+   ],
+   "session_13_date_time": "10:00 am on 14 March, 2023",
+   "session_14": [
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I finished a long book."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I fixed a shelf. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I fixed a shelf."
+    }
+   ],
+   "session_14_date_time": "10:00 am on 15 March, 2023",
+   "session_15": [
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I cleaned the kitchen. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I cleaned the kitchen."
+    }
+   ],
+   "session_15_date_time": "10:00 am on 16 March, 2023",
+   "session_16": [
+    {
+     "speaker": "Cyrus",
+     "text": "I missed the bus. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I tried a new cafe. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The weather was strange today."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I fixed a shelf."
+    }
+   ],
+   "session_16_date_time": "10:00 am on 17 March, 2023",
+   "session_17": [
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The market was crowded. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I called my cousin. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I missed the bus."
+    }
+   ],
+   "session_17_date_time": "10:00 am on 18 March, 2023",
+   "session_18": [
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. Traffic was terrible."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. Work was busy but fine."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "We talked about a film. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "Traffic was terrible. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    }
+   ],
+   "session_18_date_time": "10:00 am on 19 March, 2023",
+   "session_19": [
+    {
+     "speaker": "Cyrus",
+     "text": "I slept badly. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I cleaned the kitchen. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I slept badly."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. The market was crowded."
+    },
+    {
+     "speaker": "Cyrus",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. The weather was strange today."
+    }
+   ],
+   "session_19_date_time": "10:00 am on 20 March, 2023"
+  },
+  "qa": [
+   {
+    "question": "What items does Cyrus collect?",
+    "answer": "model cars, sneakers, cameras, jerseys",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "Which places has Cyrus visited?",
+    "answer": "Kyoto, Osaka, Oslo, Lima",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What hobbies does Cyrus have?",
+    "answer": "painting, cooking, climbing, chess, kayaking",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What pets does Cyrus have?",
+    "answer": "a dog named Pixel and a rabbit named Clover",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What foods does Cyrus like?",
+    "answer": "paella, dumplings, pierogi",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many hobbies does Cyrus have?",
+    "answer": "5",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many pets does Cyrus have?",
+    "answer": "2",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What does Cyrus collect besides model cars?",
+    "answer": "sneakers, cameras, jerseys",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What is Cyrus's first pet called?",
+    "answer": "Pixel",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "Which places did Cyrus visit last year?",
+    "answer": "Kyoto, Osaka, Oslo, Lima",
+    "evidence": [],
+    "category": 4
+   }
+  ]
+ },
+ {
+  "sample_id": "synth-4",
+  "conversation": {
+   "session_1": [
+    {
+     "speaker": "Dana",
+     "text": "I collect cameras, model cars and also coins."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Last year I visited Perth and Lisbon."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My hobbies are pottery, chess and kayaking."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I adopted a rabbit named Clover and I often cook falafel."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I collect jerseys too, and my other hobby is climbing."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I have been to Kyoto and Lima as well."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My second pet is a dog named Pixel and I like ramen and paella."
+    },
+    {
+     "speaker": "Sam",
+     "text": "One more hobby: running."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. Traffic was terrible."
+    }
+   ],
+   "session_1_date_time": "10:00 am on 2 March, 2023",
+   "session_2": [
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I called my cousin."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. My neighbour moved out."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I watched a match. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The weather was strange today."
+    }
+   ],
+   "session_2_date_time": "10:00 am on 3 March, 2023",
+   "session_3": [
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I watched a match."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I fixed a shelf."
+    }
+   ],
+   "session_3_date_time": "10:00 am on 4 March, 2023",
+   "session_4": [
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. We talked about a film."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. We talked about a film."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. The weather was strange today."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I once thought about visiting Kyoto but cancelled."
+    }
+   ],
+   "session_4_date_time": "10:00 am on 5 March, 2023",
+   "session_5": [
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Traffic was terrible. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I watched a match."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I missed the bus."
+    }
+   ],
+   "session_5_date_time": "10:00 am on 6 March, 2023",
+   "session_6": [
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I watched a match. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I called my cousin."
+    }
+   ],
+   "session_6_date_time": "10:00 am on 7 March, 2023",
+   "session_7": [
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The weather was strange today."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I fixed a shelf."
+    }
+   ],
+   "session_7_date_time": "10:00 am on 8 March, 2023",
+   "session_8": [
+    {
+     "speaker": "Dana",
+     "text": "I watched a match. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I watched a match."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The meeting ran late."
+    }
+   ],
+   "session_8_date_time": "10:00 am on 9 March, 2023",
+   "session_9": [
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The meeting ran late. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I called my cousin."
+    }
+   ],
+   "session_9_date_time": "10:00 am on 10 March, 2023",
+   "session_10": [
+    {
+     "speaker": "Dana",
+     "text": "I missed the bus. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I fixed a shelf."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I finished a long book."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I missed the bus. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I missed the bus."
+    }
+   ],
+   "session_10_date_time": "10:00 am on 11 March, 2023",
+   "session_11": [
+    {
+     "speaker": "Dana",
+     "text": "I used to collect stamps, but not anymore."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I tried a new cafe."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. The weather was strange today."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I missed the bus."
+    }
+   ],
+   "session_11_date_time": "10:00 am on 12 March, 2023",
+   "session_12": [
+    {
+     "speaker": "Dana",
+     "text": "The weather was strange today. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I tried a new cafe."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I cleaned the kitchen."
+    }
+   ],
+   "session_12_date_time": "10:00 am on 13 March, 2023",
+   "session_13": [
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I slept badly."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. My neighbour moved out."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I watched a match. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I fixed a shelf."
+    }
+   ],
+   "session_13_date_time": "10:00 am on 14 March, 2023",
+   "session_14": [
+    {
+     "speaker": "Dana",
+     "text": "Work was busy but fine. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Traffic was terrible."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I finished a long book. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The market was crowded. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. Traffic was terrible."
+    }
+   ],
+   "session_14_date_time": "10:00 am on 15 March, 2023",
+   "session_15": [
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Traffic was terrible. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. My neighbour moved out."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I fixed a shelf. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. We talked about a film."
+    }
+   ],
+   "session_15_date_time": "10:00 am on 16 March, 2023",
+   "session_16": [
+    {
+     "speaker": "Dana",
+     "text": "I missed the bus. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. My neighbour moved out."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The weather was strange today."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The weather was strange today. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. The market was crowded."
+    }
+   ],
+   "session_16_date_time": "10:00 am on 17 March, 2023",
+   "session_17": [
+    {
+     "speaker": "Dana",
+     "text": "The meeting ran late. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. My neighbour moved out."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I tried a new cafe. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Dana",
+     "text": "We talked about a film. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. Work was busy but fine."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The meeting ran late. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. Work was busy but fine."
+    }
+   ],
+   "session_17_date_time": "10:00 am on 18 March, 2023",
+   "session_18": [
+    {
+     "speaker": "Dana",
+     "text": "The weather was strange today. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I missed the bus."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. The meeting ran late."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I slept badly."
+    },
+    {
+     "speaker": "Dana",
+     "text": "My neighbour moved out. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I cleaned the kitchen. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. My neighbour moved out."
+    }
+   ],
+   "session_18_date_time": "10:00 am on 19 March, 2023",
+   "session_19": [
+    {
+     "speaker": "Dana",
+     "text": "The market was crowded. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I slept badly. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Dana",
+     "text": "I called my cousin. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Dana",
+     "text": "The weather was strange today. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I fixed a shelf."
+    },
+    {
+     "speaker": "Dana",
+     "text": "Traffic was terrible. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I finished a long book."
+    }
+   ],
+   "session_19_date_time": "10:00 am on 20 March, 2023"
+  },
+  "qa": [
+   {
+    "question": "What items does Dana collect?",
+    "answer": "cameras, model cars, coins, jerseys",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "Which places has Dana visited?",
+    "answer": "Perth, Lisbon, Kyoto, Lima",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What hobbies does Dana have?",
+    "answer": "pottery, chess, kayaking, climbing, running",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What pets does Dana have?",
+    "answer": "a rabbit named Clover and a dog named Pixel",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What foods does Dana like?",
+    "answer": "falafel, ramen, paella",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many hobbies does Dana have?",
+    "answer": "5",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many pets does Dana have?",
+    "answer": "2",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What does Dana collect besides cameras?",
+    "answer": "model cars, coins, jerseys",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What is Dana's first pet called?",
+    "answer": "Clover",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "Which places did Dana visit last year?",
+    "answer": "Perth, Lisbon, Kyoto, Lima",
+    "evidence": [],
+    "category": 4
+   }
+  ]
+ },
+ {
+  "sample_id": "synth-5",
+  "conversation": {
+   "session_1": [
+    {
+     "speaker": "Eli",
+     "text": "I collect jerseys, postcards and also coins."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Last year I visited Kyoto and Osaka."
+    },
+    {
+     "speaker": "Eli",
+     "text": "My hobbies are birdwatching, kayaking and running."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I adopted a cat named Miso and I often cook tamales."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I collect sneakers too, and my other hobby is climbing."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I have been to Oslo and Perth as well."
+    },
+    {
+     "speaker": "Eli",
+     "text": "My second pet is a parrot named Kiwi and I like dumplings and ramen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "One more hobby: painting."
+    },
+    {
+     "speaker": "Eli",
+     "text": "We talked about a film. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The weather was strange today."
+    }
+   ],
+   "session_1_date_time": "10:00 am on 2 March, 2023",
+   "session_2": [
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I called my cousin. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I tried a new cafe."
+    }
+   ],
+   "session_2_date_time": "10:00 am on 3 March, 2023",
+   "session_3": [
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. We talked about a film."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The meeting ran late. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I fixed a shelf. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I fixed a shelf. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I tried a new cafe."
+    }
+   ],
+   "session_3_date_time": "10:00 am on 4 March, 2023",
+   "session_4": [
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I fixed a shelf. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. Traffic was terrible."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. We talked about a film."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I once thought about visiting Osaka but cancelled."
+    }
+   ],
+   "session_4_date_time": "10:00 am on 5 March, 2023",
+   "session_5": [
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I slept badly."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. Traffic was terrible."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The meeting ran late. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. We talked about a film."
+    }
+   ],
+   "session_5_date_time": "10:00 am on 6 March, 2023",
+   "session_6": [
+    {
+     "speaker": "Eli",
+     "text": "The meeting ran late. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The meeting ran late. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. I fixed a shelf."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I tried a new cafe."
+    }
+   ],
+   "session_6_date_time": "10:00 am on 7 March, 2023",
+   "session_7": [
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The meeting ran late. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. The meeting ran late."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I cleaned the kitchen. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. Traffic was terrible."
+    }
+   ],
+   "session_7_date_time": "10:00 am on 8 March, 2023",
+   "session_8": [
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I called my cousin."
+    },
+    {
+     "speaker": "Eli",
+     "text": "My neighbour moved out. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. The weather was strange today."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I cleaned the kitchen. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I finished a long book."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I cleaned the kitchen."
+    }
+   ],
+   "session_8_date_time": "10:00 am on 9 March, 2023",
+   "session_9": [
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I fixed a shelf."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I slept badly."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I called my cousin. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I finished a long book."
+    }
+   ],
+   "session_9_date_time": "10:00 am on 10 March, 2023",
+   "session_10": [
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I cleaned the kitchen. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "We talked about a film. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I called my cousin."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. We talked about a film."
+    }
+   ],
+   "session_10_date_time": "10:00 am on 11 March, 2023",
+   "session_11": [
+    {
+     "speaker": "Eli",
+     "text": "I used to collect stamps, but not anymore."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I called my cousin. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "We talked about a film. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Traffic was terrible. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I missed the bus."
+    }
+   ],
+   "session_11_date_time": "10:00 am on 12 March, 2023",
+   "session_12": [
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I fixed a shelf."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. I tried a new cafe."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Traffic was terrible. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I missed the bus."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The weather was strange today. The weather was strange today."
+    }
+   ],
+   "session_12_date_time": "10:00 am on 13 March, 2023",
+   "session_13": [
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. The meeting ran late."
+    },
+    {
+     "speaker": "Eli",
+     "text": "My neighbour moved out. I cleaned the kitchen."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I finished a long book."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. The meeting ran late."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I missed the bus."
+    }
+   ],
+   "session_13_date_time": "10:00 am on 14 March, 2023",
+   "session_14": [
+    {
+     "speaker": "Eli",
+     "text": "Traffic was terrible. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I slept badly."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I called my cousin. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. I cleaned the kitchen."
+    }
+   ],
+   "session_14_date_time": "10:00 am on 15 March, 2023",
+   "session_15": [
+    {
+     "speaker": "Eli",
+     "text": "I watched a match. The weather was strange today."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I watched a match. We talked about a film."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. I called my cousin."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. We talked about a film."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I tried a new cafe. I slept badly."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. We talked about a film."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Traffic was terrible. My neighbour moved out."
+    }
+   ],
+   "session_15_date_time": "10:00 am on 16 March, 2023",
+   "session_16": [
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I fixed a shelf. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. I finished a long book."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I fixed a shelf."
+    },
+    {
+     "speaker": "Eli",
+     "text": "Work was busy but fine. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. We talked about a film."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I fixed a shelf."
+    }
+   ],
+   "session_16_date_time": "10:00 am on 17 March, 2023",
+   "session_17": [
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. I fixed a shelf."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I called my cousin. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "We talked about a film. The market was crowded."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I slept badly. I finished a long book."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Traffic was terrible."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I missed the bus. The meeting ran late."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I missed the bus. I watched a match."
+    }
+   ],
+   "session_17_date_time": "10:00 am on 18 March, 2023",
+   "session_18": [
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "Work was busy but fine. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I fixed a shelf. I finished a long book."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I cleaned the kitchen. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I finished a long book. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The market was crowded. My neighbour moved out."
+    },
+    {
+     "speaker": "Sam",
+     "text": "My neighbour moved out. Work was busy but fine."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I fixed a shelf. The market was crowded."
+    }
+   ],
+   "session_18_date_time": "10:00 am on 19 March, 2023",
+   "session_19": [
+    {
+     "speaker": "Eli",
+     "text": "My neighbour moved out. Traffic was terrible."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I watched a match."
+    },
+    {
+     "speaker": "Eli",
+     "text": "The weather was strange today. Work was busy but fine."
+    },
+    {
+     "speaker": "Sam",
+     "text": "We talked about a film. I called my cousin."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I slept badly. I watched a match."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The market was crowded. The market was crowded."
+    },
+    {
+     "speaker": "Eli",
+     "text": "I called my cousin. I missed the bus."
+    },
+    {
+     "speaker": "Sam",
+     "text": "The meeting ran late. I tried a new cafe."
+    },
+    {
+     "speaker": "Eli",
+     "text": "We talked about a film. I fixed a shelf."
+    },
+    {
+     "speaker": "Sam",
+     "text": "I finished a long book. I slept badly."
+    }
+   ],
+   "session_19_date_time": "10:00 am on 20 March, 2023"
+  },
+  "qa": [
+   {
+    "question": "What items does Eli collect?",
+    "answer": "jerseys, postcards, coins, sneakers",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "Which places has Eli visited?",
+    "answer": "Kyoto, Osaka, Oslo, Perth",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What hobbies does Eli have?",
+    "answer": "birdwatching, kayaking, running, climbing, painting",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What pets does Eli have?",
+    "answer": "a cat named Miso and a parrot named Kiwi",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "What foods does Eli like?",
+    "answer": "tamales, dumplings, ramen",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many hobbies does Eli have?",
+    "answer": "5",
+    "evidence": [],
+    "category": 1
+   },
+   {
+    "question": "How many pets does Eli have?",
+    "answer": "2",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What does Eli collect besides jerseys?",
+    "answer": "postcards, coins, sneakers",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "What is Eli's first pet called?",
+    "answer": "Miso",
+    "evidence": [],
+    "category": 4
+   },
+   {
+    "question": "Which places did Eli visit last year?",
+    "answer": "Kyoto, Osaka, Oslo, Perth",
+    "evidence": [],
+    "category": 4
+   }
+  ]
+ }
+]

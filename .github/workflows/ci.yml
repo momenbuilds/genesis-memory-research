@@ -13,6 +13,6 @@ jobs:
       - name: Run offline tests
         run: python -m unittest discover -s tests -v
       - name: Compile Python sources
-        run: python -m compileall -q src phase14 sdk examples tests
+        run: python -m compileall -q src phase14 phase15 sdk examples tests
       - name: Run SDK example
         run: python examples/minimal_memory_sdk.py

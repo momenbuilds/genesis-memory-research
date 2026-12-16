@@ -4,8 +4,10 @@ Audited long-conversation memory research. This repository contains the code,
 frozen protocols, run records, negative results, proofs and draft paper for the
 Genesis memory project. It is a research log, not a product release.
 
-**Status:** Phase 14 (query-conditioned memory). The strongest validated system
-is Genesis v7; Phase-14 candidates did not pass their precommitted gates.
+**Status:** Phase 15 (representation granularity).  Sentence multi-vector
+memory improved exposed LoCoMo development questions (14→20/30 list, 28→34/48
+full) but failed a frozen synthetic held-out test (19→18/50).  **Genesis v7
+remains the strongest validated default.**
 
 ## What is actually demonstrated
 
@@ -16,6 +18,8 @@ is Genesis v7; Phase-14 candidates did not pass their precommitted gates.
 | same | RAG | 81/120 (67.5%) | 8,727 tok | paired 17–12, p=0.46 |
 | LoCoMo conv-41 dev (60 q) | v7 / Supermemory local | 44/60 / 44/60 | 1,635 / 2,603 | paired 5–5, p=1.0 |
 | Phase-14 dev (48 q, exposed) | v10 coverage compiler | offline gate failed | — | keep v7 |
+| Phase-15 dev list (30 q, exposed) | v11 sentence multi-vector | 20/30 vs v7 14/30 | 1.21× | paired 1/7, p=0.070 |
+| Phase-15 synthetic (50 q, frozen) | v11 router | 18/50 vs v7 19/50 | 2.47× | **not promoted** |
 
 No state-of-the-art or competitor-win claim is made. The frozen six were used
 for diagnosis after execution and are **not** an untouched confirmation set.
@@ -32,8 +36,10 @@ Phase 14 tested a query-conditioned compiler (point lookup, enumeration,
 temporal, composition) and simpler baselines. An offline gate required +10
 points of gold-item coverage at ≤1.5× context. The compiler reached 44.8% vs
 v7's 44.9%; fixed top-60 reached 51.9% but at 2.9× context. The gate failed, so
-no paid v10 run was advanced and v7 remains the default. Full records:
-`phase14/OFFLINE_RESULTS.md`.
+no paid v10 run was advanced.  Phase 15 then tested sentence multi-vector
+indexing: strong on exposed development list questions, but it failed the
+frozen synthetic held-out gate, so v7 remains the default.  Records:
+`phase14/OFFLINE_RESULTS.md`, `phase15/REPRESENTATION_GRANULARITY_RESEARCH.md`.
 
 ## Repository layout
 
@@ -56,7 +62,10 @@ python -m unittest discover -s tests -q
 python examples/minimal_memory_sdk.py
 ```
 
-Full benchmark reproduction needs a Node/Bun checkout of
+For the production v7 architecture, see `MODELS.md` and the Phase-13
+MemoryBench patch (`phase13/memorybench_patch/`); the harness is a sibling
+checkout, not vendored.  The Phase-15 multi-vector arm is implemented in
+`phase15/representations/` and evaluated by `phase15/paid_full_router.py`.  Full benchmark reproduction needs a Node/Bun checkout of
 [MemoryBench](https://github.com/supermemoryai/memorybench), an Experiential
 Labs key (`EXPLABS_API_KEY`), and cached datasets. The key is read from the
 environment and never stored.

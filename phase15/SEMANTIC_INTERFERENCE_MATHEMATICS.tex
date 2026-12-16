@@ -1,0 +1,104 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\title{Semantic Interference and Representation Granularity\\\large A restricted analysis for Project Genesis Phase 15}
+\author{Genesis research log}
+\begin{document}
+\maketitle
+
+\section{Scope}
+This note isolates one mechanism: a turn that contains several independent facts
+may be a worse retrieval unit than its constituent facts.  The model is
+deliberately restricted.  Real neural embeddings are not additive, facts are not
+orthogonal, and negation/context can make a ``fact'' inseparable from its
+sentence.  The propositions below are conditional statements, not claims about
+any particular encoder.
+
+\section{Additive orthogonal model}
+
+\begin{definition}
+Let $f_1,\dots,f_n\in\mathbb R^d$ be orthonormal fact vectors and $q=f_k$ a
+unit query.  A turn $t$ carries a nonempty set $S_t\subseteq\{1,\dots,n\}$ of
+facts and is represented by
+\[
+v_t=\frac{1}{\sqrt{|S_t|}}\sum_{i\in S_t} f_i .
+\]
+A sentence view that isolates fact $i$ is represented by $f_i$.
+Similarity is the inner product; retrieval ranks by similarity.
+\end{definition}
+
+\begin{proposition}[Turn dilution]
+If $k\in S_t$, then $\langle q,v_t\rangle=1/\sqrt{|S_t|}$; a single-fact turn
+has similarity $1$.  Adding any unrelated orthogonal fact to a turn strictly
+decreases its query similarity and therefore can move it below a distractor
+turn that contains one unrelated fact but has higher query similarity under a
+non-orthogonal perturbation.
+\end{proposition}
+\begin{proof}
+Orthogonality gives $\langle f_k,f_i\rangle=\delta_{ki}$; only the $f_k$ term
+survives.  The coefficient is $1/\sqrt{|S_t|}$, strictly decreasing in
+$|S_t|$.  The ranking statement follows by comparing this value with the
+distractor's score.
+\end{proof}
+
+\begin{corollary}[Sentence views remove dilution in the model]
+If every fact is isolated in its own view, the view score for $f_k$ is $1$
+regardless of how many other facts occur in the source turn.  With a budget of
+$b$ views, a fact is retrieved whenever its view is in the top $b$; the
+turn-level dilution term disappears.
+\end{corollary}
+
+\begin{proposition}[Redundancy and expected completeness]
+Suppose a fact occurs in $r$ independently ranked views and each view is
+retrieved with probability $p$.  Then
+\[
+\Pr[\text{at least one copy retrieved}]=1-(1-p)^r,
+\]
+which is increasing in $r$ but with diminishing returns; the index and scan
+cost grow with $r$.
+\end{proposition}
+\begin{proof}
+Independence gives $(1-p)^r$ for missing all copies; complement.
+\end{proof}
+
+\section{What the model does not imply}
+
+\begin{proposition}[Collision impossibility]
+If a representation map $\phi$ satisfies $\phi(x)=\phi(y)$ for two distinct
+facts $x\ne y$, no selection rule that sees only $\phi(x),\phi(y)$ and source
+ids can distinguish them.  Finer splitting of the same text does not create
+information that the representation has erased.
+\end{proposition}
+\begin{proof}
+The retrieval policy is a function of the equal representations; its output is
+identical on both, so one of the two facts must be missed or both returned
+together.  Provenance says where the text came from, not which meaning is
+intended.
+\end{proof}
+
+\begin{proposition}[Negation/context counterexample]
+Let $x$ and $\neg x$ have the same bag-of-words representation, as in ``I like
+X'' and ``I do not like X'' after stop-word removal.  A sentence or proposition
+view that removes the negation marker collides them; decomposition can
+increase false positives rather than improve evidence recall.
+\end{proposition}
+
+\noindent Consequently, a decomposition claim must specify the fact extractor,
+the treatment of negation/modality/temporal scope, and the embedding model.
+Our Phase-15 implementation uses rule-based clause splitting and therefore
+does not satisfy the orthogonality assumptions; its empirical result is
+reported separately and is not a test of the theorem's conclusion.
+
+\section{Operational consequence}
+The useful prediction is conditional: if (i) facts are near-orthogonal in the
+encoder, (ii) the extractor isolates them without destroying negation or
+temporal scope, and (iii) the reader can use the recovered facts, then
+multi-view indexing can reduce interference at the cost of more index entries
+and a larger candidate set.  Phase 15 found the first two conditions only
+partially satisfied on LoCoMo development data and no end-to-end gain on a
+procedural held-out set; the model explains why the mechanism can work, not why
+it must.
+\end{document}

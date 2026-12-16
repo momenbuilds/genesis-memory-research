@@ -23,7 +23,8 @@ for covering the fact it supports.
 \begin{definition}[Turn-proxy coverage]
 For weights $w_a\ge0$, define
 $\widehat C(S)=\sum_{a\in E(q)} w_a\,\mathbf 1[\operatorname{supp}(a)\cap S\ne\varnothing]$.
-The \emph{full item-coverage event} is $\widehat C(S)=\sum_a w_a$.
+The \emph{full item-coverage event} is $\widehat C(S)=\sum_a w_a$; it is
+covering every item with $w_a>0$. Items with zero weight are unconstrained.
 At deployment $E(q)$ and $\operatorname{supp}(a)$ are unknown; any computable
 objective replaces them by an estimate $\widehat E(q)$, and a guarantee for the
 estimate is not a guarantee for true answer completeness.
@@ -56,16 +57,21 @@ costs, reducing from max coverage gives NP-hardness, and the unit-cost proof
 does not apply because marginal gain per unit cost need not diminish.
 \end{proof}
 
-\begin{proposition}[Illustrative decay under strong assumptions]
-\emph{Assume} a top-$k$ retriever covers each item independently with the same
-probability $p$, and that draws are uniform and independent.  Then
-$\Pr[\widehat C(S)=\sum_a w_a]=p^{|E(q)|}$ and the expected number of
-independent draws to cover all items is $|E(q)|H_{|E(q)|}$ (coupon collector).
-For $m=5$ and $p=0.8$ this gives $0.33$.
+\begin{proposition}[Independently covered items]
+\emph{Assume} a retriever returns a fixed set of $m$ items and each item is
+covered independently with the same probability $p$.  Then the full-coverage
+probability is $p^m$; for $m=5$, $p=0.8$, it is $0.33$.
 \end{proposition}
-\noindent These are assumptions, not properties of dense retrieval.  Real
+
+\begin{proposition}[Coupon collector: a different model]
+\emph{Assume} independent uniform draws with replacement from $m$ item types,
+and ask for the number of draws until every type has appeared.  The expected
+number is $mH_m$.  This is \emph{not} the same experiment as independent
+per-item coverage of a fixed set, and it requires uniform sampling.
+\end{proposition}
+\noindent Neither proposition is a property of dense retrieval.  Real
 retrieval is dependent across turns, heterogeneous across items, and
-non-uniform; the calculation only illustrates why full coverage can decay
+non-uniform; the calculations only illustrate why full coverage can decay
 quickly with list length.
 
 \paragraph{Consequence.}
@@ -76,7 +82,7 @@ shows exactly this: of 34 v7 errors, 12 are list/count questions, and in all
 (average 1.7 of 3.4).  Hit@$k$ on those same questions is not the relevant
 statistic; coverage is.
 
-\section{A coverage-complete selection rule}
+\section{A heuristic coverage-oriented selection rule}
 
 For a query with entity terms $T(q)$ (persons, places, objects), select
 \[
@@ -99,12 +105,15 @@ cost below the RAG baseline's $\approx 9{,}000$ tokens.
 
 \section{Date-granularity corollary}
 
-If the gold answer is an interval $I$ at granularity $g$ (day, week, month),
-a prediction $\hat I$ is correct only if $\hat I\subseteq I$ (or the judge's
-explicit off-by-one allowance).  A coarse answer (month when week is asked)
-is not a rounding error; it is a set mismatch.  This predicts that temporal
-errors cluster at the coarsest granularity, which Phase 13 observes: most
-temporal misses are one week or one month early/late relative to the memory's
-own date prefix.
+Correctness of a temporal answer is task-defined.  One benchmark may accept
+any prediction whose interval intersects the gold interval, another may require
+containment at the asked granularity, and another allows an explicit
+off-by-one tolerance.  Under a containment rule, if the gold answer is an
+interval $I$ at granularity $g$ and the prediction is $\hat I$, the prediction
+is correct only if $\hat I\subseteq I$ (or the judge's stated tolerance).  A
+coarse answer (month when week is asked) can then be a set mismatch rather
+than rounding.  Phase 13 observed temporal misses concentrated at one
+week/month offsets, but the appropriate acceptance rule must be read from the
+benchmark, not assumed universal.
 
 \end{document}
