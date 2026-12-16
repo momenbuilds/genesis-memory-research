@@ -1,3 +1,6 @@
+c894eef Phase 12: fix initial-state certificate, correct coding/entropy and bit complexity, local CPU embeddings, conv-42 baselines, final claims and archive
+86bde83 Phase 11: refresh review package README
+b1fd92b Refresh git log
 8d8f3ce Phase 11: correct Fano/certificate/matrix claims, add regression tests, latency/index study, independent split, self-contained reproduction
 26d8a6b Phase 10: record exact logged call counts in handoff and ledger
 0ed0717 Phase 10: matched 40-question Supermemory comparison over existing store; no re-ingestion
@@ -38,3 +41,5 @@ e92f86e Lock matched CoT controls including adaptive and aggregation
 31aa8c4 Add git log to package
 36074cd Add review package README
 2208f6f Phase 4: results, derivations, references, beginner notes, handoff
+3777e0f Phase 4: LongMemEval-S harness, official-style judge, baselines, analysis, figures
+81ca88f Phase 4: corrected segment-tree complexity (matvec apply), cached Experiential Labs client, BM25/dense/hybrid retrieval
