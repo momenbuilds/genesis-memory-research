@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Genesis: long-conversation memory, measured honestly. Final matched comparison: Genesis v7 154 of 200; Supermemory 159 of 200; p = 0.42; 39 percent less context.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#101828"/>
+      <stop offset="1" stop-color="#0F1B2D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.65">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="26" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="26" fill="url(#glow)"/>
+
+  <rect x="64" y="62" width="262" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <circle cx="82" cy="77" r="4" fill="#5EEAD4"/>
+  <text x="96" y="82" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#A7F3D0">OPEN RESEARCH · FINAL REPORT</text>
+
+  <text x="62" y="165" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="82" font-weight="800" letter-spacing="-3" fill="#F8FAFC">Genesis</text>
+  <text x="66" y="213" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="650" fill="#E2E8F0">Long-conversation memory, measured honestly.</text>
+  <text x="66" y="252" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" fill="#94A3B8">A compact dense-turn memory system — tested head-to-head against</text>
+  <text x="66" y="276" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" fill="#94A3B8">self-hosted Supermemory on all 10 LoCoMo conversations.</text>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="66" y="318" width="132" height="58" rx="12" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="80" y="339" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">GENESIS v7</text>
+    <text x="80" y="363" font-size="17" font-weight="750" fill="#5EEAD4">154 / 200</text>
+
+    <rect x="208" y="318" width="136" height="58" rx="12" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="222" y="339" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">SUPERMEMORY</text>
+    <text x="222" y="363" font-size="17" font-weight="750" fill="#C7D2FE">159 / 200</text>
+
+    <rect x="354" y="318" width="116" height="58" rx="12" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="368" y="339" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">PAIRED TEST</text>
+    <text x="368" y="363" font-size="17" font-weight="750" fill="#E2E8F0">p = 0.42</text>
+
+    <rect x="480" y="318" width="126" height="58" rx="12" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="494" y="339" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">CONTEXT</text>
+    <text x="494" y="363" font-size="17" font-weight="750" fill="#5EEAD4">−39%</text>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="668" y="52" width="466" height="316" rx="20" fill="#0A1222" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  </g>
+  <text x="696" y="86" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">RAW CONVERSATION TURNS</text>
+
+  <g>
+    <rect x="696" y="104" width="198" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="704" y="112" width="46" height="18" rx="6" fill="#6366F1" fill-opacity="0.38"/>
+    <text x="713" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#C7D2FE">05-08</text>
+    <rect x="758" y="114" width="86" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.62"/>
+    <rect x="758" y="125" width="116" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.38"/>
+
+    <rect x="696" y="146" width="198" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="704" y="154" width="46" height="18" rx="6" fill="#6366F1" fill-opacity="0.32"/>
+    <text x="713" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#C7D2FE">06-12</text>
+    <rect x="758" y="156" width="104" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.56"/>
+    <rect x="758" y="167" width="70" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.36"/>
+
+    <rect x="696" y="188" width="198" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="704" y="196" width="46" height="18" rx="6" fill="#6366F1" fill-opacity="0.28"/>
+    <text x="713" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#C7D2FE">07-03</text>
+    <rect x="758" y="198" width="72" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.52"/>
+    <rect x="758" y="209" width="108" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.34"/>
+
+    <rect x="696" y="230" width="198" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="704" y="238" width="46" height="18" rx="6" fill="#14B8A6" fill-opacity="0.45"/>
+    <text x="713" y="251" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#99F6E4">08-19</text>
+    <rect x="758" y="240" width="96" height="5" rx="2.5" fill="#5EEAD4" fill-opacity="0.72"/>
+    <rect x="758" y="251" width="122" height="5" rx="2.5" fill="#5EEAD4" fill-opacity="0.40"/>
+
+    <rect x="696" y="272" width="198" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="704" y="280" width="46" height="18" rx="6" fill="#6366F1" fill-opacity="0.24"/>
+    <text x="713" y="293" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#C7D2FE">09-02</text>
+    <rect x="758" y="282" width="80" height="5" rx="2.5" fill="#CBD5E1" fill-opacity="0.46"/>
+    <rect x="758" y="293" width="58" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.30"/>
+  </g>
+
+  <g fill="none" stroke="#5EEAD4" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="4 4">
+    <path d="M894 121 C 928 121, 930 150, 954 165"/>
+    <path d="M894 163 C 928 163, 930 170, 954 179"/>
+    <path d="M894 205 C 928 205, 930 196, 954 194"/>
+    <path d="M894 247 C 928 247, 930 224, 954 209"/>
+    <path d="M894 289 C 928 289, 930 252, 954 223"/>
+  </g>
+
+  <rect x="956" y="112" width="154" height="220" rx="14" fill="#0F766E" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.50"/>
+  <text x="974" y="142" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="750" letter-spacing="1.1" fill="#99F6E4">TOP-30</text>
+  <text x="974" y="161" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="750" letter-spacing="1.1" fill="#99F6E4">COMPACT</text>
+  <text x="974" y="180" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="750" letter-spacing="1.1" fill="#99F6E4">CONTEXT</text>
+  <rect x="974" y="198" width="118" height="5" rx="2.5" fill="#5EEAD4" fill-opacity="0.72"/>
+  <rect x="974" y="212" width="96" height="5" rx="2.5" fill="#5EEAD4" fill-opacity="0.46"/>
+  <rect x="974" y="226" width="108" height="5" rx="2.5" fill="#5EEAD4" fill-opacity="0.34"/>
+  <text x="974" y="291" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#F0FDFA">1,605</text>
+  <text x="974" y="310" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#99F6E4">tokens / question</text>
+
+  <text x="698" y="335" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#64748B">no extraction · raw turns preserved · deterministic provenance</text>
+</svg>
