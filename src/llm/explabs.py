@@ -8,6 +8,7 @@ the ledger. A hard budget guard refuses calls that would exceed the configured
 cap.
 """
 import json
+import math
 import os
 import time
 import urllib.error
@@ -37,6 +38,11 @@ EMBED_PRICES = {  # USD per 1M input tokens
 }
 
 BUDGET_USD = float(os.environ.get("GENESIS_BUDGET_USD", "19.44"))
+# Separately billed coding-agent inference, reconciled against the owner's
+# authorization. Subtracted from the local ledger cap so the reconciled total
+# still fits the absolute budget.
+BASE_ADJUSTMENT_USD = float(os.environ.get("GENESIS_LEDGER_ADJUSTMENT_USD",
+                                           "0.1298"))
 
 
 def _key():
@@ -71,10 +77,38 @@ def _post(url, payload, tries=4):
 
 
 def _guard(extra_cost=0.0):
-    tot = cache.ledger_total()["cost_usd"]
-    if tot + extra_cost > BUDGET_USD:
+    tot = cache.ledger_total()["cost_usd"] + cache.outstanding_usd()
+    if tot + extra_cost > BUDGET_USD - BASE_ADJUSTMENT_USD:
         raise RuntimeError(f"budget guard: spent {tot:.4f} + {extra_cost:.4f} > "
-                           f"{BUDGET_USD:.2f} USD")
+                           f"{BUDGET_USD - BASE_ADJUSTMENT_USD:.4f} USD")
+
+
+def _limit():
+    """Local ledger cap: configured budget minus the reconciliation offset."""
+    return BUDGET_USD - BASE_ADJUSTMENT_USD
+
+
+def _safe_price(model):
+    """Price for budgeting. Unknown models use the most expensive known rate."""
+    if model in PRICES:
+        return PRICES[model]
+    return (max(p[0] for p in PRICES.values()),
+            max(p[1] for p in PRICES.values()))
+
+
+def _estimate_chat(model, messages, max_tokens):
+    """Conservative upper bound. ~1.5 chars/token over-reserves on purpose."""
+    chars = sum(len(m.get("content") if isinstance(m.get("content"), str)
+                     else str(m.get("content"))) for m in messages)
+    pt = math.ceil(chars / 1.5) + 4 * len(messages)
+    pin, pout = _safe_price(model)
+    return pt / 1e6 * pin + max_tokens / 1e6 * pout
+
+
+def _estimate_embed(model, texts):
+    chars = sum(len(t) if isinstance(t, str) else len(str(t)) for t in texts)
+    pt = math.ceil(chars / 1.5)
+    return pt / 1e6 * EMBED_PRICES.get(model, max(EMBED_PRICES.values()))
 
 
 def chat(model, messages, max_tokens=512, temperature=0.0, reasoning=None):
@@ -88,28 +122,32 @@ def chat(model, messages, max_tokens=512, temperature=0.0, reasoning=None):
         cached = dict(cached)
         cached["cached"] = True
         return cached
-    _guard()
-    resp = _post(CHAT, payload)
-    usage = resp.get("usage", {})
-    pt = usage.get("prompt_tokens", 0) or 0
-    ct = usage.get("completion_tokens", 0) or 0
-    pin, pout = PRICES.get(model, (0.0, 0.0))
-    cost = pt / 1e6 * pin + ct / 1e6 * pout
-    if "cost" in usage and isinstance(usage["cost"], (int, float)):
-        cost = max(cost, float(usage["cost"]))
-    msg = (resp.get("choices") or [{}])[0].get("message", {}) or {}
-    val = {
-        "model": model,
-        "content": msg.get("content"),
-        "reasoning_content": msg.get("reasoning_content"),
-        "finish_reason": (resp.get("choices") or [{}])[0].get("finish_reason"),
-        "prompt_tokens": pt, "completion_tokens": ct, "cost_usd": cost,
-        "cached": False,
-    }
-    cache.put("chat", payload, val)
-    cache.ledger_append({"kind": "chat", "model": model, "prompt_tokens": pt,
-                         "completion_tokens": ct, "cost_usd": cost,
-                         "ts": time.time()})
+    rid = cache.reserve_within(
+        _estimate_chat(model, messages, max_tokens), _limit())
+    try:
+        resp = _post(CHAT, payload)
+        usage = resp.get("usage", {})
+        pt = usage.get("prompt_tokens", 0) or 0
+        ct = usage.get("completion_tokens", 0) or 0
+        pin, pout = PRICES.get(model, (0.0, 0.0))
+        cost = pt / 1e6 * pin + ct / 1e6 * pout
+        if "cost" in usage and isinstance(usage["cost"], (int, float)):
+            cost = max(cost, float(usage["cost"]))
+        msg = (resp.get("choices") or [{}])[0].get("message", {}) or {}
+        val = {
+            "model": model,
+            "content": msg.get("content"),
+            "reasoning_content": msg.get("reasoning_content"),
+            "finish_reason": (resp.get("choices") or [{}])[0].get("finish_reason"),
+            "prompt_tokens": pt, "completion_tokens": ct, "cost_usd": cost,
+            "cached": False,
+        }
+        cache.put("chat", payload, val)
+        cache.ledger_append({"kind": "chat", "model": model, "prompt_tokens": pt,
+                             "completion_tokens": ct, "cost_usd": cost,
+                             "ts": time.time()})
+    finally:
+        cache.release(rid)
     return val
 
 
@@ -128,22 +166,25 @@ def embed(texts, model="text-embedding-3-small"):
         else:
             vecs.append(c)
     if missing:
-        _guard()
-        resp = _post(EMBED, {"model": model, "input": missing})
-        data = resp.get("data", [])
-        usage = resp.get("usage", {})
-        tok = usage.get("prompt_tokens") or usage.get("total_tokens") or 0
-        cost = tok / 1e6 * EMBED_PRICES.get(model, 0.0)
-        if isinstance(usage.get("cost"), (int, float)):
-            cost = max(cost, float(usage["cost"]))
-        by_index = {d["index"]: d["embedding"] for d in data}
-        for k, idx in enumerate(miss_idx):
-            vec = by_index.get(k)
-            if vec is None:
-                raise RuntimeError("embedding response missing index")
-            vecs[idx] = vec
-            cache.put("embed:" + model, missing[k], vec)
-        cache.ledger_append({"kind": "embed", "model": model,
-                             "prompt_tokens": tok, "cost_usd": cost,
-                             "ts": time.time()})
+        rid = cache.reserve_within(_estimate_embed(model, missing), _limit())
+        try:
+            resp = _post(EMBED, {"model": model, "input": missing})
+            data = resp.get("data", [])
+            usage = resp.get("usage", {})
+            tok = usage.get("prompt_tokens") or usage.get("total_tokens") or 0
+            cost = tok / 1e6 * EMBED_PRICES.get(model, 0.0)
+            if isinstance(usage.get("cost"), (int, float)):
+                cost = max(cost, float(usage["cost"]))
+            by_index = {d["index"]: d["embedding"] for d in data}
+            for k, idx in enumerate(miss_idx):
+                vec = by_index.get(k)
+                if vec is None:
+                    raise RuntimeError("embedding response missing index")
+                vecs[idx] = vec
+                cache.put("embed:" + model, missing[k], vec)
+            cache.ledger_append({"kind": "embed", "model": model,
+                                 "prompt_tokens": tok, "cost_usd": cost,
+                                 "ts": time.time()})
+        finally:
+            cache.release(rid)
     return vecs

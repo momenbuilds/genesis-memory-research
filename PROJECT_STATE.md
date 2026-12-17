@@ -1,4 +1,4 @@
-# PROJECT_STATE — Genesis (updated 2026-12-16, Phase 17)
+# PROJECT_STATE — Genesis (updated 2026-12-17, Phase 18 in progress)
 
 Compact resume file. Read this first, then `PHASE_12_HANDOFF.md` and
 `phase12/CLAIMS_REGISTER.md`. Historical detail: `PHASE_2..11_HANDOFF.md`.
@@ -14,7 +14,60 @@ default; v11/v12 unconfirmed; sealed LongMemEval-S not opened. Phase-17 spend
 0.9028 (Stage-B cap exceeded by .1528; recorded). Ledger 8.4387; reconciled
 8.5685. Read `PHASE_17_HANDOFF.md`.
 
-## Prior milestone## Prior milestone## Prior milestone## Prior milestone
+## Phase 18 (in progress)
+
+Diagnostics (run record `phase17/results/extraction_diagnostics.json`, code
+`d9a4cc5`, cap \$0.20): prior extraction failure was **output-budget
+starvation, not task incapacity**. `D1` DeepSeek `reasoning="none"`,
+`max_tokens=2000`, array output: 5/5 parse, 25 facts, support/speaker 1.00,
+1597 completion tokens, \$0.00044/turn. `D2` reasoning="high"+6000: 35 facts
+but 4x cost (\$0.02474). `D3` Haiku 3000 array: 33 facts, support 32,
+\$0.00427. `D4` Haiku JSONL 2600: 28 facts, \$0.00402. `D5` 10-turn batch:
+0/10 parse (`finish_reason=length`) — rejected. Chosen arm-C extractor:
+D1 config; 555-turn eval projected ≈\$0.25 (Haiku ≈\$0.47). Cash increment was
+\$0.00603 (cached reruns); the \$0.064545 in the run record includes
+\$0.033357 spent before it started. Caveat: `assess()` support is an object
+substring check, not semantic entailment — usefulness must be proven in the
+tournament, with raw-turn fallback.
+
+Reservation accounting: `reserve_within`/`release` verified correct by
+rid in an isolated cache (cap message and release both correct); the lingering
+\$0.001365 outstanding is an orphan from a killed process and expires by TTL
+(900 s), not a leak. Outstanding must be 0 before arm-C spend.
+
+Smoke run `smoke-gf-1` (arm C, `--runs-dir /tmp/genesis-facts-smoke`): first
+`--force` attempt hit the 900 s timeout mid-ingest; resume without `--force`
+finished ingest+indexing for the checkpoint's existing target set, then sat
+CPU-bound (~107%) at ~20 GiB RSS rewriting the 869 MB checkpoint with no phase
+progress. Root cause is the `CheckpointManager.save()` promise queue serially
+re-serializing the whole checkpoint (`JSON.stringify(..., null, 2)` per queued
+save), not a hidden phase — `Orchestrator.ingest` runs `["ingest","indexing"]`
+only. Resumed run also proved the checkpoint is permanently capped: an old
+checkpoint without a stored limit targets only already-started questions
+(`Only processing 758 already-started questions`), so it can never reach 1986.
+Process killed; `smoke-gf-1` recorded as capped at 758 questions
+(conv-26/30/41/42 complete, conv-43 1/242, conv-44..50 unstarted). Scope-correct
+smoke needs a fresh run id.
+
+Arm-C probe (`/tmp/arm-c-probe.ts`, in-process, conv-26, warm embed cache,
+spend ≈\$0): ingest 1381 ms → `factChunks 1707` in `${containerTag}::facts`,
+`rawChunks 419` in `${containerTag}`, `documentIds 2126` (1707+419). Search
+path verified: all 4 sample questions (`research?`, `LGBTQ?`, `identity?`,
+`camping?`) took the **fact branch, zero fallback**; top scores 0.625 / 0.853 /
+0.616 / 0.810 vs gate 0.30. Top-1 correctness 3/4; `What did Caroline research?`
+returned `...is going to do some research` (0.625) at rank 1 with the true
+`Caroline is researching adoption agencies` (0.499) at rank 2 — real but
+recoverable recall@1 miss, answer present at k=5. Noise query `zzzz-no-such-term`
+top 0.255 < 0.30 gate ⇒ default search would fall back to raw. All results
+expose `.content` string ⇒ reader prompt compatible. Latency: cold query
+~0.7–1.5 s (embedding API), warm 6–8 ms; ingest warm 1.4 s. Retrieval/gate
+behaviour now proven; no tuning done on results.
+
+Next: fresh-id scope-correct smoke (or reduced-scope in-process) still gated by
+`CheckpointManager.save()` bloat (owner approval to fix); self-hosted
+Supermemory on `localhost:6767`; record/commit only on owner instruction.
+
+## Prior milestone
 
 **Phase 13 complete on branch `deepseek-phase13` (from Phase 12).**
 Frozen six: v7 86/120 (71.7%), hybrid 80/120 (66.7%), RAG 81/120 (67.5%).
