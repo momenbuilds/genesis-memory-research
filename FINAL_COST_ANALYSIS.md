@@ -45,7 +45,7 @@ $0.1298 historical adjustment) by $0.782. No further paid calls are planned.
 - Supermemory ingestion: ~$7.93 for 203 newly submitted session documents
   (≈$0.039/doc) in this environment, on top of the earlier store build for
   the existing 69 documents. Genesis v7 extraction cost is $0; turn embeddings
-  use `text-embedding-3-small` at $0.02/M tokens (≈$0.003 for 5,582 turns, and
+  use `text-embedding-3-small` at $0.02/M tokens (≈$0.003 for 5,882 turns, and
   effectively $0 incrementally from the cache).
 - Storage: Supermemory encrypted data directory 42 MB (426 MB including bundled
   runtime/models); Genesis embedding cache 321 MB for 7,782 vectors (shared

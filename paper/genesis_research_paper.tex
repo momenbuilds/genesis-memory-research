@@ -1,5 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
 \usepackage{amsmath,amssymb,amsthm,booktabs,longtable}
 \usepackage{hyperref}
 \newtheorem{proposition}{Proposition}
@@ -113,6 +114,12 @@ $p=0.625$); single-hop 4/4 vs 4/4; list/count 15/28 (53.6\%) vs 17/28
 (Genesis--Supermemory): 17--17, 18--20, 16--16, 15--16, 11--10, 14--14,
 13--14, 19--19, 15--16, 16--17.
 
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../assets/benchmark_accuracy.pdf}
+\caption{Final matched accuracy on all ten LoCoMo conversations (200 questions). Exact counts, subgroup accuracy and paired sign-test p-values; the overall difference is not significant.}
+\end{figure}
 \paragraph{Interpretation.} The data are consistent with parity on accuracy.
 Supermemory has a small nominal accuracy advantage and a large query-speed
 advantage (local embeddings versus remote dense embeddings), while Genesis
@@ -184,6 +191,12 @@ independently covered items follow a coupon-collector model.
 \end{itemize}
 All corrected statements are checked by the offline test suite (70 tests).
 
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../assets/benchmark_costs.pdf}
+\caption{Context, retrieval latency, query cost and store-build cost for the final 200-question comparison. Counter values and costs are from the experimental ledger and archived run records.}
+\end{figure}
 \section{Costs and limitations}
 Final raw ledger: \$18.7878 (calls tracked by the proxy). Adding the
 historical \$0.1298 gives a reconciled \$18.9176, below the \$19.6995

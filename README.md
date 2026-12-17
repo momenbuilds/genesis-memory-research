@@ -1,11 +1,7 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Genesis — long-conversation memory, measured honestly. Final matched comparison: Genesis v7 154/200, Supermemory 159/200, p = 0.42, 39% less context." width="100%">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/status-final%20report-0f766e?style=flat-square" alt="Status: final report">
   <img src="https://img.shields.io/badge/offline%20tests-70%20passing-16a34a?style=flat-square" alt="70 offline tests passing">
-  <img src="https://img.shields.io/badge/benchmark-LoCoMo%20·%2010%20conversations%20·%20200%20questions-4f46e5?style=flat-square" alt="LoCoMo 10 conversations, 200 questions">
+  <img src="https://img.shields.io/badge/benchmark-LoCoMo%20·%2010%20conversations%20·%20200%20questions-14665C?style=flat-square" alt="LoCoMo 10 conversations, 200 questions">
   <img src="https://img.shields.io/badge/license-all%20rights%20reserved-64748b?style=flat-square" alt="License: all rights reserved">
   <a href="genesis_research_paper.pdf"><img src="https://img.shields.io/badge/paper-PDF-b91c1c?style=flat-square" alt="Read the paper"></a>
 </p>
@@ -37,7 +33,7 @@ The final result is simple: **a statistical tie on accuracy, with very different
 > raw source turn with provenance.
 
 <p align="center">
-  <img src="assets/results.svg" alt="Final scoreboard: Genesis v7 77.0% vs Supermemory 79.5% across 200 questions, a statistical tie, and 39% fewer context tokens for Genesis." width="100%">
+  <img src="assets/benchmark_accuracy.svg" alt="Final benchmark accuracy chart: Genesis v7 154/200 and Supermemory 159/200 overall, with subgroup counts and paired p-values." width="100%">
 </p>
 
 ## The architecture: small on purpose
@@ -47,7 +43,7 @@ Instead of rewriting turns into extracted facts, v7 keeps every turn intact, emb
 speaker, retrieves the top 30 by dense similarity, and hands the reader a compact block of evidence.
 
 <p align="center">
-  <img src="assets/architecture.svg" alt="Genesis v7 architecture: ingest raw turns as [date] Speaker: text, embed with text-embedding-3-small, retrieve top 30 by dense cosine, render compact context (1,605 tokens per question), answer with the unchanged reader and judge." width="100%">
+  <img src="assets/architecture.svg" alt="Genesis v7 evaluated pipeline and matched comparison setup: dataset, ingest, embed, retrieve, render and answer, plus Supermemory verification and protocol details." width="100%">
 </p>
 
 1. **Ingest** — one document per turn: `[2023-05-08] Caroline: I went to a support group yesterday…`
@@ -65,7 +61,7 @@ See [`FINAL_ARCHITECTURE.md`](FINAL_ARCHITECTURE.md) and [`FINAL_SCIENTIFIC_CLAI
 ## The cost picture
 
 <p align="center">
-  <img src="assets/cost.svg" alt="Cost comparison: query cost per question is essentially identical ($0.0039); Supermemory search is faster (0.87s vs 1.79s); context is 1,605 vs 2,636 tokens; Supermemory ingestion cost $7.93 for 203 new documents, Genesis extraction cost is about zero." width="100%">
+  <img src="assets/benchmark_costs.svg" alt="Final benchmark cost and context chart: context per question 1,605 vs 2,636 tokens; mean search 1.79s vs 0.87s; query cost $0.00388 vs $0.00391; build cost about $0 vs $7.93." width="100%">
 </p>
 
 Same question cost, very different build cost. Supermemory's ingestion is dominated by LLM memory

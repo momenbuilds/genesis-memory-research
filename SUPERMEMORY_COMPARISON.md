@@ -70,7 +70,7 @@ Win/loss/ties: 10/15/175; accuracy difference (Genesis − Supermemory)
   16 recently completed docs were retried after a server restart). Genesis v7
   performs no LLM extraction; all turn embeddings were already cached from
   earlier runs (incremental new embedding cost $0.000009 in the final run;
-  full 5,582-turn embedding build cost is negligible at $0.02/M tokens).
+  full 5,882-turn embedding build cost is negligible at $0.02/M tokens).
 - **Storage:** Supermemory encrypted store `sm-data/data` = 42 MB
   (`sm-data` with bundled runtime/models = 426 MB); Genesis persistent
   embedding cache = 321 MB for 7,782 cached vectors (shared across runs).
