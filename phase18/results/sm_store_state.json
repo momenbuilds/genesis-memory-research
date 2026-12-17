@@ -1,0 +1,885 @@
+{
+ "mapping": {
+  "locomo0": "conv-26",
+  "locomo1": "conv-30",
+  "locomo2": "conv-41",
+  "locomo3": "conv-42",
+  "locomo4": "conv-43",
+  "locomo5": "conv-44",
+  "locomo6": "conv-47",
+  "locomo7": "conv-48",
+  "locomo8": "conv-49",
+  "locomo9": "conv-50"
+ },
+ "submitted": {
+  "locomo0": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    }
+   ],
+   "count": 1,
+   "failed": 0
+  },
+  "locomo3": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    },
+    {
+     "id": "session_29",
+     "status": "queued"
+    }
+   ],
+   "count": 29,
+   "failed": 0
+  },
+  "locomo4": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    },
+    {
+     "id": "session_29",
+     "status": "queued"
+    }
+   ],
+   "count": 29,
+   "failed": 0
+  },
+  "locomo5": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    }
+   ],
+   "count": 28,
+   "failed": 0
+  },
+  "locomo6": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    },
+    {
+     "id": "session_29",
+     "status": "queued"
+    },
+    {
+     "id": "session_30",
+     "status": "queued"
+    },
+    {
+     "id": "session_31",
+     "status": "queued"
+    }
+   ],
+   "count": 31,
+   "failed": 0
+  },
+  "locomo7": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    },
+    {
+     "id": "session_29",
+     "status": "queued"
+    },
+    {
+     "id": "session_30",
+     "status": "queued"
+    }
+   ],
+   "count": 30,
+   "failed": 0
+  },
+  "locomo8": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    }
+   ],
+   "count": 25,
+   "failed": 0
+  },
+  "locomo9": {
+   "results": [
+    {
+     "id": "session_1",
+     "status": "queued"
+    },
+    {
+     "id": "session_2",
+     "status": "queued"
+    },
+    {
+     "id": "session_3",
+     "status": "queued"
+    },
+    {
+     "id": "session_4",
+     "status": "queued"
+    },
+    {
+     "id": "session_5",
+     "status": "queued"
+    },
+    {
+     "id": "session_6",
+     "status": "queued"
+    },
+    {
+     "id": "session_7",
+     "status": "queued"
+    },
+    {
+     "id": "session_8",
+     "status": "queued"
+    },
+    {
+     "id": "session_9",
+     "status": "queued"
+    },
+    {
+     "id": "session_10",
+     "status": "queued"
+    },
+    {
+     "id": "session_11",
+     "status": "queued"
+    },
+    {
+     "id": "session_12",
+     "status": "queued"
+    },
+    {
+     "id": "session_13",
+     "status": "queued"
+    },
+    {
+     "id": "session_14",
+     "status": "queued"
+    },
+    {
+     "id": "session_15",
+     "status": "queued"
+    },
+    {
+     "id": "session_16",
+     "status": "queued"
+    },
+    {
+     "id": "session_17",
+     "status": "queued"
+    },
+    {
+     "id": "session_18",
+     "status": "queued"
+    },
+    {
+     "id": "session_19",
+     "status": "queued"
+    },
+    {
+     "id": "session_20",
+     "status": "queued"
+    },
+    {
+     "id": "session_21",
+     "status": "queued"
+    },
+    {
+     "id": "session_22",
+     "status": "queued"
+    },
+    {
+     "id": "session_23",
+     "status": "queued"
+    },
+    {
+     "id": "session_24",
+     "status": "queued"
+    },
+    {
+     "id": "session_25",
+     "status": "queued"
+    },
+    {
+     "id": "session_26",
+     "status": "queued"
+    },
+    {
+     "id": "session_27",
+     "status": "queued"
+    },
+    {
+     "id": "session_28",
+     "status": "queued"
+    },
+    {
+     "id": "session_29",
+     "status": "queued"
+    },
+    {
+     "id": "session_30",
+     "status": "queued"
+    }
+   ],
+   "count": 30,
+   "failed": 0
+  }
+ },
+ "repaired": {
+  "locomo0": [
+   "session_1"
+  ]
+ },
+ "already": {
+  "locomo1": 19,
+  "locomo2": 32
+ }
+}

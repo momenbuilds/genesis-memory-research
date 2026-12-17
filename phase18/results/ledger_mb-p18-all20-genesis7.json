@@ -1,0 +1,34 @@
+{
+ "run_id": "mb-p18-all20-genesis7",
+ "system": "genesis7",
+ "data": "/Users/momen/Desktop/CODE/SaaS Development/research/memory/genesis/phase18/data/locomo_all20.json",
+ "data_sha256": "5e9f58a18dc349a390b80b7fb46bc0b9863f4598648d58b338449d08cc9fdde7",
+ "limit": 200,
+ "wall_s": 431.1,
+ "returncode": 0,
+ "ledger_offset_before": 2450781,
+ "new_ledger_entries": 644,
+ "delta_usd": 0.77607107,
+ "by_model": {
+  "text-embedding-3-small": {
+   "calls": 44,
+   "cost_usd": 8.72e-06,
+   "prompt_tokens": 436,
+   "completion_tokens": 0
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 200,
+   "cost_usd": 0.15098985,
+   "prompt_tokens": 415590,
+   "completion_tokens": 63869
+  },
+  "deepseek-v4.1-flash-1017": {
+   "calls": 400,
+   "cost_usd": 0.6250725,
+   "prompt_tokens": 571955,
+   "completion_tokens": 377905
+  }
+ },
+ "reader": "deepseek-v4.1-flash-1214-uncensored",
+ "judge": "deepseek-v4.1-flash-1017"
+}

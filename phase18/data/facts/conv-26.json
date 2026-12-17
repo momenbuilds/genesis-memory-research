@@ -18,7 +18,7 @@
    "confidence"
   ]
  },
- "head": "d9a4cc5fb0d2984132dec87c48eb30b924f6d50b",
+ "head": "7ec856d9cbb2b163d968787ed31096ddad927895",
  "conversations": {
   "conv-26": {
    "sample_id": "conv-26",
@@ -33013,9 +33013,9 @@
      "complete": true
     }
    },
-   "cost_usd": 0.1954518,
+   "cost_usd": 0.1834266,
    "complete": true
   }
  },
- "spend_delta_usd": 0.1714014
+ "spend_delta_usd": 0.0
 }

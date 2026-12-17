@@ -1,0 +1,214 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable}
+\usepackage{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Project Genesis: Audited Long-Conversation Memory\\
+\large Matched Evaluation, Negative Results, and a Self-Hosted Supermemory Comparison}
+\author{Genesis research log}
+\date{Final report, 17 December 2026}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+We evaluate retrieval-based memory for long conversations under a precommitted,
+matched reader/judge protocol. On all ten LoCoMo conversations (first 20
+questions each, 200 questions), a compact dense-turn system (Genesis v7)
+scores 154/200 (77.0\%) and a real self-hosted Supermemory v0.0.9 store scores
+159/200 (79.5\%). The paired difference is not significant (10 wins, 15
+losses, 175 ties; exact sign $p=0.424$; 10,000-draw conversation-cluster
+bootstrap 95\% CI $[-5.0,0.0]$ percentage points). Genesis uses 39.1\% fewer
+context tokens per question (1,605 vs 2,636), while Supermemory answers
+queries faster with local embeddings and pays a large LLM-extraction cost at
+ingestion. We claim \emph{no} competitive superiority. We also report an
+audited extraction bottleneck: a structured fact-index arm beat dense
+retrieval on neither accuracy nor cost on a disjoint development set
+(35/60 vs 44/60). Earlier frozen partitions (v7 86/120, compact hybrid
+80/120, RAG 81/120), errata, negative results, verified mathematical proofs
+and cost accounting are retained. The final experimental ledger is \$18.7878
+(\$18.9176 with the historical adjustment), within the \$19.6995 absolute cap.
+\end{abstract}
+
+\section{Introduction}
+Long-conversation memory systems combine retrieval, extraction, context
+rendering and a reader. Accuracy alone cannot distinguish whether a reader
+ignored its evidence or whether the retriever never surfaced it. We therefore
+use a matched harness with identical questions, prompts, reader, judge and
+retrieval budget, and we audit failures and costs.
+
+This is the final record of Project Genesis. The main positive contributions
+are (i) a reproducible matched comparison against an actual self-hosted
+Supermemory engine over all ten LoCoMo conversations; (ii) a compact dense-turn
+architecture that matches a much more expensive extraction system in accuracy
+with substantially fewer context tokens; (iii) a set of documented negative
+results (sentence multi-vector indexing, coverage retrieval, query-conditioned
+compilation, rule-fact and LLM-fact semantic memory) that constrain the design
+space; and (iv) a verified proof record in the accompanying documents. The
+main negative result is that Genesis does not beat Supermemory.
+
+\section{Protocol and systems}
+\paragraph{Data.} LoCoMo \texttt{locomo10.json}, SHA-256
+\texttt{79fa87e9...698ff4}. Final subset: the first 20 original questions of
+each of the ten conversations (200 questions), file
+\texttt{phase18/data/locomo\_all20.json} (SHA-256
+\texttt{5e9f58a1...fdde7}), precommitted before any final run. Composition:
+79 multi-hop, 86 temporal, 31 open-domain, 4 single-hop, 0 adversarial. A
+precommitted question-only list/count subset (\texttt{is\_list} from
+Phase 17) contains 28 questions.
+
+\paragraph{Gene\-sis v7.} Each turn is a document rendered
+\texttt{[date] speaker: text}, embedded with
+\texttt{text-embedding-3-small}. Retrieval is pure dense cosine, top 30, and
+the context is the compact lines only (no metadata/scores). The standard
+LoCoMo reader prompt and judge are unchanged. Embeddings are cached by
+content hash outside the repository.
+
+\paragraph{Supermemory.} The real self-hosted
+\texttt{supermemory-server} v0.0.9 binary (local \texttt{bge-base-en-v1.5}
+embeddings) over an encrypted local store; one namespace per conversation
+(\texttt{locomo0..9} for conv-26/30/41/42/43/44/47/48/49/50), one document
+per session in the exact Phase-7 format, queried read-only through
+\texttt{/ns/\{ns\}/search} with the same limit 30 and its own formatter.
+No valid document was re-ingested. A stray pre-existing prefix in
+\texttt{locomo0/session\_1} was found, removed and re-ingested from the
+canonical source. All 272 session documents have canonical content matching
+the source (one trailing-space difference normalized), status \texttt{done},
+and at least one derived memory; total memories (4,856) were stable for 90 s.
+Document status alone was not trusted; per-document memories were checked.
+
+\paragraph{Harness and accounting.} Reader
+\texttt{deepseek-v4.1-flash-1214-uncensored}; after the unversioned judge
+alias returned a provider BYOK error before any final run, both systems used
+the pinned versioned judge \texttt{deepseek-v4.1-flash-1017} (same price
+table). Every paid call passes through the local accounting proxy into one
+ledger with a hard guard. The amendment is recorded in
+\texttt{phase18/PROTOCOL.md}.
+
+\section{Final all-ten-conversation results}
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+system & correct & acc. & avg ctx tok & search ms & total ms\\
+\midrule
+Genesis v7 & 154/200 & 77.0\% & 1,605 & 1,786 & 22,616\\
+Supermemory local & 159/200 & 79.5\% & 2,636 & 874 & 17,397\\
+\bottomrule
+\end{tabular}
+\caption{Final matched comparison (200 questions, same reader/judge). Total
+ms includes reader, judge and retrieval per question.}
+\end{table}
+
+Paired by question: 10 Genesis wins, 15 Supermemory wins, 175 ties; exact
+sign test $p=0.4244$; difference (Genesis $-$ Supermemory) $-2.5$ pp;
+conversation-cluster bootstrap 95\% CI $[-5.0,0.0]$ pp (seed 31415, 10,000
+draws). Subgroups: multi-hop 57/79 vs 60/79 (8--11, $p=0.648$); temporal
+76/86 vs 76/86 (1--1, $p=1.0$); open-domain 17/31 vs 19/31 (1--3,
+$p=0.625$); single-hop 4/4 vs 4/4; list/count 15/28 (53.6\%) vs 17/28
+(60.7\%) (2--4, $p=0.688$). Per-conversation correct counts
+(Genesis--Supermemory): 17--17, 18--20, 16--16, 15--16, 11--10, 14--14,
+13--14, 19--19, 15--16, 16--17.
+
+\paragraph{Interpretation.} The data are consistent with parity on accuracy.
+Supermemory has a small nominal accuracy advantage and a large query-speed
+advantage (local embeddings versus remote dense embeddings), while Genesis
+has a 39.1\% context-token advantage and no extraction bill. The honest
+conclusion is different cost profiles, not superiority.
+
+\section{Architecture tournament and negative results}
+All development decisions used disjoint data. Earlier frozen six
+conversations (120 q) gave v7 86/120 (71.7\%), compact hybrid 80/120
+(66.7\%), and RAG 81/120 (67.5\%) at 5.4$\times$ the context (paired
+v7--RAG 17--12, $p=0.458$). Development conv-41 (60 q) gave v7 44/60 and
+Supermemory 44/60; v8 prompt 45/60; v9 coverage retrieval 46/60 at
+2.5$\times$ context ($p=0.687$); none justified frozen confirmation.
+
+Phase-18 tested a structured fact-index arm-C: DeepSeek V4.1 Flash extraction
+(JSON array, max tokens 2000, reasoning none) of source-grounded facts, a
+fact index searched first, and raw-turn coverage fallback. The extractor
+parses reliably in this configuration (diagnostic 5/5), but semantic
+reliability was not established (earlier audit precision 0.464, recall
+0.394). End-to-end on conv-41 dev60, arm-C scored 35/60 (58.3\%) with 705
+avg context tokens versus v7's 44/60 (73.3\%) at 1,635 tokens (multi-hop
+11/15, temporal 3/15, open-domain 4/8, single-hop 14/15, adversarial 3/7).
+Arm-C was rejected and v7 frozen. Other rejected components include sentence
+multi-vector indexing (its Phase-16 gain was withdrawn after a budget
+reconstruction defect), coverage retrieval, query-conditioned compilation,
+rule-fact semantic memory (14/30 ties v7), and local encoders without
+reader-level validation.
+
+\section{Checkpoint and harness engineering}
+The Phase-18 checkpoint bottleneck was repeated full serialization of
+checkpoints with duplicated primitive arrays. Deduplication of repeated
+primitive arrays (SHA-1 table, backward compatible on load) reduced an
+869 MB checkpoint to 9.5 MB (829 MB real smoke checkpoint to 9.0 MB).
+Compact JSON, atomic temp-file rename and save coalescing (one in-flight
+write plus one dirty follow-up) were added; \texttt{flush()} awaits
+convergence and rethrows write errors. Tests verified round-trip, nested
+arrays, legacy pretty JSON, leftover temporary files, error recovery and
+that 100 rapid saves collapse to 2 writes. Final 200-question checkpoints are
+4.9--11 MB.
+
+\section{Mathematical results}
+Proofs are preserved in \texttt{VERIFIED\_PROOFS.tex} (compiled PDF),
+\texttt{MEMORY\_FORMATION\_MATHEMATICS.tex},
+\texttt{MATHEMATICAL\_CONTRIBUTIONS.tex},
+\texttt{phase17/EXTRACTION\_UNCERTAINTY\_MATH.tex} and
+\texttt{phase13/COVERAGE\_MATH.tex}. Key corrected statements include:
+\begin{itemize}
+\item Backward exhaustibility uses the initial-state term $b^\top p_0$
+(not $\sum b$), with executable counterexamples for zero-state and
+positive-column cases; exhaustive/randomized tests pass.
+\item For a memory state $M$ and per-coordinate errors $\varepsilon_i$,
+the correct Fano-family bound is
+$H(Y\mid M)\le \sum_i h(\varepsilon_i)$ and
+$I(X;M)\ge H(Y)-\sum_i h(\varepsilon_i)$; the reverse inequality is false.
+\item Entropy bounds for coding require fixed-length or uniquely decodable
+codes; a one-shot non-prefix code can beat $\log_2|X|$ (1,2,2,3,3 average
+2.2). Bit complexity must include emission magnitudes; operations are not
+bits.
+\item Conditional-independence counterexamples defeat naive future-usefulness
+identities $I(X;Q_{\mathrm{future}})$; the primary objective is expected
+task risk, with $I(Y_Q;M\mid Q)$ and $I(X;M\mid Q)$ as surrogates.
+\item For extraction, confidence is not completeness; independent omission
+gives $P(\mathrm{complete})=(1-p)^n$; selective recovery has utility
+$\Delta=\pi q u-c$; audit bounds are Clopper--Pearson; recovery using oracle
+source mapping is an upper bound, not an achievable guarantee.
+\item Coverage greedy selection has a cardinality-only guarantee; the true
+objective is maximum gold-item coverage under a word/token budget, and
+independently covered items follow a coupon-collector model.
+\end{itemize}
+All corrected statements are checked by the offline test suite (70 tests).
+
+\section{Costs and limitations}
+Final raw ledger: \$18.7878 (calls tracked by the proxy). Adding the
+historical \$0.1298 gives a reconciled \$18.9176, below the \$19.6995
+absolute cap; raw guard headroom is \$0.652. Phase-18 spend was \$10.3491:
+facts/diagnostics \$0.6448; Supermemory new-document extraction \$7.9272;
+arm-C dev60 \$0.2121; final all20 Genesis \$0.7761; final all20 Supermemory
+\$0.7826; probes \$0.0063. Query cost per question is nearly identical
+(\$0.00388 vs \$0.00391); Supermemory's ingestion is dominated by LLM memory
+agents. Coding-agent inference is separately billed and excluded.
+
+Limitations: 10 conversations and 200 questions give wide conversation-level
+intervals; one reader and one pinned judge; one self-hosted Supermemory
+binary with our LLM extraction (not the hosted product); list/count is a
+small subset (28); the sealed LongMemEval-S partition was not opened because
+its preconditions (frozen candidate with a valid mechanism test and a matched
+Supermemory store) were not met and remaining budget is insufficient. No
+state-of-the-art or external-submission claim is made.
+
+\section{Reproducibility}
+All code, protocols, offline tests and archived final per-question rows are in
+the repository and review archive. Offline checks:
+\texttt{python3 -m unittest discover -s tests} and
+\texttt{python3 phase18/reproduce\_final.py}. The latter recomputes the final
+200-question statistics from archived rows without network access. Source
+datasets, API keys, embedding caches and the cost ledger remain outside the
+archive by design. No credentials are stored in the repository.
+
+\end{document}

@@ -1,0 +1,1609 @@
+=== run 1 12:51:37Z ===
+conv-26: 19 sessions, 0 cached
+  conv-26-session_1 t0   json      facts=3  ct=195   stop $0.00028 cached
+  conv-26-session_1 t1   json      facts=4  ct=350   stop $0.00047 cached
+  conv-26-session_1 t2   json      facts=2  ct=116   stop $0.00019 cached
+  conv-26-session_1 t3   json      facts=3  ct=304   stop $0.00042 cached
+  conv-26-session_1 t4   json      facts=3  ct=209   stop $0.00031 cached
+  conv-26-session_1 t5   json      facts=4  ct=279   stop $0.00039 cached
+  conv-26-session_1 t6   json      facts=2  ct=120   stop $0.00020 cached
+  conv-26-session_1 t7   json      facts=3  ct=197   stop $0.00029 cached
+  conv-26-session_1 t8   json      facts=3  ct=168   stop $0.00025 cached
+  conv-26-session_1 t9   json      facts=2  ct=121   stop $0.00020 cached
+  conv-26-session_1 t10  json      facts=3  ct=193   stop $0.00028 cached
+  conv-26-session_1 t11  json      facts=3  ct=252   stop $0.00036 cached
+  conv-26-session_1 t12  json      facts=3  ct=198   stop $0.00029 cached
+  conv-26-session_1 t13  json      facts=2  ct=119   stop $0.00019 cached
+  conv-26-session_1 t14  json      facts=3  ct=180   stop $0.00027 cached
+  conv-26-session_1 t15  json      facts=2  ct=227   stop $0.00033 cached
+  conv-26-session_1 t16  json      facts=3  ct=263   stop $0.00037 cached
+  conv-26-session_1 t17  json      facts=3  ct=176   stop $0.00027 cached
+  saved conv-26-session_1 facts=51 $0.00536
+  conv-26-session_2 t0   json      facts=4  ct=274   stop $0.00039 cached
+  conv-26-session_2 t1   json      facts=4  ct=390   stop $0.00052 cached
+  conv-26-session_2 t2   json      facts=5  ct=307   stop $0.00043 cached
+  conv-26-session_2 t3   json      facts=4  ct=345   stop $0.00047 cached
+  conv-26-session_2 t4   json      facts=5  ct=317   stop $0.00044 cached
+  conv-26-session_2 t5   json      facts=3  ct=276   stop $0.00039 cached
+  conv-26-session_2 t6   json      facts=5  ct=313   stop $0.00044 cached
+  conv-26-session_2 t7   json      facts=3  ct=285   stop $0.00040 cached
+  conv-26-session_2 t8   json      facts=3  ct=278   stop $0.00039 cached
+  conv-26-session_2 t9   json      facts=6  ct=415   stop $0.00057 cached
+  conv-26-session_2 t10  json      facts=2  ct=142   stop $0.00022 cached
+  conv-26-session_2 t11  json      facts=3  ct=270   stop $0.00038 cached
+  conv-26-session_2 t12  json      facts=3  ct=208   stop $0.00030 cached
+  conv-26-session_2 t13  json      facts=3  ct=192   stop $0.00029 cached
+  conv-26-session_2 t14  json      facts=3  ct=274   stop $0.00038 cached
+  conv-26-session_2 t15  json      facts=2  ct=198   stop $0.00029 cached
+  conv-26-session_2 t16  json      facts=3  ct=267   stop $0.00038 cached
+  saved conv-26-session_2 facts=61 $0.00667
+  conv-26-session_3 t0   json      facts=6  ct=376   stop $0.00052 cached
+  conv-26-session_3 t1   json      facts=7  ct=615   stop $0.00080 cached
+  conv-26-session_3 t2   json      facts=11 ct=1007  stop $0.00128 cached
+  conv-26-session_3 t3   json      facts=6  ct=545   stop $0.00072 cached
+  conv-26-session_3 t4   json      facts=6  ct=430   stop $0.00058 cached
+  conv-26-session_3 t5   json      facts=7  ct=470   stop $0.00064 cached
+  conv-26-session_3 t6   json      facts=6  ct=400   stop $0.00055 cached
+  conv-26-session_3 t7   json      facts=4  ct=287   stop $0.00041 cached
+  conv-26-session_3 t8   json      facts=7  ct=602   stop $0.00078 cached
+  conv-26-session_3 t9   json      facts=6  ct=338   stop $0.00046 cached
+  conv-26-session_3 t10  json      facts=6  ct=390   stop $0.00053 cached
+  conv-26-session_3 t11  json      facts=2  ct=149   stop $0.00023 cached
+  conv-26-session_3 t12  json      facts=7  ct=617   stop $0.00080 cached
+  conv-26-session_3 t13  json      facts=5  ct=473   stop $0.00062 cached
+  conv-26-session_3 t14  json      facts=2  ct=148   stop $0.00023 cached
+  conv-26-session_3 t15  json      facts=5  ct=532   stop $0.00070 cached
+  conv-26-session_3 t16  json      facts=3  ct=273   stop $0.00038 cached
+  conv-26-session_3 t17  json      facts=5  ct=453   stop $0.00060 cached
+  conv-26-session_3 t18  json      facts=3  ct=302   stop $0.00041 cached
+  conv-26-session_3 t19  json      facts=5  ct=271   stop $0.00038 cached
+  conv-26-session_3 t20  json      facts=4  ct=350   stop $0.00047 cached
+  conv-26-session_3 t21  json      facts=2  ct=188   stop $0.00028 cached
+  conv-26-session_3 t22  json      facts=5  ct=296   stop $0.00041 cached
+  saved conv-26-session_3 facts=120 $0.01279
+  conv-26-session_4 t0   json      facts=5  ct=484   stop $0.00064 cached
+  conv-26-session_4 t1   json      facts=4  ct=342   stop $0.00046 cached
+  conv-26-session_4 t2   json      facts=7  ct=484   stop $0.00065 cached
+  conv-26-session_4 t3   json      facts=4  ct=346   stop $0.00048 cached
+  conv-26-session_4 t4   json      facts=6  ct=540   stop $0.00071 cached
+  conv-26-session_4 t5   json      facts=4  ct=295   stop $0.00041 cached
+  conv-26-session_4 t6   json      facts=4  ct=352   stop $0.00048 cached
+  conv-26-session_4 t7   json      facts=8  ct=482   stop $0.00064 cached
+  conv-26-session_4 t8   json      facts=2  ct=181   stop $0.00027 cached
+  conv-26-session_4 t9   json      facts=3  ct=164   stop $0.00025 cached
+  conv-26-session_4 t10  json      facts=3  ct=230   stop $0.00034 cached
+  conv-26-session_4 t11  json      facts=1  ct=107   stop $0.00018 cached
+  conv-26-session_4 t12  json      facts=10 ct=915   stop $0.00117 cached
+  conv-26-session_4 t13  json      facts=5  ct=300   stop $0.00042 cached
+  conv-26-session_4 t14  json      facts=6  ct=456   stop $0.00061 cached
+  conv-26-session_4 t15  json      facts=3  ct=273   stop $0.00038 cached
+  conv-26-session_4 t16  json      facts=2  ct=119   stop $0.00019 cached
+  conv-26-session_4 t17  json      facts=4  ct=423   stop $0.00056 cached
+  saved conv-26-session_4 facts=81 $0.00885
+  conv-26-session_5 t0   json      facts=5  ct=298   stop $0.00042 cached
+  conv-26-session_5 t1   json      facts=4  ct=390   stop $0.00053 cached
+  conv-26-session_5 t2   json      facts=4  ct=284   stop $0.00040 cached
+  conv-26-session_5 t3   json      facts=5  ct=333   stop $0.00047 cached
+  conv-26-session_5 t4   json      facts=3  ct=171   stop $0.00026 cached
+  conv-26-session_5 t5   json      facts=4  ct=256   stop $0.00037 cached
+  conv-26-session_5 t6   json      facts=3  ct=172   stop $0.00026 cached
+  conv-26-session_5 t7   json      facts=4  ct=340   stop $0.00046 cached
+  conv-26-session_5 t8   json      facts=4  ct=265   stop $0.00037 cached
+  conv-26-session_5 t9   json      facts=7  ct=405   stop $0.00055 cached
+  conv-26-session_5 t10  json      facts=5  ct=431   stop $0.00057 cached
+  conv-26-session_5 t11  json      facts=3  ct=273   stop $0.00038 cached
+  conv-26-session_5 t12  json      facts=4  ct=250   stop $0.00036 cached
+  conv-26-session_5 t13  json      facts=3  ct=171   stop $0.00026 cached
+  conv-26-session_5 t14  json      facts=4  ct=213   stop $0.00031 cached
+  conv-26-session_5 t15  json      facts=4  ct=261   stop $0.00037 cached
+  saved conv-26-session_5 facts=66 $0.00632
+  conv-26-session_6 t0   json      facts=3  ct=203   stop $0.00029 cached
+  conv-26-session_6 t1   json      facts=3  ct=160   stop $0.00024 cached
+  conv-26-session_6 t2   json      facts=6  ct=390   stop $0.00053 cached
+  conv-26-session_6 t3   json      facts=5  ct=314   stop $0.00044 cached
+  conv-26-session_6 t4   json      facts=3  ct=266   stop $0.00037 cached
+  conv-26-session_6 t5   json      facts=5  ct=425   stop $0.00057 cached
+  conv-26-session_6 t6   json      facts=5  ct=323   stop $0.00045 cached
+  conv-26-session_6 t7   json      facts=2  ct=142   stop $0.00022 cached
+  conv-26-session_6 t8   json      facts=5  ct=289   stop $0.00040 cached
+  conv-26-session_6 t9   json      facts=3  ct=327   stop $0.00045 cached
+  conv-26-session_6 t10  json      facts=5  ct=366   stop $0.00051 cached
+  conv-26-session_6 t11  json      facts=3  ct=293   stop $0.00041 cached
+  conv-26-session_6 t12  json      facts=5  ct=355   stop $0.00048 cached
+  conv-26-session_6 t13  json      facts=3  ct=283   stop $0.00039 cached
+  conv-26-session_6 t14  json      facts=4  ct=268   stop $0.00038 cached
+  conv-26-session_6 t15  json      facts=6  ct=405   stop $0.00055 cached
+  saved conv-26-session_6 facts=66 $0.00669
+  conv-26-session_7 t0   json      facts=7  ct=444   stop $0.00061 cached
+  conv-26-session_7 t1   json      facts=2  ct=195   stop $0.00029 cached
+  conv-26-session_7 t2   json      facts=4  ct=293   stop $0.00041 cached
+  conv-26-session_7 t3   json      facts=4  ct=353   stop $0.00048 cached
+  conv-26-session_7 t4   json      facts=3  ct=324   stop $0.00045 cached
+  conv-26-session_7 t5   json      facts=3  ct=301   stop $0.00042 cached
+  conv-26-session_7 t6   json      facts=6  ct=548   stop $0.00072 cached
+  conv-26-session_7 t7   json      facts=8  ct=746   stop $0.00096 cached
+  conv-26-session_7 t8   json      facts=9  ct=669   stop $0.00087 cached
+  conv-26-session_7 t9   json      facts=2  ct=212   stop $0.00031 cached
+  conv-26-session_7 t10  json      facts=6  ct=585   stop $0.00077 cached
+  conv-26-session_7 t11  json      facts=2  ct=160   stop $0.00024 cached
+  conv-26-session_7 t12  json      facts=6  ct=353   stop $0.00048 cached
+  conv-26-session_7 t13  json      facts=5  ct=458   stop $0.00061 cached
+  conv-26-session_7 t14  json      facts=2  ct=198   stop $0.00029 cached
+  conv-26-session_7 t15  json      facts=7  ct=450   stop $0.00060 cached
+  conv-26-session_7 t16  json      facts=3  ct=274   stop $0.00038 cached
+  conv-26-session_7 t17  json      facts=5  ct=323   stop $0.00045 cached
+  conv-26-session_7 t18  json      facts=2  ct=138   stop $0.00022 cached
+  conv-26-session_7 t19  json      facts=5  ct=371   stop $0.00051 cached
+  conv-26-session_7 t20  json      facts=1  ct=72    stop $0.00014 cached
+  conv-26-session_7 t21  json      facts=3  ct=185   stop $0.00027 cached
+  conv-26-session_7 t22  json      facts=2  ct=110   stop $0.00018 cached
+  conv-26-session_7 t23  json      facts=3  ct=259   stop $0.00036 cached
+  conv-26-session_7 t24  json      facts=2  ct=151   stop $0.00023 cached
+  conv-26-session_7 t25  json      facts=3  ct=261   stop $0.00037 cached
+  conv-26-session_7 t26  json      facts=1  ct=74    stop $0.00014 cached
+  saved conv-26-session_7 facts=106 $0.01175
+  conv-26-session_8 t0   json      facts=3  ct=189   stop $0.00028 cached
+  conv-26-session_8 t1   json      facts=7  ct=525   stop $0.00069 cached
+  conv-26-session_8 t2   json      facts=3  ct=214   stop $0.00031 cached
+  conv-26-session_8 t3   json      facts=5  ct=335   stop $0.00046 cached
+  conv-26-session_8 t4   json      facts=3  ct=298   stop $0.00042 cached
+  conv-26-session_8 t5   json      facts=4  ct=255   stop $0.00036 cached
+  conv-26-session_8 t6   json      facts=5  ct=422   stop $0.00056 cached
+  conv-26-session_8 t7   json      facts=7  ct=698   stop $0.00090 cached
+  conv-26-session_8 t8   json      facts=6  ct=381   stop $0.00052 cached
+  conv-26-session_8 t9   json      facts=4  ct=409   stop $0.00055 cached
+  conv-26-session_8 t10  json      facts=6  ct=356   stop $0.00049 cached
+  conv-26-session_8 t11  json      facts=7  ct=665   stop $0.00086 cached
+  conv-26-session_8 t12  json      facts=2  ct=191   stop $0.00028 cached
+  conv-26-session_8 t13  json      facts=5  ct=446   stop $0.00060 cached
+  conv-26-session_8 t14  json      facts=3  ct=303   stop $0.00042 cached
+  conv-26-session_8 t15  json      facts=4  ct=393   stop $0.00053 cached
+  conv-26-session_8 t16  json      facts=5  ct=551   stop $0.00072 cached
+  conv-26-session_8 t17  json      facts=2  ct=141   stop $0.00022 cached
+  conv-26-session_8 t18  json      facts=6  ct=365   stop $0.00050 cached
+  conv-26-session_8 t19  json      facts=2  ct=146   stop $0.00023 cached
+  conv-26-session_8 t20  json      facts=5  ct=525   stop $0.00069 cached
+  conv-26-session_8 t21  json      facts=3  ct=328   stop $0.00045 cached
+  conv-26-session_8 t22  json      facts=5  ct=527   stop $0.00069 cached
+  conv-26-session_8 t23  json      facts=4  ct=424   stop $0.00057 cached
+  conv-26-session_8 t24  json      facts=6  ct=554   stop $0.00073 cached
+  conv-26-session_8 t25  json      facts=3  ct=230   stop $0.00034 cached
+  conv-26-session_8 t26  json      facts=4  ct=350   stop $0.00047 cached
+  conv-26-session_8 t27  json      facts=3  ct=327   stop $0.00045 cached
+  conv-26-session_8 t28  json      facts=2  ct=131   stop $0.00021 cached
+  conv-26-session_8 t29  json      facts=3  ct=269   stop $0.00037 cached
+  conv-26-session_8 t30  json      facts=1  ct=60    stop $0.00012 cached
+  conv-26-session_8 t31  json      facts=4  ct=281   stop $0.00040 cached
+  conv-26-session_8 t32  json      facts=3  ct=333   stop $0.00046 cached
+  conv-26-session_8 t33  json      facts=3  ct=280   stop $0.00039 cached
+  conv-26-session_8 t34  json      facts=2  ct=190   stop $0.00028 cached
+  conv-26-session_8 t35  json      facts=4  ct=358   stop $0.00049 cached
+  conv-26-session_8 t36  json      facts=4  ct=261   stop $0.00037 cached
+  conv-26-session_8 t37  json      facts=3  ct=199   stop $0.00029 cached
+  conv-26-session_8 t38  json      facts=3  ct=262   stop $0.00037 cached
+  saved conv-26-session_8 facts=154 $0.01802
+  conv-26-session_9 t0   json      facts=5  ct=358   stop $0.00049 cached
+  conv-26-session_9 t1   json      facts=2  ct=128   stop $0.00021 cached
+  conv-26-session_9 t2   json      facts=3  ct=277   stop $0.00039 cached
+  conv-26-session_9 t3   json      facts=5  ct=505   stop $0.00066 cached
+  conv-26-session_9 t4   json      facts=3  ct=226   stop $0.00032 cached
+  conv-26-session_9 t5   json      facts=4  ct=280   stop $0.00040 cached
+  conv-26-session_9 t6   json      facts=2  ct=133   stop $0.00021 cached
+  conv-26-session_9 t7   json      facts=3  ct=289   stop $0.00040 cached
+  conv-26-session_9 t8   json      facts=1  ct=79    stop $0.00014 cached
+  conv-26-session_9 t9   json      facts=4  ct=390   stop $0.00052 cached
+  conv-26-session_9 t10  json      facts=3  ct=201   stop $0.00030 cached
+  conv-26-session_9 t11  json      facts=2  ct=192   stop $0.00028 cached
+  conv-26-session_9 t12  json      facts=4  ct=423   stop $0.00057 cached
+  conv-26-session_9 t13  json      facts=4  ct=404   stop $0.00054 cached
+  conv-26-session_9 t14  json      facts=5  ct=291   stop $0.00040 cached
+  conv-26-session_9 t15  json      facts=3  ct=271   stop $0.00038 cached
+  conv-26-session_9 t16  json      facts=4  ct=244   stop $0.00035 cached
+  saved conv-26-session_9 facts=57 $0.00657
+  conv-26-session_10 t0   json      facts=1  ct=70    stop $0.00013 cached
+  conv-26-session_10 t1   json      facts=4  ct=276   stop $0.00038 cached
+  conv-26-session_10 t2   json      facts=5  ct=320   stop $0.00045 cached
+  conv-26-session_10 t3   json      facts=6  ct=571   stop $0.00075 cached
+  conv-26-session_10 t4   json      facts=7  ct=456   stop $0.00061 cached
+  conv-26-session_10 t5   json      facts=5  ct=325   stop $0.00045 cached
+  conv-26-session_10 t6   json      facts=6  ct=402   stop $0.00054 cached
+  conv-26-session_10 t7   json      facts=5  ct=466   stop $0.00062 cached
+  conv-26-session_10 t8   json      facts=3  ct=190   stop $0.00028 cached
+  conv-26-session_10 t9   json      facts=5  ct=358   stop $0.00049 cached
+  conv-26-session_10 t10  json      facts=4  ct=362   stop $0.00049 cached
+  conv-26-session_10 t11  json      facts=6  ct=382   stop $0.00052 cached
+  conv-26-session_10 t12  json      facts=2  ct=215   stop $0.00031 cached
+  conv-26-session_10 t13  json      facts=7  ct=466   stop $0.00063 cached
+  conv-26-session_10 t14  json      facts=1  ct=75    stop $0.00014 cached
+  conv-26-session_10 t15  json      facts=4  ct=388   stop $0.00053 cached
+  conv-26-session_10 t16  json      facts=1  ct=75    stop $0.00014 cached
+  conv-26-session_10 t17  json      facts=3  ct=222   stop $0.00033 cached
+  conv-26-session_10 t18  json      facts=3  ct=305   stop $0.00042 cached
+  conv-26-session_10 t19  json      facts=5  ct=482   stop $0.00064 cached
+  conv-26-session_10 t20  json      facts=3  ct=333   stop $0.00046 cached
+  conv-26-session_10 t21  json      facts=5  ct=312   stop $0.00044 cached
+  conv-26-session_10 t22  json      facts=2  ct=177   stop $0.00026 cached
+  conv-26-session_10 t23  json      facts=2  ct=182   stop $0.00027 cached
+  saved conv-26-session_10 facts=95 $0.01028
+  conv-26-session_11 t0   json      facts=5  ct=346   stop $0.00048 cached
+  conv-26-session_11 t1   json      facts=6  ct=554   stop $0.00073 cached
+  conv-26-session_11 t2   json      facts=3  ct=262   stop $0.00037 cached
+  conv-26-session_11 t3   json      facts=6  ct=566   stop $0.00074 cached
+  conv-26-session_11 t4   json      facts=5  ct=533   stop $0.00070 cached
+  conv-26-session_11 t5   json      facts=5  ct=324   stop $0.00045 cached
+  conv-26-session_11 t6   json      facts=5  ct=441   stop $0.00060 cached
+  conv-26-session_11 t7   json      facts=5  ct=394   stop $0.00054 cached
+  conv-26-session_11 t8   json      facts=2  ct=140   stop $0.00022 cached
+  conv-26-session_11 t9   json      facts=3  ct=223   stop $0.00033 cached
+  conv-26-session_11 t10  json      facts=4  ct=332   stop $0.00046 cached
+  conv-26-session_11 t11  json      facts=5  ct=403   stop $0.00055 cached
+  conv-26-session_11 t12  json      facts=4  ct=390   stop $0.00053 cached
+  conv-26-session_11 t13  json      facts=4  ct=390   stop $0.00053 cached
+  conv-26-session_11 t14  json      facts=4  ct=301   stop $0.00042 cached
+  conv-26-session_11 t15  json      facts=2  ct=116   stop $0.00019 cached
+  conv-26-session_11 t16  json      facts=2  ct=142   stop $0.00022 cached
+  saved conv-26-session_11 facts=70 $0.00805
+  conv-26-session_12 t0   json      facts=6  ct=600   stop $0.00079 cached
+  conv-26-session_12 t1   json      facts=5  ct=292   stop $0.00041 cached
+  conv-26-session_12 t2   json      facts=5  ct=452   stop $0.00060 cached
+  conv-26-session_12 t3   json      facts=4  ct=286   stop $0.00040 cached
+  conv-26-session_12 t4   json      facts=2  ct=152   stop $0.00023 cached
+  conv-26-session_12 t5   json      facts=4  ct=362   stop $0.00049 cached
+  conv-26-session_12 t6   json      facts=4  ct=394   stop $0.00053 cached
+  conv-26-session_12 t7   json      facts=7  ct=438   stop $0.00059 cached
+  conv-26-session_12 t8   json      facts=3  ct=300   stop $0.00042 cached
+  conv-26-session_12 t9   json      facts=3  ct=262   stop $0.00037 cached
+  conv-26-session_12 t10  json      facts=6  ct=530   stop $0.00069 cached
+  conv-26-session_12 t11  json      facts=2  ct=122   stop $0.00020 cached
+  conv-26-session_12 t12  json      facts=3  ct=302   stop $0.00041 cached
+  conv-26-session_12 t13  json      facts=2  ct=181   stop $0.00027 cached
+  conv-26-session_12 t14  json      facts=4  ct=270   stop $0.00038 cached
+  conv-26-session_12 t15  json      facts=3  ct=183   stop $0.00027 cached
+  conv-26-session_12 t16  json      facts=7  ct=461   stop $0.00061 cached
+  conv-26-session_12 t17  json      facts=2  ct=133   stop $0.00021 cached
+  conv-26-session_12 t18  json      facts=1  ct=58    stop $0.00012 cached
+  conv-26-session_12 t19  json      facts=2  ct=116   stop $0.00019 cached
+  conv-26-session_12 t20  json      facts=3  ct=255   stop $0.00036 cached
+  saved conv-26-session_12 facts=78 $0.00855
+  conv-26-session_13 t0   json      facts=6  ct=422   stop $0.00058 cached
+  conv-26-session_13 t1   json      facts=5  ct=434   stop $0.00058 cached
+  conv-26-session_13 t2   json      facts=5  ct=300   stop $0.00042 cached
+  conv-26-session_13 t3   json      facts=7  ct=472   stop $0.00063 cached
+  conv-26-session_13 t4   json      facts=6  ct=556   stop $0.00073 cached
+  conv-26-session_13 t5   json      facts=3  ct=207   stop $0.00031 cached
+  conv-26-session_13 t6   json      facts=5  ct=470   stop $0.00062 cached
+  conv-26-session_13 t7   json      facts=3  ct=234   stop $0.00034 cached
+  conv-26-session_13 t8   json      facts=4  ct=420   stop $0.00056 cached
+  conv-26-session_13 t9   json      facts=5  ct=285   stop $0.00040 cached
+  conv-26-session_13 t10  json      facts=4  ct=263   stop $0.00037 cached
+  conv-26-session_13 t11  json      facts=3  ct=217   stop $0.00031 cached
+  conv-26-session_13 t12  json      facts=4  ct=353   stop $0.00048 cached
+  conv-26-session_13 t13  json      facts=3  ct=280   stop $0.00039 cached
+  conv-26-session_13 t14  json      facts=7  ct=495   stop $0.00065 cached
+  conv-26-session_13 t15  json      facts=3  ct=283   stop $0.00039 cached
+  conv-26-session_13 t16  json      facts=4  ct=214   stop $0.00031 cached
+  conv-26-session_13 t17  json      facts=3  ct=201   stop $0.00029 cached
+  saved conv-26-session_13 facts=80 $0.00838
+  conv-26-session_14 t0   json      facts=5  ct=317   stop $0.00045 cached
+  conv-26-session_14 t1   json      facts=6  ct=447   stop $0.00060 cached
+  conv-26-session_14 t2   json      facts=3  ct=198   stop $0.00029 cached
+  conv-26-session_14 t3   json      facts=5  ct=297   stop $0.00041 cached
+  conv-26-session_14 t4   json      facts=4  ct=256   stop $0.00037 cached
+  conv-26-session_14 t5   json      facts=4  ct=227   stop $0.00033 cached
+  conv-26-session_14 t6   json      facts=6  ct=404   stop $0.00055 cached
+  conv-26-session_14 t7   json      facts=5  ct=433   stop $0.00058 cached
+  conv-26-session_14 t8   json      facts=3  ct=283   stop $0.00040 cached
+  conv-26-session_14 t9   json      facts=9  ct=876   stop $0.00112 cached
+  conv-26-session_14 t10  json      facts=5  ct=468   stop $0.00062 cached
+  conv-26-session_14 t11  json      facts=3  ct=344   stop $0.00047 cached
+  conv-26-session_14 t12  json      facts=4  ct=342   stop $0.00048 cached
+  conv-26-session_14 t13  json      facts=2  ct=125   stop $0.00020 cached
+  conv-26-session_14 t14  json      facts=5  ct=473   stop $0.00063 cached
+  conv-26-session_14 t15  json      facts=4  ct=432   stop $0.00058 cached
+  conv-26-session_14 t16  json      facts=4  ct=394   stop $0.00053 cached
+  conv-26-session_14 t17  json      facts=2  ct=111   stop $0.00018 cached
+  conv-26-session_14 t18  json      facts=9  ct=549   stop $0.00072 cached
+  conv-26-session_14 t19  json      facts=4  ct=363   stop $0.00049 cached
+  conv-26-session_14 t20  json      facts=6  ct=362   stop $0.00050 cached
+  conv-26-session_14 t21  json      facts=2  ct=145   stop $0.00022 cached
+  conv-26-session_14 t22  json      facts=5  ct=457   stop $0.00061 cached
+  conv-26-session_14 t23  json      facts=4  ct=405   stop $0.00055 cached
+  conv-26-session_14 t24  json      facts=6  ct=558   stop $0.00073 cached
+  conv-26-session_14 t25  json      facts=4  ct=343   stop $0.00047 cached
+  conv-26-session_14 t26  json      facts=8  ct=490   stop $0.00065 cached
+  conv-26-session_14 t27  json      facts=2  ct=136   stop $0.00021 cached
+  conv-26-session_14 t28  json      facts=4  ct=313   stop $0.00044 cached
+  conv-26-session_14 t29  json      facts=4  ct=366   stop $0.00050 cached
+  conv-26-session_14 t30  json      facts=1  ct=60    stop $0.00012 cached
+  conv-26-session_14 t31  json      facts=3  ct=210   stop $0.00031 cached
+  conv-26-session_14 t32  json      facts=3  ct=178   stop $0.00027 cached
+  conv-26-session_14 t33  json      facts=2  ct=183   stop $0.00027 cached
+  conv-26-session_14 t34  json      facts=7  ct=512   stop $0.00068 cached
+  saved conv-26-session_14 facts=153 $0.01652
+  conv-26-session_15 t0   json      facts=4  ct=261   stop $0.00036 cached
+  conv-26-session_15 t1   json      facts=5  ct=340   stop $0.00047 cached
+  conv-26-session_15 t2   json      facts=8  ct=490   stop $0.00066 cached
+  conv-26-session_15 t3   json      facts=5  ct=389   stop $0.00053 cached
+  conv-26-session_15 t4   json      facts=8  ct=729   stop $0.00094 cached
+  conv-26-session_15 t5   json      facts=1  ct=66    stop $0.00013 cached
+  conv-26-session_15 t6   json      facts=6  ct=385   stop $0.00052 cached
+  conv-26-session_15 t7   json      facts=2  ct=157   stop $0.00024 cached
+  conv-26-session_15 t8   json      facts=6  ct=367   stop $0.00050 cached
+  conv-26-session_15 t9   json      facts=3  ct=276   stop $0.00039 cached
+  conv-26-session_15 t10  json      facts=3  ct=293   stop $0.00041 cached
+  conv-26-session_15 t11  json      facts=5  ct=393   stop $0.00053 cached
+  conv-26-session_15 t12  json      facts=1  ct=57    stop $0.00012 cached
+  conv-26-session_15 t13  json      facts=4  ct=268   stop $0.00038 cached
+  conv-26-session_15 t14  json      facts=2  ct=139   stop $0.00022 cached
+  conv-26-session_15 t15  json      facts=2  ct=155   stop $0.00024 cached
+  conv-26-session_15 t16  json      facts=5  ct=382   stop $0.00052 cached
+  conv-26-session_15 t17  json      facts=1  ct=78    stop $0.00014 cached
+  conv-26-session_15 t18  json      facts=3  ct=312   stop $0.00043 cached
+  conv-26-session_15 t19  json      facts=2  ct=131   stop $0.00021 cached
+  conv-26-session_15 t20  json      facts=2  ct=141   stop $0.00022 cached
+  conv-26-session_15 t21  json      facts=2  ct=157   stop $0.00024 cached
+  conv-26-session_15 t22  json      facts=3  ct=334   stop $0.00046 cached
+  conv-26-session_15 t23  json      facts=5  ct=377   stop $0.00051 cached
+  conv-26-session_15 t24  json      facts=3  ct=193   stop $0.00028 cached
+  conv-26-session_15 t25  json      facts=6  ct=372   stop $0.00051 cached
+  conv-26-session_15 t26  json      facts=1  ct=71    stop $0.00013 cached
+  conv-26-session_15 t27  json      facts=3  ct=312   stop $0.00043 cached
+  saved conv-26-session_15 facts=101 $0.01074
+  conv-26-session_16 t0   json      facts=6  ct=395   stop $0.00054 cached
+  conv-26-session_16 t1   json      facts=9  ct=597   stop $0.00079 cached
+  conv-26-session_16 t2   json      facts=8  ct=685   stop $0.00088 cached
+  conv-26-session_16 t3   json      facts=7  ct=448   stop $0.00060 cached
+  conv-26-session_16 t4   json      facts=5  ct=367   stop $0.00051 cached
+  conv-26-session_16 t5   json      facts=4  ct=365   stop $0.00049 cached
+  conv-26-session_16 t6   json      facts=4  ct=265   stop $0.00038 cached
+  conv-26-session_16 t7   json      facts=4  ct=282   stop $0.00040 cached
+  conv-26-session_16 t8   json      facts=9  ct=587   stop $0.00077 cached
+  conv-26-session_16 t9   json      facts=4  ct=256   stop $0.00037 cached
+  conv-26-session_16 t10  json      facts=5  ct=341   stop $0.00047 cached
+  conv-26-session_16 t11  json      facts=4  ct=343   stop $0.00046 cached
+  conv-26-session_16 t12  json      facts=7  ct=435   stop $0.00059 cached
+  conv-26-session_16 t13  json      facts=5  ct=430   stop $0.00057 cached
+  conv-26-session_16 t14  json      facts=6  ct=363   stop $0.00050 cached
+  conv-26-session_16 t15  json      facts=6  ct=417   stop $0.00057 cached
+  conv-26-session_16 t16  json      facts=2  ct=121   stop $0.00020 cached
+  conv-26-session_16 t17  json      facts=4  ct=332   stop $0.00045 cached
+  conv-26-session_16 t18  json      facts=2  ct=153   stop $0.00024 cached
+  conv-26-session_16 t19  json      facts=2  ct=121   stop $0.00020 cached
+  saved conv-26-session_16 facts=103 $0.00997
+  conv-26-session_17 t0   json      facts=5  ct=314   stop $0.00044 cached
+  conv-26-session_17 t1   json      facts=4  ct=387   stop $0.00052 cached
+  conv-26-session_17 t2   json      facts=4  ct=327   stop $0.00045 cached
+  conv-26-session_17 t3   json      facts=4  ct=254   stop $0.00036 cached
+  conv-26-session_17 t4   json      facts=7  ct=663   stop $0.00086 cached
+  conv-26-session_17 t5   json      facts=3  ct=205   stop $0.00030 cached
+  conv-26-session_17 t6   json      facts=7  ct=437   stop $0.00059 cached
+  conv-26-session_17 t7   json      facts=8  ct=485   stop $0.00064 cached
+  conv-26-session_17 t8   json      facts=5  ct=433   stop $0.00058 cached
+  conv-26-session_17 t9   json      facts=5  ct=461   stop $0.00061 cached
+  conv-26-session_17 t10  json      facts=3  ct=267   stop $0.00037 cached
+  conv-26-session_17 t11  json      facts=4  ct=257   stop $0.00037 cached
+  conv-26-session_17 t12  json      facts=8  ct=586   stop $0.00077 cached
+  conv-26-session_17 t13  json      facts=6  ct=547   stop $0.00072 cached
+  conv-26-session_17 t14  json      facts=3  ct=239   stop $0.00034 cached
+  conv-26-session_17 t15  json      facts=6  ct=363   stop $0.00049 cached
+  conv-26-session_17 t16  json      facts=6  ct=392   stop $0.00053 cached
+  conv-26-session_17 t17  json      facts=3  ct=182   stop $0.00027 cached
+  conv-26-session_17 t18  json      facts=6  ct=571   stop $0.00075 cached
+  conv-26-session_17 t19  json      facts=3  ct=170   stop $0.00026 cached
+  conv-26-session_17 t20  json      facts=5  ct=459   stop $0.00061 cached
+  conv-26-session_17 t21  json      facts=3  ct=211   stop $0.00030 cached
+  conv-26-session_17 t22  json      facts=4  ct=359   stop $0.00049 cached
+  conv-26-session_17 t23  json      facts=2  ct=117   stop $0.00019 cached
+  conv-26-session_17 t24  json      facts=3  ct=184   stop $0.00027 cached
+  conv-26-session_17 t25  json      facts=3  ct=175   stop $0.00026 cached
+  saved conv-26-session_17 facts=120 $0.01235
+  conv-26-session_18 t0   json      facts=8  ct=503   stop $0.00067 cached
+  conv-26-session_18 t1   json      facts=4  ct=398   stop $0.00053 cached
+  conv-26-session_18 t2   json      facts=5  ct=323   stop $0.00045 cached
+  conv-26-session_18 t3   json      facts=4  ct=362   stop $0.00049 cached
+  conv-26-session_18 t4   json      facts=7  ct=700   stop $0.00091 cached
+  conv-26-session_18 t5   json      facts=3  ct=295   stop $0.00041 cached
+  conv-26-session_18 t6   json      facts=4  ct=220   stop $0.00032 cached
+  conv-26-session_18 t7   json      facts=2  ct=129   stop $0.00021 cached
+  conv-26-session_18 t8   json      facts=3  ct=261   stop $0.00037 cached
+  conv-26-session_18 t9   json      facts=2  ct=177   stop $0.00026 cached
+  conv-26-session_18 t10  json      facts=2  ct=177   stop $0.00026 cached
+  conv-26-session_18 t11  json      facts=2  ct=181   stop $0.00027 cached
+  conv-26-session_18 t12  json      facts=3  ct=254   stop $0.00036 cached
+  conv-26-session_18 t13  json      facts=2  ct=128   stop $0.00021 cached
+  conv-26-session_18 t14  json      facts=4  ct=376   stop $0.00051 cached
+  conv-26-session_18 t15  json      facts=3  ct=213   stop $0.00031 cached
+  conv-26-session_18 t16  json      facts=3  ct=267   stop $0.00038 cached
+  conv-26-session_18 t17  json      facts=2  ct=145   stop $0.00023 cached
+  conv-26-session_18 t18  json      facts=4  ct=293   stop $0.00041 cached
+  conv-26-session_18 t19  json      facts=1  ct=85    stop $0.00015 cached
+  conv-26-session_18 t20  json      facts=4  ct=281   stop $0.00040 cached
+  conv-26-session_18 t21  json      facts=3  ct=281   stop $0.00039 cached
+  conv-26-session_18 t22  json      facts=3  ct=174   stop $0.00026 cached
+  conv-26-session_18 t23  json      facts=2  ct=143   stop $0.00022 cached
+  saved conv-26-session_18 facts=80 $0.00896
+  conv-26-session_19 t0   json      facts=5  ct=305   stop $0.00042 cached
+  conv-26-session_19 t1   json      facts=7  ct=509   stop $0.00067 cached
+  conv-26-session_19 t2   json      facts=7  ct=487   stop $0.00065 cached
+  conv-26-session_19 t3   json      facts=5  ct=339   stop $0.00046 cached
+  conv-26-session_19 t4   json      facts=3  ct=278   stop $0.00039 cached
+  conv-26-session_19 t5   json      facts=4  ct=244   stop $0.00035 cached
+  conv-26-session_19 t6   json      facts=3  ct=224   stop $0.00033 cached
+  conv-26-session_19 t7   json      facts=3  ct=288   stop $0.00040 cached
+  conv-26-session_19 t8   json      facts=7  ct=471   stop $0.00063 cached
+  conv-26-session_19 t9   json      facts=4  ct=337   stop $0.00046 cached
+  conv-26-session_19 t10  json      facts=6  ct=538   stop $0.00071 cached
+  conv-26-session_19 t11  json      facts=1  ct=70    stop $0.00014 cached
+  conv-26-session_19 t12  json      facts=3  ct=264   stop $0.00037 cached
+  conv-26-session_19 t13  json      facts=2  ct=110   stop $0.00018 cached
+  conv-26-session_19 t14  json      facts=5  ct=321   stop $0.00045 cached
+  saved conv-26-session_19 facts=65 $0.00661
+conv-26 done: sessions=19 facts=1707 cost=$0.18343 complete=True
+conv-30: 19 sessions, 0 cached
+  conv-30-session_1 t0   json      facts=4  ct=259   stop $0.00036
+  conv-30-session_1 t1   json      facts=2  ct=129   stop $0.00021
+  conv-30-session_1 t2   json      facts=4  ct=248   stop $0.00035
+  conv-30-session_1 t3   json      facts=3  ct=173   stop $0.00026
+  conv-30-session_1 t4   json      facts=1  ct=57    stop $0.00012
+  conv-30-session_1 t5   json      facts=4  ct=257   stop $0.00037
+  conv-30-session_1 t6   json      facts=3  ct=269   stop $0.00038
+  conv-30-session_1 t7   json      facts=5  ct=406   stop $0.00054
+  conv-30-session_1 t8   json      facts=3  ct=260   stop $0.00036
+  conv-30-session_1 t9   json      facts=3  ct=167   stop $0.00025
+  conv-30-session_1 t10  json      facts=2  ct=119   stop $0.00019
+  conv-30-session_1 t11  json      facts=2  ct=112   stop $0.00019
+  conv-30-session_1 t12  json      facts=2  ct=114   stop $0.00019
+  conv-30-session_1 t13  json      facts=4  ct=408   stop $0.00055
+  conv-30-session_1 t14  json      facts=1  ct=76    stop $0.00014
+  conv-30-session_1 t15  json      facts=4  ct=290   stop $0.00041
+  conv-30-session_1 t16  json      facts=6  ct=546   stop $0.00072
+  conv-30-session_1 t17  json      facts=2  ct=148   stop $0.00023
+  conv-30-session_1 t18  json      facts=3  ct=247   stop $0.00036
+  conv-30-session_1 t19  json      facts=3  ct=333   stop $0.00046
+  conv-30-session_1 t20  json      facts=3  ct=331   stop $0.00045
+  conv-30-session_1 t21  json      facts=1  ct=76    stop $0.00014
+  conv-30-session_1 t22  json      facts=3  ct=216   stop $0.00031
+  conv-30-session_1 t23  json      facts=5  ct=487   stop $0.00065
+  conv-30-session_1 t24  json      facts=3  ct=214   stop $0.00031
+  conv-30-session_1 t25  json      facts=3  ct=272   stop $0.00038
+  conv-30-session_1 t26  json      facts=3  ct=295   stop $0.00041
+  conv-30-session_1 t27  json      facts=1  ct=61    stop $0.00012
+  saved conv-30-session_1 facts=83 $0.00941
+  conv-30-session_2 t0   json      facts=7  ct=557   stop $0.00074
+  conv-30-session_2 t1   json      facts=5  ct=430   stop $0.00057
+  conv-30-session_2 t2   json      facts=4  ct=287   stop $0.00040
+  conv-30-session_2 t3   json      facts=6  ct=388   stop $0.00054
+  conv-30-session_2 t4   json      facts=8  ct=712   stop $0.00091
+  conv-30-session_2 t5   json      facts=6  ct=402   stop $0.00054
+  conv-30-session_2 t6   json      facts=4  ct=344   stop $0.00047
+  conv-30-session_2 t7   json      facts=7  ct=403   stop $0.00054
+  conv-30-session_2 t8   json      facts=3  ct=312   stop $0.00043
+  conv-30-session_2 t9   json      facts=5  ct=313   stop $0.00044
+  conv-30-session_2 t10  json      facts=6  ct=378   stop $0.00051
+  conv-30-session_2 t11  json      facts=4  ct=270   stop $0.00038
+  conv-30-session_2 t12  json      facts=2  ct=130   stop $0.00021
+  conv-30-session_2 t13  json      facts=1  ct=73    stop $0.00014
+  conv-30-session_2 t14  json      facts=4  ct=340   stop $0.00046
+  conv-30-session_2 t15  json      facts=2  ct=136   stop $0.00021
+  saved conv-30-session_2 facts=74 $0.00749
+  conv-30-session_3 t0   json      facts=4  ct=239   stop $0.00035
+  conv-30-session_3 t1   json      facts=7  ct=449   stop $0.00061
+  conv-30-session_3 t2   json      facts=3  ct=283   stop $0.00040
+  conv-30-session_3 t3   json      facts=6  ct=559   stop $0.00074
+  conv-30-session_3 t4   json      facts=3  ct=194   stop $0.00029
+  conv-30-session_3 t5   json      facts=7  ct=427   stop $0.00058
+  conv-30-session_3 t6   json      facts=2  ct=137   stop $0.00021
+  conv-30-session_3 t7   json      facts=3  ct=296   stop $0.00041
+  conv-30-session_3 t8   json      facts=3  ct=291   stop $0.00041
+  conv-30-session_3 t9   json      facts=4  ct=276   stop $0.00039
+  conv-30-session_3 t10  json      facts=3  ct=166   stop $0.00025
+  conv-30-session_3 t11  json      facts=5  ct=280   stop $0.00039
+  conv-30-session_3 t12  json      facts=5  ct=305   stop $0.00042
+  conv-30-session_3 t13  json      facts=4  ct=231   stop $0.00033
+  saved conv-30-session_3 facts=59 $0.00577
+  conv-30-session_4 t0   json      facts=3  ct=204   stop $0.00030
+  conv-30-session_4 t1   json      facts=3  ct=215   stop $0.00031
+  conv-30-session_4 t2   json      facts=3  ct=311   stop $0.00043
+  conv-30-session_4 t3   json      facts=3  ct=203   stop $0.00030
+  conv-30-session_4 t4   json      facts=3  ct=190   stop $0.00029
+  conv-30-session_4 t5   json      facts=5  ct=312   stop $0.00043
+  conv-30-session_4 t6   json      facts=3  ct=202   stop $0.00030
+  conv-30-session_4 t7   json      facts=2  ct=179   stop $0.00027
+  conv-30-session_4 t8   json      facts=3  ct=181   stop $0.00027
+  conv-30-session_4 t9   json      facts=2  ct=207   stop $0.00030
+  conv-30-session_4 t10  json      facts=6  ct=536   stop $0.00071
+  conv-30-session_4 t11  json      facts=2  ct=110   stop $0.00018
+  conv-30-session_4 t12  json      facts=5  ct=377   stop $0.00051
+  conv-30-session_4 t13  json      facts=5  ct=429   stop $0.00057
+  conv-30-session_4 t14  json      facts=3  ct=261   stop $0.00037
+  conv-30-session_4 t15  json      facts=5  ct=419   stop $0.00056
+  conv-30-session_4 t16  json      facts=1  ct=57    stop $0.00012
+  conv-30-session_4 t17  json      facts=5  ct=289   stop $0.00040
+  conv-30-session_4 t18  json      facts=3  ct=166   stop $0.00025
+  saved conv-30-session_4 facts=65 $0.00685
+  conv-30-session_5 t0   json      facts=6  ct=536   stop $0.00071
+  conv-30-session_5 t1   json      facts=9  ct=564   stop $0.00075
+  conv-30-session_5 t2   json      facts=3  ct=337   stop $0.00046
+  conv-30-session_5 t3   json      facts=6  ct=353   stop $0.00049
+  conv-30-session_5 t4   json      facts=6  ct=577   stop $0.00076
+  conv-30-session_5 t5   json      facts=3  ct=232   stop $0.00033
+  conv-30-session_5 t6   json      facts=6  ct=374   stop $0.00051
+  conv-30-session_5 t7   json      facts=4  ct=229   stop $0.00033
+  conv-30-session_5 t8   json      facts=3  ct=260   stop $0.00037
+  conv-30-session_5 t9   json      facts=7  ct=484   stop $0.00065
+  conv-30-session_5 t10  json      facts=4  ct=264   stop $0.00037
+  conv-30-session_5 t11  json      facts=6  ct=543   stop $0.00071
+  conv-30-session_5 t12  json      facts=4  ct=291   stop $0.00041
+  conv-30-session_5 t13  json      facts=2  ct=104   stop $0.00017
+  conv-30-session_5 t14  json      facts=4  ct=248   stop $0.00035
+  conv-30-session_5 t15  json      facts=3  ct=239   stop $0.00035
+  conv-30-session_5 t16  json      facts=6  ct=349   stop $0.00048
+  conv-30-session_5 t17  json      facts=5  ct=313   stop $0.00044
+  conv-30-session_5 t18  json      facts=2  ct=216   stop $0.00031
+  conv-30-session_5 t19  json      facts=9  ct=658   stop $0.00086
+  conv-30-session_5 t20  json      facts=4  ct=345   stop $0.00047
+  conv-30-session_5 t21  json      facts=6  ct=376   stop $0.00051
+  conv-30-session_5 t22  json      facts=4  ct=241   stop $0.00034
+  saved conv-30-session_5 facts=112 $0.01113
+  conv-30-session_6 t0   json      facts=5  ct=309   stop $0.00043
+  conv-30-session_6 t1   json      facts=3  ct=167   stop $0.00025
+  conv-30-session_6 t2   json      facts=3  ct=204   stop $0.00030
+  conv-30-session_6 t3   json      facts=5  ct=314   stop $0.00043
+  conv-30-session_6 t4   json      facts=1  ct=76    stop $0.00014
+  conv-30-session_6 t5   json      facts=4  ct=300   stop $0.00042
+  conv-30-session_6 t6   json      facts=3  ct=210   stop $0.00030
+  conv-30-session_6 t7   json      facts=4  ct=258   stop $0.00037
+  conv-30-session_6 t8   json      facts=3  ct=340   stop $0.00047
+  conv-30-session_6 t9   json      facts=2  ct=142   stop $0.00022
+  conv-30-session_6 t10  json      facts=7  ct=420   stop $0.00057
+  conv-30-session_6 t11  json      facts=3  ct=270   stop $0.00038
+  conv-30-session_6 t12  json      facts=4  ct=245   stop $0.00035
+  conv-30-session_6 t13  json      facts=3  ct=267   stop $0.00037
+  conv-30-session_6 t14  json      facts=4  ct=283   stop $0.00039
+  conv-30-session_6 t15  json      facts=3  ct=284   stop $0.00040
+  conv-30-session_6 t16  json      facts=3  ct=211   stop $0.00031
+  conv-30-session_6 t17  json      facts=4  ct=354   stop $0.00048
+  conv-30-session_6 t18  json      facts=5  ct=463   stop $0.00062
+  saved conv-30-session_6 facts=69 $0.00720
+  conv-30-session_7 t0   json      facts=1  ct=73    stop $0.00014
+  conv-30-session_7 t1   json      facts=4  ct=357   stop $0.00048
+  conv-30-session_7 t2   json      facts=5  ct=291   stop $0.00041
+  conv-30-session_7 t3   json      facts=9  ct=622   stop $0.00081
+  conv-30-session_7 t4   json      facts=7  ct=395   stop $0.00053
+  conv-30-session_7 t5   json      facts=4  ct=270   stop $0.00038
+  conv-30-session_7 t6   json      facts=5  ct=333   stop $0.00046
+  conv-30-session_7 t7   json      facts=3  ct=232   stop $0.00033
+  conv-30-session_7 t8   json      facts=3  ct=203   stop $0.00030
+  conv-30-session_7 t9   json      facts=3  ct=262   stop $0.00037
+  conv-30-session_7 t10  json      facts=2  ct=118   stop $0.00019
+  conv-30-session_7 t11  json      facts=2  ct=111   stop $0.00018
+  conv-30-session_7 t12  json      facts=1  ct=69    stop $0.00013
+  conv-30-session_7 t13  json      facts=3  ct=187   stop $0.00027
+  conv-30-session_7 t14  json      facts=3  ct=159   stop $0.00024
+  conv-30-session_7 t15  json      facts=3  ct=209   stop $0.00030
+  conv-30-session_7 t16  json      facts=2  ct=114   stop $0.00019
+  saved conv-30-session_7 facts=60 $0.00573
+  conv-30-session_8 t0   json      facts=4  ct=341   stop $0.00046
+  conv-30-session_8 t1   json      facts=4  ct=281   stop $0.00039
+  conv-30-session_8 t2   json      facts=4  ct=218   stop $0.00032
+  conv-30-session_8 t3   json      facts=5  ct=316   stop $0.00044
+  conv-30-session_8 t4   json      facts=4  ct=385   stop $0.00051
+  conv-30-session_8 t5   json      facts=6  ct=385   stop $0.00053
+  conv-30-session_8 t6   json      facts=2  ct=140   stop $0.00022
+  conv-30-session_8 t7   json      facts=5  ct=304   stop $0.00042
+  conv-30-session_8 t8   json      facts=2  ct=121   stop $0.00020
+  conv-30-session_8 t9   json      facts=5  ct=308   stop $0.00043
+  conv-30-session_8 t10  json      facts=2  ct=153   stop $0.00024
+  conv-30-session_8 t11  json      facts=9  ct=621   stop $0.00082
+  conv-30-session_8 t12  json      facts=8  ct=513   stop $0.00069
+  conv-30-session_8 t13  json      facts=4  ct=254   stop $0.00036
+  conv-30-session_8 t14  json      facts=6  ct=537   stop $0.00071
+  conv-30-session_8 t15  json      facts=4  ct=352   stop $0.00048
+  conv-30-session_8 t16  json      facts=6  ct=396   stop $0.00054
+  conv-30-session_8 t17  json      facts=2  ct=209   stop $0.00031
+  conv-30-session_8 t18  json      facts=2  ct=223   stop $0.00032
+  conv-30-session_8 t19  json      facts=4  ct=379   stop $0.00051
+  conv-30-session_8 t20  json      facts=4  ct=431   stop $0.00057
+  conv-30-session_8 t21  json      facts=2  ct=110   stop $0.00018
+  conv-30-session_8 t22  json      facts=2  ct=214   stop $0.00031
+  conv-30-session_8 t23  json      facts=3  ct=263   stop $0.00037
+  conv-30-session_8 t24  json      facts=2  ct=111   stop $0.00019
+  conv-30-session_8 t25  json      facts=5  ct=314   stop $0.00043
+  saved conv-30-session_8 facts=106 $0.01094
+  conv-30-session_9 t0   json      facts=5  ct=330   stop $0.00046
+  conv-30-session_9 t1   json      facts=4  ct=259   stop $0.00037
+  conv-30-session_9 t2   json      facts=4  ct=244   stop $0.00035
+  conv-30-session_9 t3   json      facts=6  ct=483   stop $0.00064
+  conv-30-session_9 t4   json      facts=7  ct=423   stop $0.00057
+  conv-30-session_9 t5   json      facts=3  ct=259   stop $0.00036
+  conv-30-session_9 t6   json      facts=7  ct=428   stop $0.00058
+  conv-30-session_9 t7   json      facts=6  ct=541   stop $0.00071
+  conv-30-session_9 t8   json      facts=6  ct=424   stop $0.00058
+  conv-30-session_9 t9   json      facts=5  ct=339   stop $0.00047
+  conv-30-session_9 t10  json      facts=3  ct=292   stop $0.00040
+  conv-30-session_9 t11  json      facts=3  ct=263   stop $0.00037
+  conv-30-session_9 t12  json      facts=2  ct=127   stop $0.00020
+  conv-30-session_9 t13  json      facts=3  ct=173   stop $0.00026
+  saved conv-30-session_9 facts=64 $0.00633
+  conv-30-session_10 t0   json      facts=7  ct=460   stop $0.00063
+  conv-30-session_10 t1   json      facts=5  ct=327   stop $0.00046
+  conv-30-session_10 t2   json      facts=4  ct=256   stop $0.00036
+  conv-30-session_10 t3   json      facts=5  ct=291   stop $0.00041
+  conv-30-session_10 t4   json      facts=3  ct=226   stop $0.00033
+  conv-30-session_10 t5   json      facts=5  ct=353   stop $0.00049
+  conv-30-session_10 t6   json      facts=3  ct=214   stop $0.00031
+  conv-30-session_10 t7   json      facts=8  ct=477   stop $0.00064
+  conv-30-session_10 t8   json      facts=4  ct=346   stop $0.00047
+  conv-30-session_10 t9   json      facts=7  ct=619   stop $0.00080
+  conv-30-session_10 t10  json      facts=3  ct=165   stop $0.00025
+  conv-30-session_10 t11  json      facts=4  ct=277   stop $0.00039
+  conv-30-session_10 t12  json      facts=2  ct=116   stop $0.00019
+  conv-30-session_10 t13  json      facts=2  ct=119   stop $0.00019
+  saved conv-30-session_10 facts=62 $0.00592
+  conv-30-session_11 t0   json      facts=3  ct=320   stop $0.00044
+  conv-30-session_11 t1   json      facts=1  ct=83    stop $0.00015
+  conv-30-session_11 t2   json      facts=5  ct=431   stop $0.00057
+  conv-30-session_11 t3   json      facts=6  ct=369   stop $0.00050
+  conv-30-session_11 t4   json      facts=4  ct=349   stop $0.00048
+  conv-30-session_11 t5   json      facts=3  ct=318   stop $0.00044
+  conv-30-session_11 t6   json      facts=3  ct=208   stop $0.00030
+  conv-30-session_11 t7   json      facts=4  ct=225   stop $0.00032
+  conv-30-session_11 t8   json      facts=4  ct=349   stop $0.00047
+  conv-30-session_11 t9   json      facts=3  ct=302   stop $0.00042
+  conv-30-session_11 t10  json      facts=3  ct=276   stop $0.00039
+  conv-30-session_11 t11  json      facts=4  ct=254   stop $0.00036
+  conv-30-session_11 t12  json      facts=2  ct=159   stop $0.00024
+  conv-30-session_11 t13  json      facts=4  ct=288   stop $0.00041
+  conv-30-session_11 t14  json      facts=4  ct=398   stop $0.00054
+  conv-30-session_11 t15  json      facts=1  ct=58    stop $0.00012
+  conv-30-session_11 t16  json      facts=3  ct=262   stop $0.00037
+  conv-30-session_11 t17  json      facts=2  ct=182   stop $0.00027
+  conv-30-session_11 t18  json      facts=3  ct=273   stop $0.00038
+  conv-30-session_11 t19  json      facts=2  ct=114   stop $0.00019
+  conv-30-session_11 t20  json      facts=2  ct=132   stop $0.00021
+  conv-30-session_11 t21  json      facts=3  ct=206   stop $0.00030
+  saved conv-30-session_11 facts=69 $0.00787
+  conv-30-session_12 t0   json      facts=3  ct=273   stop $0.00038
+  conv-30-session_12 t1   json      facts=4  ct=342   stop $0.00047
+  conv-30-session_12 t2   json      facts=6  ct=400   stop $0.00054
+  conv-30-session_12 t3   json      facts=4  ct=362   stop $0.00049
+  conv-30-session_12 t4   json      facts=3  ct=206   stop $0.00031
+  conv-30-session_12 t5   json      facts=2  ct=144   stop $0.00023
+  conv-30-session_12 t6   json      facts=2  ct=204   stop $0.00030
+  conv-30-session_12 t7   json      facts=4  ct=374   stop $0.00051
+  conv-30-session_12 t8   json      facts=2  ct=193   stop $0.00029
+  conv-30-session_12 t9   json      facts=3  ct=195   stop $0.00029
+  conv-30-session_12 t10  json      facts=3  ct=273   stop $0.00038
+  conv-30-session_12 t11  json      facts=5  ct=344   stop $0.00047
+  conv-30-session_12 t12  json      facts=2  ct=206   stop $0.00030
+  conv-30-session_12 t13  json      facts=5  ct=414   stop $0.00055
+  conv-30-session_12 t14  json      facts=3  ct=168   stop $0.00025
+  conv-30-session_12 t15  json      facts=4  ct=349   stop $0.00048
+  conv-30-session_12 t16  json      facts=1  ct=67    stop $0.00013
+  conv-30-session_12 t17  json      facts=2  ct=182   stop $0.00027
+  conv-30-session_12 t18  json      facts=3  ct=159   stop $0.00024
+  saved conv-30-session_12 facts=61 $0.00686
+  conv-30-session_13 t0   json      facts=3  ct=166   stop $0.00025
+  conv-30-session_13 t1   json      facts=2  ct=183   stop $0.00027
+  conv-30-session_13 t2   json      facts=1  ct=64    stop $0.00013
+  conv-30-session_13 t3   json      facts=5  ct=358   stop $0.00050
+  conv-30-session_13 t4   json      facts=6  ct=368   stop $0.00050
+  conv-30-session_13 t5   json      facts=5  ct=339   stop $0.00047
+  conv-30-session_13 t6   json      facts=3  ct=231   stop $0.00033
+  conv-30-session_13 t7   json      facts=3  ct=241   stop $0.00035
+  conv-30-session_13 t8   json      facts=3  ct=292   stop $0.00041
+  conv-30-session_13 t9   json      facts=2  ct=113   stop $0.00019
+  conv-30-session_13 t10  json      facts=5  ct=461   stop $0.00061
+  conv-30-session_13 t11  json      facts=3  ct=195   stop $0.00029
+  conv-30-session_13 t12  json      facts=7  ct=467   stop $0.00062
+  conv-30-session_13 t13  json      facts=1  ct=67    stop $0.00013
+  conv-30-session_13 t14  json      facts=3  ct=160   stop $0.00024
+  conv-30-session_13 t15  json      facts=4  ct=398   stop $0.00054
+  conv-30-session_13 t16  json      facts=2  ct=124   stop $0.00020
+  conv-30-session_13 t17  json      facts=2  ct=237   stop $0.00034
+  conv-30-session_13 t18  json      facts=1  ct=61    stop $0.00012
+  conv-30-session_13 t19  json      facts=3  ct=207   stop $0.00030
+  conv-30-session_13 t20  json      facts=2  ct=107   stop $0.00018
+  conv-30-session_13 t21  json      facts=3  ct=166   stop $0.00025
+  conv-30-session_13 t22  json      facts=5  ct=293   stop $0.00041
+  saved conv-30-session_13 facts=74 $0.00762
+  conv-30-session_14 t0   json      facts=4  ct=241   stop $0.00035
+  conv-30-session_14 t1   json      facts=5  ct=279   stop $0.00039
+  conv-30-session_14 t2   json      facts=4  ct=252   stop $0.00036
+  conv-30-session_14 t3   json      facts=4  ct=348   stop $0.00047
+  conv-30-session_14 t4   json      facts=3  ct=184   stop $0.00028
+  conv-30-session_14 t5   json      facts=2  ct=144   stop $0.00022
+  conv-30-session_14 t6   json      facts=2  ct=144   stop $0.00022
+  conv-30-session_14 t7   json      facts=6  ct=340   stop $0.00047
+  conv-30-session_14 t8   json      facts=3  ct=258   stop $0.00036
+  conv-30-session_14 t9   json      facts=6  ct=550   stop $0.00072
+  conv-30-session_14 t10  json      facts=3  ct=265   stop $0.00037
+  conv-30-session_14 t11  json      facts=4  ct=376   stop $0.00051
+  conv-30-session_14 t12  json      facts=2  ct=177   stop $0.00026
+  conv-30-session_14 t13  json      facts=7  ct=433   stop $0.00058
+  conv-30-session_14 t14  json      facts=6  ct=509   stop $0.00067
+  conv-30-session_14 t15  json      facts=2  ct=211   stop $0.00031
+  conv-30-session_14 t16  json      facts=2  ct=146   stop $0.00023
+  conv-30-session_14 t17  json      facts=2  ct=137   stop $0.00021
+  conv-30-session_14 t18  json      facts=2  ct=135   stop $0.00021
+  conv-30-session_14 t19  json      facts=2  ct=185   stop $0.00027
+  saved conv-30-session_14 facts=71 $0.00747
+  conv-30-session_15 t0   json      facts=3  ct=191   stop $0.00028
+  conv-30-session_15 t1   json      facts=1  ct=71    stop $0.00014
+  conv-30-session_15 t2   json      facts=1  ct=105   stop $0.00018
+  conv-30-session_15 t3   json      facts=1  ct=72    stop $0.00014
+  conv-30-session_15 t4   json      facts=4  ct=313   stop $0.00044
+  conv-30-session_15 t5   json      facts=6  ct=412   stop $0.00055
+  conv-30-session_15 t6   json      facts=4  ct=340   stop $0.00046
+  conv-30-session_15 t7   json      facts=8  ct=494   stop $0.00066
+  conv-30-session_15 t8   json      facts=6  ct=355   stop $0.00049
+  conv-30-session_15 t9   json      facts=3  ct=169   stop $0.00025
+  conv-30-session_15 t10  json      facts=2  ct=131   stop $0.00021
+  conv-30-session_15 t11  json      facts=4  ct=375   stop $0.00051
+  conv-30-session_15 t12  json      facts=4  ct=388   stop $0.00052
+  conv-30-session_15 t13  json      facts=1  ct=70    stop $0.00013
+  conv-30-session_15 t14  json      facts=1  ct=59    stop $0.00012
+  conv-30-session_15 t15  json      facts=3  ct=268   stop $0.00038
+  conv-30-session_15 t16  json      facts=1  ct=63    stop $0.00012
+  conv-30-session_15 t17  json      facts=1  ct=75    stop $0.00014
+  conv-30-session_15 t18  json      facts=3  ct=312   stop $0.00043
+  conv-30-session_15 t19  json      facts=1  ct=56    stop $0.00012
+  conv-30-session_15 t20  json      facts=2  ct=137   stop $0.00022
+  conv-30-session_15 t21  json      facts=2  ct=106   stop $0.00018
+  saved conv-30-session_15 facts=62 $0.00665
+  conv-30-session_16 t0   json      facts=4  ct=407   stop $0.00055
+  conv-30-session_16 t1   json      facts=4  ct=271   stop $0.00038
+  conv-30-session_16 t2   json      facts=8  ct=538   stop $0.00071
+  conv-30-session_16 t3   json      facts=1  ct=69    stop $0.00013
+  conv-30-session_16 t4   json      facts=1  ct=79    stop $0.00015
+  conv-30-session_16 t5   json      facts=4  ct=260   stop $0.00037
+  conv-30-session_16 t6   json      facts=2  ct=112   stop $0.00019
+  conv-30-session_16 t7   json      facts=5  ct=430   stop $0.00057
+  conv-30-session_16 t8   json      facts=4  ct=308   stop $0.00043
+  conv-30-session_16 t9   json      facts=2  ct=135   stop $0.00021
+  conv-30-session_16 t10  json      facts=2  ct=143   stop $0.00022
+  conv-30-session_16 t11  json      facts=4  ct=276   stop $0.00039
+  conv-30-session_16 t12  json      facts=5  ct=379   stop $0.00052
+  conv-30-session_16 t13  json      facts=4  ct=343   stop $0.00046
+  conv-30-session_16 t14  json      facts=1  ct=86    stop $0.00015
+  conv-30-session_16 t15  json      facts=4  ct=403   stop $0.00054
+  saved conv-30-session_16 facts=55 $0.00597
+  conv-30-session_17 t0   json      facts=10 ct=594   stop $0.00078
+  conv-30-session_17 t1   json      facts=4  ct=273   stop $0.00039
+  conv-30-session_17 t2   json      facts=2  ct=140   stop $0.00022
+  conv-30-session_17 t3   json      facts=9  ct=572   stop $0.00075
+  conv-30-session_17 t4   json      facts=1  ct=69    stop $0.00013
+  conv-30-session_17 t5   json      facts=1  ct=71    stop $0.00014
+  conv-30-session_17 t6   json      facts=5  ct=401   stop $0.00054
+  conv-30-session_17 t7   json      facts=6  ct=541   stop $0.00071
+  conv-30-session_17 t8   json      facts=3  ct=287   stop $0.00040
+  conv-30-session_17 t9   json      facts=5  ct=325   stop $0.00045
+  conv-30-session_17 t10  json      facts=1  ct=82    stop $0.00015
+  conv-30-session_17 t11  json      facts=3  ct=266   stop $0.00037
+  conv-30-session_17 t12  json      facts=2  ct=143   stop $0.00022
+  conv-30-session_17 t13  json      facts=2  ct=113   stop $0.00019
+  conv-30-session_17 t14  json      facts=5  ct=435   stop $0.00058
+  conv-30-session_17 t15  json      facts=7  ct=608   stop $0.00079
+  conv-30-session_17 t16  json      facts=2  ct=139   stop $0.00022
+  conv-30-session_17 t17  json      facts=2  ct=234   stop $0.00034
+  conv-30-session_17 t18  json      facts=1  ct=75    stop $0.00014
+  conv-30-session_17 t19  json      facts=1  ct=63    stop $0.00012
+  conv-30-session_17 t20  json      facts=1  ct=96    stop $0.00016
+  saved conv-30-session_17 facts=73 $0.00779
+  conv-30-session_18 t0   json      facts=5  ct=335   stop $0.00046
+  conv-30-session_18 t1   json      facts=8  ct=447   stop $0.00060
+  conv-30-session_18 t2   json      facts=11 ct=630   stop $0.00082
+  conv-30-session_18 t3   json      facts=5  ct=287   stop $0.00040
+  conv-30-session_18 t4   json      facts=6  ct=420   stop $0.00057
+  conv-30-session_18 t5   json      facts=5  ct=451   stop $0.00060
+  conv-30-session_18 t6   json      facts=5  ct=465   stop $0.00062
+  conv-30-session_18 t7   json      facts=6  ct=349   stop $0.00048
+  conv-30-session_18 t8   json      facts=4  ct=270   stop $0.00038
+  conv-30-session_18 t9   json      facts=4  ct=243   stop $0.00035
+  conv-30-session_18 t10  json      facts=4  ct=291   stop $0.00040
+  conv-30-session_18 t11  json      facts=4  ct=270   stop $0.00038
+  conv-30-session_18 t12  json      facts=5  ct=341   stop $0.00047
+  conv-30-session_18 t13  json      facts=5  ct=492   stop $0.00065
+  conv-30-session_18 t14  json      facts=2  ct=175   stop $0.00026
+  conv-30-session_18 t15  json      facts=2  ct=126   stop $0.00020
+  conv-30-session_18 t16  json      facts=3  ct=205   stop $0.00030
+  conv-30-session_18 t17  json      facts=4  ct=365   stop $0.00049
+  conv-30-session_18 t18  json      facts=5  ct=308   stop $0.00043
+  conv-30-session_18 t19  json      facts=6  ct=326   stop $0.00045
+  conv-30-session_18 t20  json      facts=4  ct=345   stop $0.00047
+  conv-30-session_18 t21  json      facts=1  ct=67    stop $0.00013
+  saved conv-30-session_18 facts=104 $0.00992
+  conv-30-session_19 t0   json      facts=5  ct=439   stop $0.00058
+  conv-30-session_19 t1   json      facts=7  ct=523   stop $0.00069
+  conv-30-session_19 t2   json      facts=4  ct=379   stop $0.00051
+  conv-30-session_19 t3   json      facts=1  ct=78    stop $0.00014
+  conv-30-session_19 t4   json      facts=2  ct=148   stop $0.00023
+  conv-30-session_19 t5   json      facts=6  ct=448   stop $0.00061
+  conv-30-session_19 t6   json      facts=3  ct=281   stop $0.00039
+  conv-30-session_19 t7   json      facts=2  ct=216   stop $0.00031
+  conv-30-session_19 t8   json      facts=3  ct=299   stop $0.00041
+  conv-30-session_19 t9   json      facts=5  ct=485   stop $0.00064
+  conv-30-session_19 t10  json      facts=2  ct=116   stop $0.00019
+  conv-30-session_19 t11  json      facts=2  ct=167   stop $0.00025
+  conv-30-session_19 t12  json      facts=1  ct=66    stop $0.00013
+  conv-30-session_19 t13  json      facts=1  ct=75    stop $0.00014
+  saved conv-30-session_19 facts=44 $0.00522
+conv-30 done: sessions=19 facts=1367 cost=$0.14215 complete=True
+conv-41: 32 sessions, 0 cached
+  conv-41-session_1 t0   json      facts=3  ct=153   stop $0.00023
+  conv-41-session_1 t1   json      facts=4  ct=343   stop $0.00047
+  conv-41-session_1 t2   json      facts=5  ct=432   stop $0.00057
+  conv-41-session_1 t3   json      facts=3  ct=173   stop $0.00026
+  conv-41-session_1 t4   json      facts=2  ct=223   stop $0.00032
+  conv-41-session_1 t5   json      facts=3  ct=167   stop $0.00025
+  conv-41-session_1 t6   json      facts=2  ct=150   stop $0.00023
+  conv-41-session_1 t7   json      facts=2  ct=126   stop $0.00020
+  conv-41-session_1 t8   json      facts=2  ct=162   stop $0.00025
+  conv-41-session_1 t9   json      facts=4  ct=312   stop $0.00044
+  conv-41-session_1 t10  json      facts=1  ct=63    stop $0.00013
+  conv-41-session_1 t11  json      facts=2  ct=124   stop $0.00020
+  conv-41-session_1 t12  json      facts=3  ct=176   stop $0.00027
+  conv-41-session_1 t13  json      facts=3  ct=167   stop $0.00025
+  conv-41-session_1 t14  json      facts=3  ct=273   stop $0.00038
+  conv-41-session_1 t15  json      facts=1  ct=51    stop $0.00011
+  saved conv-41-session_1 facts=43 $0.00458
+  conv-41-session_2 t0   json      facts=4  ct=354   stop $0.00048
+  conv-41-session_2 t1   json      facts=3  ct=283   stop $0.00039
+  conv-41-session_2 t2   json      facts=2  ct=149   stop $0.00023
+  conv-41-session_2 t3   json      facts=4  ct=363   stop $0.00049
+  conv-41-session_2 t4   json      facts=2  ct=217   stop $0.00032
+  conv-41-session_2 t5   json      facts=4  ct=371   stop $0.00050
+  conv-41-session_2 t6   json      facts=2  ct=205   stop $0.00030
+  conv-41-session_2 t7   json      facts=3  ct=188   stop $0.00028
+  conv-41-session_2 t8   json      facts=3  ct=259   stop $0.00037
+  conv-41-session_2 t9   json      facts=7  ct=430   stop $0.00058
+  conv-41-session_2 t10  json      facts=3  ct=280   stop $0.00039
+  conv-41-session_2 t11  json      facts=3  ct=269   stop $0.00038
+  conv-41-session_2 t12  json      facts=3  ct=258   stop $0.00036
+  conv-41-session_2 t13  json      facts=5  ct=326   stop $0.00045
+  conv-41-session_2 t14  json      facts=2  ct=181   stop $0.00027
+  conv-41-session_2 t15  json      facts=6  ct=361   stop $0.00049
+  conv-41-session_2 t16  json      facts=6  ct=340   stop $0.00047
+  conv-41-session_2 t17  json      facts=2  ct=139   stop $0.00022
+  conv-41-session_2 t18  json      facts=2  ct=192   stop $0.00029
+  conv-41-session_2 t19  json      facts=3  ct=245   stop $0.00036
+  conv-41-session_2 t20  json      facts=4  ct=371   stop $0.00050
+  conv-41-session_2 t21  json      facts=3  ct=258   stop $0.00036
+  conv-41-session_2 t22  json      facts=4  ct=277   stop $0.00039
+  conv-41-session_2 t23  json      facts=6  ct=335   stop $0.00046
+  conv-41-session_2 t24  json      facts=4  ct=255   stop $0.00036
+  conv-41-session_2 t25  json      facts=1  ct=66    stop $0.00013
+  conv-41-session_2 t26  json      facts=4  ct=340   stop $0.00046
+  conv-41-session_2 t27  json      facts=3  ct=221   stop $0.00032
+  saved conv-41-session_2 facts=98 $0.01061
+  conv-41-session_3 t0   json      facts=6  ct=412   stop $0.00056
+  conv-41-session_3 t1   json      facts=3  ct=257   stop $0.00036
+  conv-41-session_3 t2   json      facts=3  ct=281   stop $0.00039
+  conv-41-session_3 t3   json      facts=4  ct=316   stop $0.00044
+  conv-41-session_3 t4   json      facts=7  ct=404   stop $0.00055
+  conv-41-session_3 t5   json      facts=3  ct=188   stop $0.00028
+  conv-41-session_3 t6   json      facts=2  ct=152   stop $0.00024
+  conv-41-session_3 t7   json      facts=2  ct=223   stop $0.00032
+  conv-41-session_3 t8   json      facts=3  ct=200   stop $0.00029
+  conv-41-session_3 t9   json      facts=6  ct=497   stop $0.00065
+  conv-41-session_3 t10  json      facts=4  ct=238   stop $0.00034
+  conv-41-session_3 t11  json      facts=5  ct=305   stop $0.00043
+  conv-41-session_3 t12  json      facts=2  ct=112   stop $0.00018
+  conv-41-session_3 t13  json      facts=4  ct=351   stop $0.00048
+  conv-41-session_3 t14  json      facts=5  ct=291   stop $0.00041
+  conv-41-session_3 t15  json      facts=2  ct=112   stop $0.00019
+  conv-41-session_3 t16  json      facts=2  ct=203   stop $0.00030
+  saved conv-41-session_3 facts=63 $0.00643
+  conv-41-session_4 t0   json      facts=3  ct=225   stop $0.00033
+  conv-41-session_4 t1   json      facts=4  ct=288   stop $0.00041
+  conv-41-session_4 t2   json      facts=4  ct=379   stop $0.00051
+  conv-41-session_4 t3   json      facts=2  ct=113   stop $0.00019
+  conv-41-session_4 t4   json      facts=2  ct=135   stop $0.00022
+  conv-41-session_4 t5   json      facts=5  ct=261   stop $0.00037
+  conv-41-session_4 t6   json      facts=2  ct=117   stop $0.00019
+  conv-41-session_4 t7   json      facts=1  ct=89    stop $0.00016
+  conv-41-session_4 t8   json      facts=5  ct=332   stop $0.00046
+  conv-41-session_4 t9   json      facts=4  ct=349   stop $0.00047
+  conv-41-session_4 t10  json      facts=2  ct=192   stop $0.00029
+  conv-41-session_4 t11  json      facts=6  ct=354   stop $0.00049
+  conv-41-session_4 t12  json      facts=3  ct=309   stop $0.00043
+  conv-41-session_4 t13  json      facts=2  ct=116   stop $0.00019
+  conv-41-session_4 t14  json      facts=2  ct=113   stop $0.00019
+  conv-41-session_4 t15  json      facts=2  ct=119   stop $0.00019
+  conv-41-session_4 t16  json      facts=3  ct=318   stop $0.00044
+  conv-41-session_4 t17  json      facts=3  ct=250   stop $0.00035
+  conv-41-session_4 t18  json      facts=5  ct=437   stop $0.00058
+  conv-41-session_4 t19  json      facts=4  ct=409   stop $0.00055
+  conv-41-session_4 t20  json      facts=2  ct=198   stop $0.00029
+  conv-41-session_4 t21  json      facts=4  ct=362   stop $0.00049
+  conv-41-session_4 t22  json      facts=5  ct=488   stop $0.00064
+  conv-41-session_4 t23  json      facts=3  ct=163   stop $0.00025
+  conv-41-session_4 t24  json      facts=2  ct=119   stop $0.00019
+  conv-41-session_4 t25  json      facts=2  ct=143   stop $0.00022
+  saved conv-41-session_4 facts=82 $0.00908
+  conv-41-session_5 t0   json      facts=6  ct=411   stop $0.00057
+  conv-41-session_5 t1   json      facts=7  ct=414   stop $0.00056
+  conv-41-session_5 t2   json      facts=4  ct=239   stop $0.00035
+  conv-41-session_5 t3   json      facts=6  ct=351   stop $0.00048
+  conv-41-session_5 t4   json      facts=4  ct=273   stop $0.00038
+  conv-41-session_5 t5   json      facts=6  ct=375   stop $0.00052
+  conv-41-session_5 t6   json      facts=2  ct=178   stop $0.00027
+  conv-41-session_5 t7   json      facts=7  ct=427   stop $0.00057
+  conv-41-session_5 t8   json      facts=4  ct=352   stop $0.00048
+  conv-41-session_5 t9   json      facts=8  ct=482   stop $0.00065
+  conv-41-session_5 t10  json      facts=4  ct=277   stop $0.00039
+  conv-41-session_5 t11  json      facts=2  ct=136   stop $0.00021
+  conv-41-session_5 t12  json      facts=5  ct=331   stop $0.00046
+  conv-41-session_5 t13  json      facts=3  ct=283   stop $0.00039
+  conv-41-session_5 t14  json      facts=3  ct=209   stop $0.00031
+  conv-41-session_5 t15  json      facts=3  ct=205   stop $0.00030
+  saved conv-41-session_5 facts=74 $0.00688
+  conv-41-session_6 t0   json      facts=4  ct=238   stop $0.00035
+  conv-41-session_6 t1   json      facts=5  ct=456   stop $0.00061
+  conv-41-session_6 t2   json      facts=4  ct=373   stop $0.00051
+  conv-41-session_6 t3   json      facts=4  ct=304   stop $0.00042
+  conv-41-session_6 t4   json      facts=7  ct=635   stop $0.00083
+  conv-41-session_6 t5   json      facts=3  ct=183   stop $0.00028
+  conv-41-session_6 t6   json      facts=5  ct=336   stop $0.00047
+  conv-41-session_6 t7   json      facts=3  ct=199   stop $0.00030
+  conv-41-session_6 t8   json      facts=5  ct=370   stop $0.00051
+  conv-41-session_6 t9   json      facts=4  ct=274   stop $0.00039
+  conv-41-session_6 t10  json      facts=1  ct=63    stop $0.00013
+  conv-41-session_6 t11  json      facts=6  ct=393   stop $0.00053
+  conv-41-session_6 t12  json      facts=2  ct=142   stop $0.00022
+  conv-41-session_6 t13  json      facts=3  ct=274   stop $0.00038
+  conv-41-session_6 t14  json      facts=2  ct=128   stop $0.00020
+  conv-41-session_6 t15  json      facts=5  ct=372   stop $0.00051
+  conv-41-session_6 t16  json      facts=2  ct=214   stop $0.00031
+  conv-41-session_6 t17  json      facts=5  ct=440   stop $0.00059
+  conv-41-session_6 t18  json      facts=3  ct=314   stop $0.00043
+  conv-41-session_6 t19  json      facts=2  ct=173   stop $0.00026
+  conv-41-session_6 t20  json      facts=2  ct=124   stop $0.00020
+  conv-41-session_6 t21  json      facts=5  ct=360   stop $0.00049
+  saved conv-41-session_6 facts=82 $0.00892
+  conv-41-session_7 t0   json      facts=2  ct=175   stop $0.00027
+  conv-41-session_7 t1   json      facts=3  ct=201   stop $0.00031
+  conv-41-session_7 t2   json      facts=5  ct=343   stop $0.00047
+  conv-41-session_7 t3   json      facts=2  ct=148   stop $0.00023
+  conv-41-session_7 t4   json      facts=8  ct=603   stop $0.00079
+  conv-41-session_7 t5   json      facts=2  ct=169   stop $0.00026
+  conv-41-session_7 t6   json      facts=6  ct=343   stop $0.00047
+  conv-41-session_7 t7   json      facts=1  ct=82    stop $0.00015
+  conv-41-session_7 t8   json      facts=2  ct=196   stop $0.00029
+  conv-41-session_7 t9   json      facts=5  ct=375   stop $0.00051
+  conv-41-session_7 t10  json      facts=2  ct=186   stop $0.00028
+  conv-41-session_7 t11  json      facts=1  ct=89    stop $0.00016
+  conv-41-session_7 t12  json      facts=3  ct=275   stop $0.00038
+  conv-41-session_7 t13  json      facts=4  ct=242   stop $0.00035
+  conv-41-session_7 t14  json      facts=4  ct=245   stop $0.00035
+  conv-41-session_7 t15  json      facts=4  ct=246   stop $0.00035
+  conv-41-session_7 t16  json      facts=2  ct=199   stop $0.00029
+  saved conv-41-session_7 facts=56 $0.00590
+  conv-41-session_8 t0   json      facts=7  ct=600   stop $0.00078
+  conv-41-session_8 t1   json      facts=5  ct=312   stop $0.00044
+  conv-41-session_8 t2   json      facts=4  ct=275   stop $0.00038
+  conv-41-session_8 t3   json      facts=4  ct=333   stop $0.00045
+  conv-41-session_8 t4   json      facts=3  ct=325   stop $0.00045
+  conv-41-session_8 t5   json      facts=4  ct=271   stop $0.00038
+  conv-41-session_8 t6   json      facts=2  ct=132   stop $0.00021
+  conv-41-session_8 t7   json      facts=5  ct=468   stop $0.00063
+  conv-41-session_8 t8   json      facts=3  ct=313   stop $0.00043
+  conv-41-session_8 t9   json      facts=2  ct=132   stop $0.00021
+  conv-41-session_8 t10  json      facts=1  ct=59    stop $0.00012
+  conv-41-session_8 t11  json      facts=6  ct=378   stop $0.00052
+  conv-41-session_8 t12  json      facts=4  ct=430   stop $0.00058
+  conv-41-session_8 t13  json      facts=3  ct=262   stop $0.00037
+  conv-41-session_8 t14  json      facts=6  ct=380   stop $0.00052
+  conv-41-session_8 t15  json      facts=2  ct=135   stop $0.00021
+  conv-41-session_8 t16  json      facts=5  ct=306   stop $0.00042
+  conv-41-session_8 t17  json      facts=5  ct=358   stop $0.00049
+  conv-41-session_8 t18  json      facts=2  ct=191   stop $0.00028
+  conv-41-session_8 t19  json      facts=5  ct=317   stop $0.00044
+  conv-41-session_8 t20  json      facts=5  ct=315   stop $0.00044
+  conv-41-session_8 t21  json      facts=3  ct=178   stop $0.00027
+  conv-41-session_8 t22  json      facts=7  ct=406   stop $0.00054
+  conv-41-session_8 t23  json      facts=1  ct=68    stop $0.00013
+  conv-41-session_8 t24  json      facts=3  ct=264   stop $0.00038
+  conv-41-session_8 t25  json      facts=4  ct=305   stop $0.00043
+  saved conv-41-session_8 facts=101 $0.01051
+  conv-41-session_9 t0   json      facts=6  ct=344   stop $0.00047
+  conv-41-session_9 t1   json      facts=4  ct=260   stop $0.00037
+  conv-41-session_9 t2   json      facts=3  ct=181   stop $0.00027
+  conv-41-session_9 t3   json      facts=4  ct=262   stop $0.00037
+  conv-41-session_9 t4   json      facts=1  ct=60    stop $0.00012
+  conv-41-session_9 t5   json      facts=4  ct=228   stop $0.00033
+  conv-41-session_9 t6   json      facts=3  ct=227   stop $0.00033
+  conv-41-session_9 t7   json      facts=3  ct=296   stop $0.00041
+  conv-41-session_9 t8   json      facts=2  ct=133   stop $0.00021
+  conv-41-session_9 t9   json      facts=4  ct=439   stop $0.00059
+  conv-41-session_9 t10  json      facts=3  ct=180   stop $0.00027
+  conv-41-session_9 t11  json      facts=6  ct=410   stop $0.00055
+  conv-41-session_9 t12  json      facts=4  ct=327   stop $0.00045
+  conv-41-session_9 t13  json      facts=3  ct=290   stop $0.00040
+  conv-41-session_9 t14  json      facts=2  ct=112   stop $0.00019
+  conv-41-session_9 t15  json      facts=3  ct=243   stop $0.00034
+  conv-41-session_9 t16  json      facts=4  ct=294   stop $0.00042
+  conv-41-session_9 t17  json      facts=5  ct=328   stop $0.00046
+  saved conv-41-session_9 facts=64 $0.00654
+  conv-41-session_10 t0   json      facts=6  ct=366   stop $0.00051
+  conv-41-session_10 t1   json      facts=3  ct=218   stop $0.00032
+  conv-41-session_10 t2   json      facts=6  ct=385   stop $0.00053
+  conv-41-session_10 t3   json      facts=2  ct=116   stop $0.00019
+  conv-41-session_10 t4   json      facts=4  ct=262   stop $0.00037
+  conv-41-session_10 t5   json      facts=3  ct=212   stop $0.00031
+  conv-41-session_10 t6   json      facts=4  ct=276   stop $0.00039
+  conv-41-session_10 t7   json      facts=5  ct=444   stop $0.00059
+  conv-41-session_10 t8   json      facts=5  ct=320   stop $0.00045
+  conv-41-session_10 t9   json      facts=7  ct=457   stop $0.00062
+  conv-41-session_10 t10  json      facts=5  ct=336   stop $0.00046
+  conv-41-session_10 t11  json      facts=6  ct=429   stop $0.00058
+  conv-41-session_10 t12  json      facts=5  ct=482   stop $0.00065
+  conv-41-session_10 t13  json      facts=4  ct=369   stop $0.00050
+  conv-41-session_10 t14  json      facts=3  ct=279   stop $0.00039
+  conv-41-session_10 t15  json      facts=4  ct=382   stop $0.00052
+  conv-41-session_10 t16  json      facts=6  ct=333   stop $0.00046
+  conv-41-session_10 t17  json      facts=4  ct=351   stop $0.00048
+  saved conv-41-session_10 facts=82 $0.00829
+  conv-41-session_11 t0   json      facts=9  ct=504   stop $0.00067
+  conv-41-session_11 t1   json      facts=4  ct=362   stop $0.00049
+  conv-41-session_11 t2   json      facts=8  ct=507   stop $0.00068
+  conv-41-session_11 t3   json      facts=2  ct=148   stop $0.00023
+  conv-41-session_11 t4   json      facts=3  ct=178   stop $0.00027
+  conv-41-session_11 t5   json      facts=3  ct=280   stop $0.00039
+  conv-41-session_11 t6   json      facts=2  ct=113   stop $0.00019
+  conv-41-session_11 t7   json      facts=3  ct=174   stop $0.00026
+  conv-41-session_11 t8   json      facts=5  ct=308   stop $0.00043
+  conv-41-session_11 t9   json      facts=8  ct=497   stop $0.00066
+  conv-41-session_11 t10  json      facts=3  ct=265   stop $0.00037
+  conv-41-session_11 t11  json      facts=5  ct=312   stop $0.00044
+  conv-41-session_11 t12  json      facts=4  ct=213   stop $0.00031
+  conv-41-session_11 t13  json      facts=6  ct=385   stop $0.00053
+  conv-41-session_11 t14  json      facts=3  ct=259   stop $0.00036
+  conv-41-session_11 t15  json      facts=3  ct=270   stop $0.00038
+  conv-41-session_11 t16  json      facts=3  ct=256   stop $0.00036
+  conv-41-session_11 t17  json      facts=3  ct=292   stop $0.00041
+  conv-41-session_11 t18  json      facts=3  ct=265   stop $0.00037
+  conv-41-session_11 t19  json      facts=3  ct=262   stop $0.00037
+  conv-41-session_11 t20  json      facts=3  ct=196   stop $0.00029
+  saved conv-41-session_11 facts=86 $0.00845
+  conv-41-session_12 t0   json      facts=5  ct=308   stop $0.00043
+  conv-41-session_12 t1   json      facts=4  ct=300   stop $0.00042
+  conv-41-session_12 t2   json      facts=8  ct=471   stop $0.00063
+  conv-41-session_12 t3   json      facts=3  ct=184   stop $0.00027
+  conv-41-session_12 t4   json      facts=3  ct=268   stop $0.00039
+  conv-41-session_12 t5   json      facts=6  ct=396   stop $0.00053
+  conv-41-session_12 t6   json      facts=7  ct=503   stop $0.00067
+  conv-41-session_12 t7   json      facts=3  ct=217   stop $0.00031
+  conv-41-session_12 t8   json      facts=4  ct=293   stop $0.00041
+  conv-41-session_12 t9   json      facts=3  ct=306   stop $0.00042
+  conv-41-session_12 t10  json      facts=3  ct=262   stop $0.00038
+  conv-41-session_12 t11  json      facts=2  ct=150   stop $0.00023
+  conv-41-session_12 t12  json      facts=7  ct=452   stop $0.00060
+  conv-41-session_12 t13  json      facts=3  ct=214   stop $0.00031
+  conv-41-session_12 t14  json      facts=3  ct=215   stop $0.00032
+  conv-41-session_12 t15  json      facts=2  ct=152   stop $0.00023
+  conv-41-session_12 t16  json      facts=3  ct=179   stop $0.00027
+  conv-41-session_12 t17  json      facts=2  ct=140   stop $0.00022
+  conv-41-session_12 t18  json      facts=2  ct=120   stop $0.00020
+  conv-41-session_12 t19  json      facts=3  ct=178   stop $0.00027
+  conv-41-session_12 t20  json      facts=5  ct=280   stop $0.00039
+  conv-41-session_12 t21  json      facts=4  ct=246   stop $0.00035
+  conv-41-session_12 t22  json      facts=2  ct=202   stop $0.00030
+  saved conv-41-session_12 facts=87 $0.00855
+  conv-41-session_13 t0   json      facts=3  ct=191   stop $0.00028
+  conv-41-session_13 t1   json      facts=3  ct=193   stop $0.00028
+  conv-41-session_13 t2   json      facts=2  ct=136   stop $0.00022
+  conv-41-session_13 t3   json      facts=4  ct=414   stop $0.00055
+  conv-41-session_13 t4   json      facts=7  ct=641   stop $0.00083
+  conv-41-session_13 t5   json      facts=3  ct=242   stop $0.00035
+  conv-41-session_13 t6   json      facts=3  ct=187   stop $0.00028
+  conv-41-session_13 t7   json      facts=4  ct=397   stop $0.00053
+  conv-41-session_13 t8   json      facts=3  ct=160   stop $0.00024
+  conv-41-session_13 t9   json      facts=2  ct=149   stop $0.00023
+  conv-41-session_13 t10  json      facts=2  ct=140   stop $0.00022
+  conv-41-session_13 t11  json      facts=6  ct=426   stop $0.00058
+  conv-41-session_13 t12  json      facts=3  ct=201   stop $0.00030
+  conv-41-session_13 t13  json      facts=3  ct=218   stop $0.00032
+  conv-41-session_13 t14  json      facts=4  ct=387   stop $0.00052
+  conv-41-session_13 t15  json      facts=4  ct=269   stop $0.00038
+  conv-41-session_13 t16  json      facts=7  ct=444   stop $0.00060
+  conv-41-session_13 t17  json      facts=7  ct=417   stop $0.00056
+  conv-41-session_13 t18  json      facts=2  ct=127   stop $0.00021
+  conv-41-session_13 t19  json      facts=3  ct=218   stop $0.00032
+  conv-41-session_13 t20  json      facts=4  ct=346   stop $0.00047
+  conv-41-session_13 t21  json      facts=4  ct=286   stop $0.00040
+  conv-41-session_13 t22  json      facts=2  ct=132   stop $0.00021
+  conv-41-session_13 t23  json      facts=6  ct=370   stop $0.00050
+  conv-41-session_13 t24  json      facts=4  ct=294   stop $0.00041
+  conv-41-session_13 t25  json      facts=5  ct=323   stop $0.00045
+  conv-41-session_13 t26  json      facts=2  ct=143   stop $0.00022
+  conv-41-session_13 t27  json      facts=3  ct=306   stop $0.00043
+  conv-41-session_13 t28  json      facts=2  ct=120   stop $0.00019
+  conv-41-session_13 t29  json      facts=4  ct=254   stop $0.00036
+  conv-41-session_13 t30  json      facts=5  ct=484   stop $0.00064
+  conv-41-session_13 t31  json      facts=3  ct=169   stop $0.00026
+  conv-41-session_13 t32  json      facts=4  ct=221   stop $0.00032
+  conv-41-session_13 t33  json      facts=2  ct=106   stop $0.00018
+  conv-41-session_13 t34  json      facts=3  ct=273   stop $0.00038
+  conv-41-session_13 t35  json      facts=5  ct=329   stop $0.00046
+  conv-41-session_13 t36  json      facts=5  ct=448   stop $0.00060
+  saved conv-41-session_13 facts=138 $0.01429
+  conv-41-session_14 t0   json      facts=4  ct=283   stop $0.00041
+  conv-41-session_14 t1   json      facts=7  ct=599   stop $0.00078
+  conv-41-session_14 t2   json      facts=6  ct=371   stop $0.00051
+  conv-41-session_14 t3   json      facts=5  ct=343   stop $0.00047
+  conv-41-session_14 t4   json      facts=4  ct=395   stop $0.00053
+  conv-41-session_14 t5   json      facts=4  ct=382   stop $0.00052
+  conv-41-session_14 t6   json      facts=5  ct=270   stop $0.00038
+  conv-41-session_14 t7   json      facts=5  ct=413   stop $0.00055
+  conv-41-session_14 t8   json      facts=2  ct=189   stop $0.00028
+  conv-41-session_14 t9   json      facts=4  ct=245   stop $0.00035
+  conv-41-session_14 t10  json      facts=3  ct=171   stop $0.00026
+  conv-41-session_14 t11  json      facts=5  ct=436   stop $0.00058
+  conv-41-session_14 t12  json      facts=5  ct=328   stop $0.00046
+  conv-41-session_14 t13  json      facts=3  ct=284   stop $0.00039
+  conv-41-session_14 t14  json      facts=4  ct=339   stop $0.00046
+  conv-41-session_14 t15  json      facts=3  ct=189   stop $0.00028
+  conv-41-session_14 t16  json      facts=2  ct=132   stop $0.00021
+  conv-41-session_14 t17  json      facts=5  ct=524   stop $0.00069
+  conv-41-session_14 t18  json      facts=2  ct=223   stop $0.00032
+  conv-41-session_14 t19  json      facts=5  ct=348   stop $0.00047
+  conv-41-session_14 t20  json      facts=3  ct=194   stop $0.00029
+  conv-41-session_14 t21  json      facts=4  ct=353   stop $0.00048
+  conv-41-session_14 t22  json      facts=5  ct=397   stop $0.00054
+  saved conv-41-session_14 facts=95 $0.01022
+  conv-41-session_15 t0   json      facts=4  ct=226   stop $0.00033
+  conv-41-session_15 t1   json      facts=4  ct=371   stop $0.00050
+  conv-41-session_15 t2   json      facts=6  ct=389   stop $0.00054
+  conv-41-session_15 t3   json      facts=2  ct=176   stop $0.00026
+  conv-41-session_15 t4   json      facts=4  ct=275   stop $0.00039
+  conv-41-session_15 t5   json      facts=2  ct=182   stop $0.00027
+  conv-41-session_15 t6   json      facts=4  ct=233   stop $0.00033
+  conv-41-session_15 t7   json      facts=1  ct=57    stop $0.00012
+  conv-41-session_15 t8   json      facts=2  ct=200   stop $0.00029
+  conv-41-session_15 t9   json      facts=3  ct=261   stop $0.00037
+  conv-41-session_15 t10  json      facts=7  ct=434   stop $0.00059
+  conv-41-session_15 t11  json      facts=2  ct=116   stop $0.00019
+  conv-41-session_15 t12  json      facts=5  ct=315   stop $0.00044
+  conv-41-session_15 t13  json      facts=2  ct=121   stop $0.00020
+  conv-41-session_15 t14  json      facts=2  ct=134   stop $0.00022
+  conv-41-session_15 t15  json      facts=5  ct=451   stop $0.00060
+  conv-41-session_15 t16  json      facts=3  ct=207   stop $0.00030
+  conv-41-session_15 t17  json      facts=3  ct=212   stop $0.00031
+  conv-41-session_15 t18  json      facts=3  ct=210   stop $0.00030
+  saved conv-41-session_15 facts=64 $0.00655
+  conv-41-session_16 t0   json      facts=9  ct=543   stop $0.00073
+  conv-41-session_16 t1   json      facts=6  ct=564   stop $0.00074
+  conv-41-session_16 t2   json      facts=3  ct=240   stop $0.00035
+  conv-41-session_16 t3   json      facts=3  ct=299   stop $0.00042
+  conv-41-session_16 t4   json      facts=3  ct=222   stop $0.00032
+  conv-41-session_16 t5   json      facts=3  ct=196   stop $0.00029
+  conv-41-session_16 t6   json      facts=3  ct=203   stop $0.00030
+  conv-41-session_16 t7   json      facts=4  ct=207   stop $0.00030
+  conv-41-session_16 t8   json      facts=2  ct=127   stop $0.00021
+  conv-41-session_16 t9   json      facts=1  ct=73    stop $0.00014
+  conv-41-session_16 t10  json      facts=5  ct=303   stop $0.00042
+  conv-41-session_16 t11  json      facts=3  ct=265   stop $0.00037
+  conv-41-session_16 t12  json      facts=2  ct=131   stop $0.00021
+  conv-41-session_16 t13  json      facts=3  ct=246   stop $0.00035
+  conv-41-session_16 t14  json      facts=2  ct=129   stop $0.00021
+  conv-41-session_16 t15  json      facts=1  ct=53    stop $0.00011
+  conv-41-session_16 t16  json      facts=2  ct=122   stop $0.00020
+  conv-41-session_16 t17  json      facts=2  ct=184   stop $0.00027
+  conv-41-session_16 t18  json      facts=4  ct=218   stop $0.00032
+  saved conv-41-session_16 facts=61 $0.00625
+  conv-41-session_17 t0   json      facts=5  ct=332   stop $0.00046
+  conv-41-session_17 t1   json      facts=4  ct=227   stop $0.00033
+  conv-41-session_17 t2   json      facts=5  ct=311   stop $0.00043
+  conv-41-session_17 t3   json      facts=6  ct=550   stop $0.00072
+  conv-41-session_17 t4   json      facts=4  ct=373   stop $0.00051
+  conv-41-session_17 t5   json      facts=4  ct=351   stop $0.00048
+  conv-41-session_17 t6   json      facts=5  ct=302   stop $0.00042
+  conv-41-session_17 t7   json      facts=2  ct=111   stop $0.00018
+  conv-41-session_17 t8   json      facts=4  ct=253   stop $0.00036
+  conv-41-session_17 t9   json      facts=3  ct=297   stop $0.00041
+  conv-41-session_17 t10  json      facts=5  ct=296   stop $0.00041
+  conv-41-session_17 t11  json      facts=7  ct=427   stop $0.00057
+  conv-41-session_17 t12  json      facts=4  ct=350   stop $0.00048
+  conv-41-session_17 t13  json      facts=1  ct=59    stop $0.00012
+  conv-41-session_17 t14  json      facts=2  ct=109   stop $0.00018
+  conv-41-session_17 t15  json      facts=3  ct=159   stop $0.00024
+  saved conv-41-session_17 facts=64 $0.00631
+  conv-41-session_18 t0   json      facts=6  ct=537   stop $0.00071
+  conv-41-session_18 t1   json      facts=9  ct=535   stop $0.00071
+  conv-41-session_18 t2   json      facts=5  ct=327   stop $0.00046
+  conv-41-session_18 t3   json      facts=6  ct=336   stop $0.00046
+  conv-41-session_18 t4   json      facts=5  ct=430   stop $0.00057
+  conv-41-session_18 t5   json      facts=4  ct=256   stop $0.00036
+  conv-41-session_18 t6   json      facts=4  ct=334   stop $0.00046
+  conv-41-session_18 t7   json      facts=2  ct=143   stop $0.00022
+  conv-41-session_18 t8   json      facts=2  ct=117   stop $0.00019
+  conv-41-session_18 t9   json      facts=4  ct=286   stop $0.00040
+  conv-41-session_18 t10  json      facts=4  ct=229   stop $0.00033
+  conv-41-session_18 t11  json      facts=3  ct=279   stop $0.00039
+  conv-41-session_18 t12  json      facts=3  ct=203   stop $0.00030
+  conv-41-session_18 t13  json      facts=4  ct=239   stop $0.00034
+  conv-41-session_18 t14  json      facts=3  ct=314   stop $0.00044
+  conv-41-session_18 t15  json      facts=2  ct=133   stop $0.00021
+  conv-41-session_18 t16  json      facts=4  ct=231   stop $0.00033
+  conv-41-session_18 t17  json      facts=4  ct=281   stop $0.00039
+  conv-41-session_18 t18  json      facts=4  ct=357   stop $0.00048
+  conv-41-session_18 t19  json      facts=5  ct=446   stop $0.00060
+  conv-41-session_18 t20  json      facts=3  ct=189   stop $0.00028
+  conv-41-session_18 t21  json      facts=6  ct=390   stop $0.00052
+  conv-41-session_18 t22  json      facts=2  ct=210   stop $0.00030
+  saved conv-41-session_18 facts=94 $0.00946
+  conv-41-session_19 t0   json      facts=5  ct=279   stop $0.00040
+  conv-41-session_19 t1   json      facts=4  ct=415   stop $0.00056
+  conv-41-session_19 t2   json      facts=4  ct=237   stop $0.00034
+  conv-41-session_19 t3   json      facts=4  ct=257   stop $0.00037
+  conv-41-session_19 t4   json      facts=4  ct=248   stop $0.00035
+  conv-41-session_19 t5   json      facts=5  ct=314   stop $0.00044
+  conv-41-session_19 t6   json      facts=3  ct=186   stop $0.00028
+  conv-41-session_19 t7   json      facts=6  ct=397   stop $0.00054
+  conv-41-session_19 t8   json      facts=2  ct=112   stop $0.00019
+  conv-41-session_19 t9   json      facts=4  ct=242   stop $0.00034
+  conv-41-session_19 t10  json      facts=3  ct=202   stop $0.00030
+  conv-41-session_19 t11  json      facts=12 ct=724   stop $0.00094
+  conv-41-session_19 t12  json      facts=4  ct=433   stop $0.00058
+  conv-41-session_19 t13  json      facts=6  ct=411   stop $0.00055
+  conv-41-session_19 t14  json      facts=3  ct=210   stop $0.00031
+  conv-41-session_19 t15  json      facts=6  ct=532   stop $0.00070
+  conv-41-session_19 t16  json      facts=2  ct=132   stop $0.00021
+  conv-41-session_19 t17  json      facts=3  ct=192   stop $0.00029
+  conv-41-session_19 t18  json      facts=2  ct=134   stop $0.00021
+  conv-41-session_19 t19  json      facts=5  ct=299   stop $0.00042
+  conv-41-session_19 t20  json      facts=3  ct=298   stop $0.00042
+  conv-41-session_19 t21  json      facts=7  ct=493   stop $0.00066
+  conv-41-session_19 t22  json      facts=6  ct=427   stop $0.00058
+  conv-41-session_19 t23  json      facts=6  ct=453   stop $0.00061
+  conv-41-session_19 t24  json      facts=4  ct=244   stop $0.00035
+  conv-41-session_19 t25  json      facts=4  ct=439   stop $0.00059
+  saved conv-41-session_19 facts=117 $0.01151
+  conv-41-session_20 t0   json      facts=5  ct=290   stop $0.00041
+  conv-41-session_20 t1   json      facts=5  ct=304   stop $0.00042
+  conv-41-session_20 t2   json      facts=5  ct=313   stop $0.00044
+  conv-41-session_20 t3   json      facts=5  ct=382   stop $0.00053
+  conv-41-session_20 t4   json      facts=5  ct=448   stop $0.00059
+  conv-41-session_20 t5   json      facts=6  ct=357   stop $0.00049
+  conv-41-session_20 t6   json      facts=1  ct=72    stop $0.00014
+  conv-41-session_20 t7   json      facts=4  ct=344   stop $0.00047
+  conv-41-session_20 t8   json      facts=6  ct=349   stop $0.00048
+  conv-41-session_20 t9   json      facts=4  ct=270   stop $0.00038
+  conv-41-session_20 t10  json      facts=2  ct=117   stop $0.00019
+  conv-41-session_20 t11  json      facts=2  ct=123   stop $0.00020
+  conv-41-session_20 t12  json      facts=2  ct=175   stop $0.00026
+  conv-41-session_20 t13  json      facts=3  ct=293   stop $0.00041
+  conv-41-session_20 t14  json      facts=3  ct=294   stop $0.00041
+  conv-41-session_20 t15  json      facts=2  ct=104   stop $0.00017
+  conv-41-session_20 t16  json      facts=1  ct=54    stop $0.00012
+  conv-41-session_20 t17  json      facts=4  ct=215   stop $0.00031
+  saved conv-41-session_20 facts=65 $0.00642
+  conv-41-session_21 t0   json      facts=7  ct=620   stop $0.00081
+  conv-41-session_21 t1   json      facts=5  ct=411   stop $0.00055
+  conv-41-session_21 t2   json      facts=6  ct=366   stop $0.00050
+  conv-41-session_21 t3   json      facts=3  ct=192   stop $0.00028
+  conv-41-session_21 t4   json      facts=6  ct=349   stop $0.00048
+  conv-41-session_21 t5   json      facts=2  ct=134   stop $0.00021
+  conv-41-session_21 t6   json      facts=5  ct=464   stop $0.00062
+  conv-41-session_21 t7   json      facts=2  ct=112   stop $0.00019
+  conv-41-session_21 t8   json      facts=2  ct=139   stop $0.00022
+  conv-41-session_21 t9   json      facts=4  ct=372   stop $0.00050
+  conv-41-session_21 t10  json      facts=2  ct=136   stop $0.00021
+  conv-41-session_21 t11  json      facts=2  ct=217   stop $0.00032
+  conv-41-session_21 t12  json      facts=2  ct=198   stop $0.00029
+  conv-41-session_21 t13  json      facts=2  ct=127   stop $0.00021
+  conv-41-session_21 t14  json      facts=3  ct=317   stop $0.00044
+  conv-41-session_21 t15  json      facts=1  ct=60    stop $0.00012
+  conv-41-session_21 t16  json      facts=4  ct=287   stop $0.00041
+  conv-41-session_21 t17  json      facts=2  ct=135   stop $0.00021
+  conv-41-session_21 t18  json      facts=4  ct=347   stop $0.00047
+  conv-41-session_21 t19  json      facts=2  ct=138   stop $0.00022
+  conv-41-session_21 t20  json      facts=3  ct=284   stop $0.00040
+  conv-41-session_21 t21  json      facts=7  ct=513   stop $0.00068
+  conv-41-session_21 t22  json      facts=1  ct=87    stop $0.00015
+  conv-41-session_21 t23  json      facts=3  ct=193   stop $0.00029
+  conv-41-session_21 t24  json      facts=2  ct=215   stop $0.00031
+  conv-41-session_21 t25  json      facts=4  ct=287   stop $0.00040
+  conv-41-session_21 t26  json      facts=3  ct=290   stop $0.00040
+  conv-41-session_21 t27  json      facts=3  ct=193   stop $0.00028
+  conv-41-session_21 t28  json      facts=4  ct=329   stop $0.00045
+  saved conv-41-session_21 facts=96 $0.01061
+  conv-41-session_22 t0   json      facts=3  ct=308   stop $0.00043
+  conv-41-session_22 t1   json      facts=4  ct=428   stop $0.00057
+  conv-41-session_22 t2   json      facts=6  ct=549   stop $0.00072
+  conv-41-session_22 t3   json      facts=7  ct=412   stop $0.00056
+  conv-41-session_22 t4   json      facts=9  ct=593   stop $0.00078
+  conv-41-session_22 t5   json      facts=4  ct=336   stop $0.00046
+  conv-41-session_22 t6   json      facts=8  ct=714   stop $0.00091
+  conv-41-session_22 t7   json      facts=1  ct=76    stop $0.00014
+  conv-41-session_22 t8   json      facts=4  ct=267   stop $0.00038
+  conv-41-session_22 t9   json      facts=3  ct=194   stop $0.00029
+  conv-41-session_22 t10  json      facts=3  ct=181   stop $0.00027
+  conv-41-session_22 t11  json      facts=3  ct=305   stop $0.00042
+  conv-41-session_22 t12  json      facts=2  ct=236   stop $0.00034
+  conv-41-session_22 t13  json      facts=3  ct=277   stop $0.00039
+  conv-41-session_22 t14  json      facts=6  ct=397   stop $0.00054
+  conv-41-session_22 t15  json      facts=4  ct=352   stop $0.00048
+  conv-41-session_22 t16  json      facts=4  ct=364   stop $0.00049
+  conv-41-session_22 t17  json      facts=4  ct=284   stop $0.00040
+  conv-41-session_22 t18  json      facts=6  ct=304   stop $0.00042
+  conv-41-session_22 t19  json      facts=2  ct=101   stop $0.00017
+  conv-41-session_22 t20  json      facts=2  ct=130   stop $0.00021
+  saved conv-41-session_22 facts=88 $0.00937
+  conv-41-session_23 t0   json      facts=4  ct=242   stop $0.00035
+  conv-41-session_23 t1   json      facts=3  ct=239   stop $0.00034
+  conv-41-session_23 t2   json      facts=6  ct=526   stop $0.00069
+  conv-41-session_23 t3   json      facts=3  ct=258   stop $0.00036
+  conv-41-session_23 t4   json      facts=3  ct=288   stop $0.00040
+  conv-41-session_23 t5   json      facts=7  ct=605   stop $0.00078
+  conv-41-session_23 t6   json      facts=3  ct=265   stop $0.00037
+  conv-41-session_23 t7   json      facts=5  ct=455   stop $0.00060
+  conv-41-session_23 t8   json      facts=3  ct=203   stop $0.00030
+  conv-41-session_23 t9   json      facts=3  ct=269   stop $0.00038
+  conv-41-session_23 t10  json      facts=2  ct=130   stop $0.00021
+  conv-41-session_23 t11  json      facts=3  ct=266   stop $0.00037
+  conv-41-session_23 t12  json      facts=6  ct=497   stop $0.00065
+  conv-41-session_23 t13  json      facts=3  ct=206   stop $0.00030
+  saved conv-41-session_23 facts=54 $0.00613
+  conv-41-session_24 t0   json      facts=5  ct=292   stop $0.00041
+  conv-41-session_24 t1   json      facts=4  ct=413   stop $0.00055
+  conv-41-session_24 t2   json      facts=6  ct=356   stop $0.00049
+  conv-41-session_24 t3   json      facts=5  ct=464   stop $0.00062
+  conv-41-session_24 t4   json      facts=6  ct=397   stop $0.00053
+  conv-41-session_24 t5   json      facts=6  ct=560   stop $0.00073
+  conv-41-session_24 t6   json      facts=2  ct=132   stop $0.00021
+  conv-41-session_24 t7   json      facts=2  ct=123   stop $0.00020
+  conv-41-session_24 t8   json      facts=5  ct=346   stop $0.00048
+  conv-41-session_24 t9   json      facts=2  ct=132   stop $0.00021
+  conv-41-session_24 t10  json      facts=6  ct=544   stop $0.00072
+  conv-41-session_24 t11  json      facts=4  ct=369   stop $0.00050
+  conv-41-session_24 t12  json      facts=3  ct=168   stop $0.00025
+  conv-41-session_24 t13  json      facts=2  ct=128   stop $0.00021
+  conv-41-session_24 t14  json      facts=1  ct=80    stop $0.00015
+  conv-41-session_24 t15  json      facts=4  ct=353   stop $0.00048
+  conv-41-session_24 t16  json      facts=5  ct=423   stop $0.00056
+  saved conv-41-session_24 facts=68 $0.00730
+  conv-41-session_25 t0   json      facts=5  ct=374   stop $0.00051
+  conv-41-session_25 t1   json      facts=6  ct=362   stop $0.00050
+  conv-41-session_25 t2   json      facts=2  ct=191   stop $0.00028
+  conv-41-session_25 t3   json      facts=4  ct=222   stop $0.00032
+  conv-41-session_25 t4   json      facts=4  ct=406   stop $0.00055
+  conv-41-session_25 t5   json      facts=5  ct=355   stop $0.00048
+  conv-41-session_25 t6   json      facts=4  ct=438   stop $0.00058
+  conv-41-session_25 t7   json      facts=3  ct=179   stop $0.00027
+  conv-41-session_25 t8   json      facts=4  ct=371   stop $0.00051
+  conv-41-session_25 t9   json      facts=3  ct=167   stop $0.00025
+  conv-41-session_25 t10  json      facts=3  ct=167   stop $0.00025
+  conv-41-session_25 t11  json      facts=2  ct=132   stop $0.00021
+  conv-41-session_25 t12  json      facts=2  ct=125   stop $0.00020
+  conv-41-session_25 t13  json      facts=3  ct=283   stop $0.00039
+  conv-41-session_25 t14  json      facts=3  ct=233   stop $0.00034
+  conv-41-session_25 t15  json      facts=2  ct=136   stop $0.00021
+  conv-41-session_25 t16  json      facts=4  ct=237   stop $0.00034
+  conv-41-session_25 t17  json      facts=2  ct=187   stop $0.00028
+  conv-41-session_25 t18  json      facts=2  ct=192   stop $0.00028
+  conv-41-session_25 t19  json      facts=3  ct=249   stop $0.00035
+  saved conv-41-session_25 facts=66 $0.00712
+  conv-41-session_26 t0   json      facts=7  ct=421   stop $0.00057
+  conv-41-session_26 t1   json      facts=5  ct=344   stop $0.00048
+  conv-41-session_26 t2   json      facts=1  ct=58    stop $0.00012
+  conv-41-session_26 t3   json      facts=9  ct=602   stop $0.00079
+  conv-41-session_26 t4   json      facts=1  ct=62    stop $0.00013
+  conv-41-session_26 t5   json      facts=5  ct=292   stop $0.00041
+  conv-41-session_26 t6   json      facts=4  ct=357   stop $0.00048
+  conv-41-session_26 t7   json      facts=6  ct=347   stop $0.00048
+  conv-41-session_26 t8   json      facts=3  ct=269   stop $0.00037
+  conv-41-session_26 t9   json      facts=4  ct=324   stop $0.00045
+  conv-41-session_26 t10  json      facts=2  ct=199   stop $0.00029
+  conv-41-session_26 t11  json      facts=3  ct=276   stop $0.00039
+  conv-41-session_26 t12  json      facts=5  ct=327   stop $0.00046
+  conv-41-session_26 t13  json      facts=3  ct=182   stop $0.00027
+  conv-41-session_26 t14  json      facts=2  ct=110   stop $0.00018
+  conv-41-session_26 t15  json      facts=3  ct=155   stop $0.00024
+  conv-41-session_26 t16  json      facts=4  ct=339   stop $0.00046
+  saved conv-41-session_26 facts=67 $0.00657
+  conv-41-session_27 t0   json      facts=7  ct=464   stop $0.00062
+  conv-41-session_27 t1   json      facts=4  ct=362   stop $0.00049
+  conv-41-session_27 t2   json      facts=3  ct=206   stop $0.00030
+  conv-41-session_27 t3   json      facts=7  ct=410   stop $0.00056
+  conv-41-session_27 t4   json      facts=2  ct=170   stop $0.00026
+  conv-41-session_27 t5   json      facts=6  ct=593   stop $0.00077
+  conv-41-session_27 t6   json      facts=3  ct=193   stop $0.00028
+  conv-41-session_27 t7   json      facts=5  ct=464   stop $0.00061
+  conv-41-session_27 t8   json      facts=5  ct=339   stop $0.00047
+  conv-41-session_27 t9   json      facts=2  ct=149   stop $0.00023
+  conv-41-session_27 t10  json      facts=1  ct=61    stop $0.00012
+  conv-41-session_27 t11  json      facts=2  ct=209   stop $0.00031
+  conv-41-session_27 t12  json      facts=4  ct=251   stop $0.00036
+  conv-41-session_27 t13  json      facts=3  ct=292   stop $0.00041
+  conv-41-session_27 t14  json      facts=3  ct=196   stop $0.00029
+  conv-41-session_27 t15  json      facts=2  ct=116   stop $0.00019
+  saved conv-41-session_27 facts=59 $0.00626
+  conv-41-session_28 t0   json      facts=4  ct=232   stop $0.00034
+  conv-41-session_28 t1   json      facts=3  ct=180   stop $0.00027
+  conv-41-session_28 t2   json      facts=4  ct=251   stop $0.00036
+  conv-41-session_28 t3   json      facts=2  ct=114   stop $0.00019
+  conv-41-session_28 t4   json      facts=5  ct=311   stop $0.00043
+  conv-41-session_28 t5   json      facts=3  ct=250   stop $0.00036
+  conv-41-session_28 t6   json      facts=2  ct=109   stop $0.00018
+  conv-41-session_28 t7   json      facts=5  ct=307   stop $0.00043
+  conv-41-session_28 t8   json      facts=2  ct=123   stop $0.00020
+  conv-41-session_28 t9   json      facts=4  ct=407   stop $0.00054
+  conv-41-session_28 t10  json      facts=5  ct=326   stop $0.00045
+  conv-41-session_28 t11  json      facts=2  ct=194   stop $0.00029
+  conv-41-session_28 t12  json      facts=2  ct=138   stop $0.00022
+  conv-41-session_28 t13  json      facts=3  ct=174   stop $0.00026
+  conv-41-session_28 t14  json      facts=2  ct=127   stop $0.00020
+  conv-41-session_28 t15  json      facts=3  ct=190   stop $0.00028
+  conv-41-session_28 t16  json      facts=2  ct=127   stop $0.00020
+  conv-41-session_28 t17  json      facts=2  ct=182   stop $0.00027
+  conv-41-session_28 t18  json      facts=3  ct=174   stop $0.00026
+  saved conv-41-session_28 facts=58 $0.00574
+  conv-41-session_29 t0   json      facts=6  ct=367   stop $0.00051
+  conv-41-session_29 t1   json      facts=7  ct=489   stop $0.00066
+  conv-41-session_29 t2   json      facts=5  ct=301   stop $0.00042
+  conv-41-session_29 t3   json      facts=4  ct=387   stop $0.00053
+  conv-41-session_29 t4   json      facts=5  ct=434   stop $0.00058
+  conv-41-session_29 t5   json      facts=9  ct=609   stop $0.00079
+  conv-41-session_29 t6   json      facts=3  ct=267   stop $0.00037
+  conv-41-session_29 t7   json      facts=6  ct=388   stop $0.00053
+  conv-41-session_29 t8   json      facts=2  ct=176   stop $0.00026
+  conv-41-session_29 t9   json      facts=3  ct=202   stop $0.00030
+  conv-41-session_29 t10  json      facts=3  ct=280   stop $0.00039
+  conv-41-session_29 t11  json      facts=5  ct=344   stop $0.00047
+  conv-41-session_29 t12  json      facts=3  ct=302   stop $0.00042
+  conv-41-session_29 t13  json      facts=5  ct=367   stop $0.00050
+  conv-41-session_29 t14  json      facts=2  ct=116   stop $0.00019
+  conv-41-session_29 t15  json      facts=2  ct=103   stop $0.00017
+  conv-41-session_29 t16  json      facts=2  ct=163   stop $0.00025
+  conv-41-session_29 t17  json      facts=3  ct=171   stop $0.00026
+  saved conv-41-session_29 facts=75 $0.00761
+  conv-41-session_30 t0   json      facts=4  ct=249   stop $0.00036
+  conv-41-session_30 t1   json      facts=3  ct=270   stop $0.00038
+  conv-41-session_30 t2   json      facts=6  ct=505   stop $0.00067
+  conv-41-session_30 t3   json      facts=3  ct=212   stop $0.00032
+  conv-41-session_30 t4   json      facts=3  ct=264   stop $0.00037
+  conv-41-session_30 t5   json      facts=7  ct=443   stop $0.00059
+  conv-41-session_30 t6   json      facts=2  ct=135   stop $0.00022
+  conv-41-session_30 t7   json      facts=5  ct=333   stop $0.00046
+  conv-41-session_30 t8   json      facts=1  ct=113   stop $0.00019
+  conv-41-session_30 t9   json      facts=5  ct=488   stop $0.00065
+  conv-41-session_30 t10  json      facts=3  ct=171   stop $0.00026
+  conv-41-session_30 t11  json      facts=3  ct=210   stop $0.00031
+  conv-41-session_30 t12  json      facts=2  ct=117   stop $0.00019
+  conv-41-session_30 t13  json      facts=3  ct=198   stop $0.00029
+  conv-41-session_30 t14  json      facts=4  ct=373   stop $0.00050
+  conv-41-session_30 t15  json      facts=3  ct=196   stop $0.00029
+  conv-41-session_30 t16  json      facts=3  ct=291   stop $0.00040
+  conv-41-session_30 t17  json      facts=4  ct=240   stop $0.00034
+  conv-41-session_30 t18  json      facts=6  ct=378   stop $0.00051
+  conv-41-session_30 t19  json      facts=4  ct=263   stop $0.00037
+  conv-41-session_30 t20  json      facts=3  ct=256   stop $0.00036
+  conv-41-session_30 t21  json      facts=4  ct=352   stop $0.00048
+  conv-41-session_30 t22  json      facts=4  ct=208   stop $0.00030
+  saved conv-41-session_30 facts=85 $0.00883
+  conv-41-session_31 t0   json      facts=3  ct=218   stop $0.00032
+  conv-41-session_31 t1   json      facts=6  ct=381   stop $0.00052
+  conv-41-session_31 t2   json      facts=3  ct=217   stop $0.00031
+  conv-41-session_31 t3   json      facts=6  ct=521   stop $0.00069
+  conv-41-session_31 t4   json      facts=2  ct=137   stop $0.00022
+  conv-41-session_31 t5   json      facts=2  ct=119   stop $0.00019
+  conv-41-session_31 t6   json      facts=2  ct=134   stop $0.00022
+  conv-41-session_31 t7   json      facts=5  ct=341   stop $0.00047
+  conv-41-session_31 t8   json      facts=7  ct=494   stop $0.00066
+  conv-41-session_31 t9   json      facts=5  ct=522   stop $0.00069
+  conv-41-session_31 t10  json      facts=3  ct=261   stop $0.00037
+  conv-41-session_31 t11  json      facts=4  ct=336   stop $0.00046
+  conv-41-session_31 t12  json      facts=2  ct=104   stop $0.00017
+  conv-41-session_31 t13  json      facts=4  ct=330   stop $0.00045
+  conv-41-session_31 t14  json      facts=3  ct=159   stop $0.00024
+  conv-41-session_31 t15  json      facts=1  ct=60    stop $0.00012
+  conv-41-session_31 t16  json      facts=5  ct=312   stop $0.00044
+  conv-41-session_31 t17  json      facts=2  ct=174   stop $0.00026
+  conv-41-session_31 t18  json      facts=8  ct=547   stop $0.00072
+  conv-41-session_31 t19  json      facts=4  ct=355   stop $0.00048
+  conv-41-session_31 t20  json      facts=3  ct=171   stop $0.00026
+  conv-41-session_31 t21  json      facts=2  ct=107   stop $0.00018
+  conv-41-session_31 t22  json      facts=3  ct=185   stop $0.00027
+  saved conv-41-session_31 facts=85 $0.00871
+  conv-41-session_32 t0   json      facts=3  ct=295   stop $0.00041
+  conv-41-session_32 t1   json      facts=3  ct=263   stop $0.00037
+  conv-41-session_32 t2   json      facts=3  ct=260   stop $0.00037
+  conv-41-session_32 t3   json      facts=4  ct=466   stop $0.00062
+  conv-41-session_32 t4   json      facts=8  ct=476   stop $0.00064
+  conv-41-session_32 t5   json      facts=2  ct=112   stop $0.00019
+  conv-41-session_32 t6   json      facts=5  ct=310   stop $0.00043
+  conv-41-session_32 t7   json      facts=1  ct=71    stop $0.00014
+  conv-41-session_32 t8   json      facts=5  ct=311   stop $0.00043
+  conv-41-session_32 t9   json      facts=3  ct=267   stop $0.00038
+  conv-41-session_32 t10  json      facts=6  ct=385   stop $0.00053
+  conv-41-session_32 t11  json      facts=2  ct=110   stop $0.00018
+  conv-41-session_32 t12  json      facts=2  ct=112   stop $0.00019
+  conv-41-session_32 t13  json      facts=5  ct=526   stop $0.00070
+  conv-41-session_32 t14  json      facts=3  ct=243   stop $0.00035
+  conv-41-session_32 t15  json      facts=4  ct=251   stop $0.00036
+  conv-41-session_32 t16  json      facts=2  ct=197   stop $0.00029
+  saved conv-41-session_32 facts=61 $0.00655
+conv-41 done: sessions=32 facts=2478 cost=$0.25653 complete=True
+conv-42: 29 sessions, 0 cached
+  conv-42-session_1 t0   json      facts=4  ct=277   stop $0.00038
+  conv-42-session_1 t1   json      facts=3  ct=280   stop $0.00039
+  conv-42-session_1 t2   json      facts=2  ct=180   stop $0.00027
+  conv-42-session_1 t3   json      facts=2  ct=114   stop $0.00019
+  conv-42-session_1 t4   json      facts=1  ct=57    stop $0.00012
+  conv-42-session_1 t5   json      facts=2  ct=204   stop $0.00029
+  conv-42-session_1 t6   json      facts=2  ct=193   stop $0.00029
+  conv-42-session_1 t7   json      facts=2  ct=177   stop $0.00026
+  conv-42-session_1 t8   json      facts=1  ct=61    stop $0.00012
+  conv-42-session_1 t9   json      facts=5  ct=327   stop $0.00045
+  conv-42-session_1 t10  json      facts=1  ct=68    stop $0.00013
+  conv-42-session_1 t11  json      facts=2  ct=121   stop $0.00020
+  conv-42-session_1 t12  json      facts=3  ct=183   stop $0.00027
+  conv-42-session_1 t13  json      facts=2  ct=134   stop $0.00021
+  conv-42-session_1 t14  json      facts=2  ct=137   stop $0.00022
+  conv-42-session_1 t15  json      facts=5  ct=534   stop $0.00070
+  conv-42-session_1 t16  json      facts=2  ct=180   stop $0.00027
+  conv-42-session_1 t17  json      facts=4  ct=386   stop $0.00052
+  conv-42-session_1 t18  json      facts=3  ct=209   stop $0.00030
+  conv-42-session_1 t19  json      facts=4  ct=227   stop $0.00032
+  conv-42-session_1 t20  json      facts=2  ct=110   stop $0.00018
+  conv-42-session_1 t21  json      facts=1  ct=68    stop $0.00013
+  saved conv-42-session_1 facts=55 $0.00623
+  conv-42-session_2 t0   json      facts=2  ct=184   stop $0.00027
+  conv-42-session_2 t1   json      facts=4  ct=225   stop $0.00032
+  conv-42-session_2 t2   json      facts=4  ct=237   stop $0.00035
+  conv-42-session_2 t3   json      facts=3  ct=270   stop $0.00038
+  conv-42-session_2 t4   json      facts=2  ct=176   stop $0.00026
+  conv-42-session_2 t5   json      facts=3  ct=235   stop $0.00034
+  conv-42-session_2 t6   json      facts=6  ct=410   stop $0.00056
+  conv-42-session_2 t7   json      facts=2  ct=113   stop $0.00019
+  conv-42-session_2 t8   json      facts=4  ct=231   stop $0.00033
+  conv-42-session_2 t9   json      facts=5  ct=498   stop $0.00066
+  conv-42-session_2 t10  json      facts=1  ct=65    stop $0.00013
+  conv-42-session_2 t11  json      facts=2  ct=115   stop $0.00019
+  conv-42-session_2 t12  json      facts=2  ct=139   stop $0.00022
+  conv-42-session_2 t13  json      facts=3  ct=275   stop $0.00039
+  conv-42-session_2 t14  json      facts=6  ct=364   stop $0.00049
+  conv-42-session_2 t15  json      facts=3  ct=284   stop $0.00039
+  conv-42-session_2 t16  json      facts=3  ct=173   stop $0.00026
+  conv-42-session_2 t17  json      facts=2  ct=187   stop $0.00028
+  conv-42-session_2 t18  json      facts=2  ct=140   stop $0.00022
+  conv-42-session_2 t19  json      facts=4  ct=255   stop $0.00036
+  conv-42-session_2 t20  json      facts=4  ct=245   stop $0.00035
+  conv-42-session_2 t21  json      facts=3  ct=205   stop $0.00030
+  conv-42-session_2 t22  json      facts=4  ct=357   stop $0.00048
+  conv-42-session_2 t23  json      facts=2  ct=206   stop $0.00030
+  conv-42-session_2 t24  json      facts=3  ct=273   stop $0.00038
+  conv-42-session_2 t25  json      facts=5  ct=473   stop $0.00063
+  conv-42-session_2 t26  json      facts=3  ct=197   stop $0.00029
+  conv-42-session_2 t27  json      facts=2  ct=152   stop $0.00023
+  conv-42-session_2 t28  json      facts=2  ct=119   stop $0.00019
+  saved conv-42-session_2 facts=91 $0.00973
+  conv-42-session_3 t0   json      facts=5  ct=331   stop $0.00046
+  conv-42-session_3 t1   json      facts=5  ct=339   stop $0.00047
+  conv-42-session_3 t2   json      facts=6  ct=350   stop $0.00048
+  conv-42-session_3 t3   json      facts=6  ct=372   stop $0.00051
+  conv-42-session_3 t4   json      facts=4  ct=297   stop $0.00041
+  conv-42-session_3 t5   json      facts=3  ct=201   stop $0.00029
+  conv-42-session_3 t6   json      facts=2  ct=150   stop $0.00023
+  conv-42-session_3 t7   json      facts=2  ct=185   stop $0.00027
+  conv-42-session_3 t8   json      facts=1  ct=76    stop $0.00014
+  conv-42-session_3 t9   json      facts=2  ct=117   stop $0.00019
+  conv-42-session_3 t10  json      facts=3  ct=322   stop $0.00045
+  conv-42-session_3 t11  json      facts=2  ct=128   stop $0.00021
+  conv-42-session_3 t12  json      facts=5  ct=319   stop $0.00044
+  conv-42-session_3 t13  json      facts=2  ct=115   stop $0.00019
+  conv-42-session_3 t14  json      facts=2  ct=139   stop $0.00022
+  conv-42-session_3 t15  json      facts=2  ct=113   stop $0.00019
+  conv-42-session_3 t16  json      facts=4  ct=413   stop $0.00055
+  conv-42-session_3 t17  json      facts=3  ct=173   stop $0.00026
+  conv-42-session_3 t18  json      facts=1  ct=71    stop $0.00014
+  conv-42-session_3 t19  json      facts=2  ct=130   stop $0.00021
+  conv-42-session_3 t20  json      facts=2  ct=144   stop $0.00022
+  conv-42-session_3 t21  json      facts=1  ct=64    stop $0.00013
+  conv-42-session_3 t22  json      facts=1  ct=68    stop $0.00013
+  conv-42-session_3 t23  json      facts=1  ct=72    stop $0.00013
+  conv-42-session_3 t24  json      facts=1  ct=69    stop $0.00013
+  saved conv-42-session_3 facts=68 $0.00705
+  conv-42-session_4 t0   json      facts=3  ct=172   stop $0.00026

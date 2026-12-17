@@ -63,9 +63,35 @@ expose `.content` string ⇒ reader prompt compatible. Latency: cold query
 ~0.7–1.5 s (embedding API), warm 6–8 ms; ingest warm 1.4 s. Retrieval/gate
 behaviour now proven; no tuning done on results.
 
-Next: fresh-id scope-correct smoke (or reduced-scope in-process) still gated by
-`CheckpointManager.save()` bloat (owner approval to fix); self-hosted
-Supermemory on `localhost:6767`; record/commit only on owner instruction.
+### Phase 18 progress (resumed 2026-12-17 ~15:25 local)
+
+- Ledger at resume **9.0835** (Phase-18 facts extraction for conv-26/30/41 done,
+  conv-41 complete 32/32 sessions, 2478 facts; conv-42 partial kept, process
+  stopped). Reconciled = ledger + 0.1298; guard 19.44; absolute cap 19.6995.
+- Checkpoint fix (memorybench commit `fc4a6dd` + uncommitted coalescing patch):
+  repeated primitive arrays deduped (869 MB -> 9.5 MB, 9 MB real smoke
+  checkpoint), compact JSON, atomic tmp+rename, save coalescing (one in-flight
+  + one dirty follow-up), flush rethrows errors. Tested round-trip, legacy
+  pretty JSON, crash leftover, error recovery (`ALL CHECKPOINT TESTS PASS`).
+- Self-hosted Supermemory server restarted with accounting env (localhost:6767,
+  `.genesis-cache/sm-data`). Found and repaired locomo0/session_1 contamination
+  (stray `2022-01-01 Alice: hello` prefix); submitted all missing sessions for
+  locomo3..9 (conv-42/43/44/47/48/49/50; 203 docs total incl. repair); all ten
+  namespaces have exact IDs and matching content (rstrip for one trailing
+  space). Background memory agents draining (must wait: doc status done is not
+  extraction completion). Script `phase18/sm_sync.py`; verification
+  `phase18/results/sm_verify.json`.
+- All-ten LoCoMo first-20-per-conversation subset created
+  (`phase18/data/locomo_all20.json`, 200 q, sha 5e9f58a1...; composition 79
+  multi-hop / 86 temporal / 31 open-domain / 4 single-hop). Precommit protocol
+  and runs after dev arm-C selection. Supermemory existing provider mapping
+  extended to all 10 namespaces.
+- Arm-C (`genesis_facts`) dev conv-41 60 q eval pending (provider fixed to
+  ingest only current session's fact chunks; prior aborted run = embeddings
+  only). v7 dev reference 44/60.
+- Sealed LongMemEval-S still not opened.
+- Must do: wait SM extraction stable; arm-C dev; freeze candidate; run all20
+  v7 + SM matched; write final docs/PDF/ZIP; push repo.
 
 ## Prior milestone
 
@@ -203,3 +229,27 @@ https://github.com/momenbuilds/genesis-memory-research (branch `main`, also
 `phase12/FINAL_MANUSCRIPT_OUTLINE.md` · `phase12/CONV42_BASELINES.md` ·
 `phase12/LOCAL_EMBEDDING.md` · `phase12/MULTI_CONVERSATION_PROTOCOL.md` ·
 `phase12/compiled/` · `PHASE_11_ERRATA.md` · `NEGATIVE_RESULTS.md`.
+
+
+## Phase 18 final status (2026-12-17)
+
+**Project complete; no Phase 19.** Final architecture frozen: **Genesis v7**
+(compact dense turn retrieval). Final matched all-ten-conversation LoCoMo
+sample (200 q, first 20 per conv): v7 **154/200 (77.0%)** vs self-hosted
+Supermemory **159/200 (79.5%)**; paired 10 wins / 15 losses / 175 ties, sign
+p=0.4244, conversation-cluster bootstrap 95% CI [-5.0, 0.0] pp; v7 uses
+1,605 vs 2,636 avg context tokens (-39.1%); verdict: no Genesis superiority.
+Arm-C structured extraction rejected (conv-41 dev60 35/60 vs v7 44/60).
+Supermemory store verified: 10 namespaces exact mapping (locomo0..9 =
+conv-26/30/41/42/43/44/47/48/49/50), 272 docs, 4,856 memories stable 90 s,
+contamination repaired. Judge amended pre-final to `deepseek-v4.1-flash-1017`
+(BYOK error on unversioned alias). Checkpoint fix: dedupe 869→9.5 MB,
+coalescing 100 saves→2 writes, atomic/legacy/crash/error tests pass.
+LongMemEval-S sealed, not opened. Final raw ledger **18.7878** + 0.1298 =
+**18.9176**; remaining to cap 19.6995 = **0.7819** (raw guard 19.44
+remaining 0.6522). Deliverables: `FINAL_RESEARCH_REPORT.md`,
+`FINAL_ARCHITECTURE.md`, `FINAL_BENCHMARK_RESULTS.csv`,
+`SUPERMEMORY_COMPARISON.md`, `FINAL_COST_ANALYSIS.md`,
+`FINAL_SCIENTIFIC_CLAIMS.md`, `genesis_research_paper.pdf`,
+`genesis_final_review.zip` (PDF+ZIP copied to `~/Downloads`). 70 offline tests
+pass. Public repo https://github.com/momenbuilds/genesis-memory-research.

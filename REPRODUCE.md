@@ -126,3 +126,26 @@ Multi-conversation protocol is frozen but **not executed** (projected ≈$0.72).
   precommitted, `phase8/seed_v2.txt` revealed.
 - Split manifests: `results/statistics/lmeval_split.json`,
   `lmeval_split_p5.json`; protocol `lmeval_protocol.json`.
+
+## Phase 18 — final comparison (offline reproduction)
+
+```
+python3 -B -m unittest discover -s tests       # includes Phase-18 artifact/final tests
+python3 -B phase18/reproduce_final.py           # recompute final 200-q statistics from archived rows
+python3 -B phase18/final_analysis.py            # requires sibling MemoryBench run dirs
+```
+
+Paid evaluation runner used for the final runs (swaps/restores the dataset and
+records exact ledger deltas):
+```
+python3 -B phase18/run_eval.py --system genesis7 --data phase18/data/locomo_all20.json \
+  --limit 200 --run-id mb-p18-all20-genesis7 --concurrency 12 --ingest-concurrency 4 --force
+python3 -B phase18/run_eval.py --system supermemory_existing --data phase18/data/locomo_all20.json \
+  --limit 200 --run-id mb-p18-all20-supermemory_existing --concurrency 12 --force
+```
+Supermemory store synchronization/verification (`localhost:6767`, self-hosted
+v0.0.9 binary, accounting proxy): `python3 -B phase18/sm_sync.py submit|verify|wait`.
+Final ledger snapshots: `phase18/results/ledger_*.json`; cost breakdown:
+`phase18/results/cost_breakdown.json`. Archive is self-contained for offline
+tests and statistical reproduction (final per-question rows are in
+`phase18/results/final_inputs.json`).

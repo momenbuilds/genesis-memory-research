@@ -1,0 +1,286 @@
+{
+ "systems": {
+  "genesis7": {
+   "run_id": "mb-p18-all20-genesis7",
+   "provider": "genesis7",
+   "n": 200,
+   "correct": 154,
+   "accuracy": 0.77,
+   "wilson95": [
+    0.7069,
+    0.8229
+   ],
+   "by_type": {
+    "multi-hop": {
+     "n": 79,
+     "correct": 57,
+     "accuracy": 0.7215
+    },
+    "open-domain": {
+     "n": 31,
+     "correct": 17,
+     "accuracy": 0.5484
+    },
+    "single-hop": {
+     "n": 4,
+     "correct": 4,
+     "accuracy": 1.0
+    },
+    "temporal": {
+     "n": 86,
+     "correct": 76,
+     "accuracy": 0.8837
+    }
+   },
+   "list_count": {
+    "n": 28,
+    "correct": 15,
+    "accuracy": 0.5357
+   },
+   "avg_context_tokens": 1605.2,
+   "avg_search_ms": 1786.4,
+   "avg_answer_ms": 5925.3,
+   "avg_total_ms": 22615.7,
+   "report_tokens": {
+    "totalTokens": 412328,
+    "basePromptTokens": 91283,
+    "contextTokens": 321045,
+    "avgTokensPerQuestion": 2062,
+    "avgBasePromptTokens": 456,
+    "avgContextTokens": 1605
+   },
+   "report_latency": {
+    "ingest": {
+     "mean": 1897,
+     "median": 2276,
+     "p95": 2741
+    },
+    "indexing": {
+     "mean": 161,
+     "median": 105,
+     "p95": 372
+    },
+    "search": {
+     "mean": 1786,
+     "median": 74,
+     "p95": 20942
+    },
+    "answer": {
+     "mean": 5925,
+     "median": 4387,
+     "p95": 15636
+    },
+    "evaluate": {
+     "mean": 12846,
+     "median": 8259,
+     "p95": 39423
+    },
+    "total": {
+     "mean": 22616,
+     "median": 17998,
+     "p95": 50438
+    }
+   },
+   "per_conversation": {
+    "conv-26": {
+     "n": 20,
+     "correct": 17,
+     "accuracy": 0.85
+    },
+    "conv-30": {
+     "n": 20,
+     "correct": 18,
+     "accuracy": 0.9
+    },
+    "conv-41": {
+     "n": 20,
+     "correct": 16,
+     "accuracy": 0.8
+    },
+    "conv-42": {
+     "n": 20,
+     "correct": 15,
+     "accuracy": 0.75
+    },
+    "conv-43": {
+     "n": 20,
+     "correct": 11,
+     "accuracy": 0.55
+    },
+    "conv-44": {
+     "n": 20,
+     "correct": 14,
+     "accuracy": 0.7
+    },
+    "conv-47": {
+     "n": 20,
+     "correct": 13,
+     "accuracy": 0.65
+    },
+    "conv-48": {
+     "n": 20,
+     "correct": 19,
+     "accuracy": 0.95
+    },
+    "conv-49": {
+     "n": 20,
+     "correct": 15,
+     "accuracy": 0.75
+    },
+    "conv-50": {
+     "n": 20,
+     "correct": 16,
+     "accuracy": 0.8
+    }
+   }
+  },
+  "supermemory": {
+   "run_id": "mb-p18-all20-supermemory_existing",
+   "provider": "supermemory_existing",
+   "n": 200,
+   "correct": 159,
+   "accuracy": 0.795,
+   "wilson95": [
+    0.7337,
+    0.8451
+   ],
+   "by_type": {
+    "multi-hop": {
+     "n": 79,
+     "correct": 60,
+     "accuracy": 0.7595
+    },
+    "open-domain": {
+     "n": 31,
+     "correct": 19,
+     "accuracy": 0.6129
+    },
+    "single-hop": {
+     "n": 4,
+     "correct": 4,
+     "accuracy": 1.0
+    },
+    "temporal": {
+     "n": 86,
+     "correct": 76,
+     "accuracy": 0.8837
+    }
+   },
+   "list_count": {
+    "n": 28,
+    "correct": 17,
+    "accuracy": 0.6071
+   },
+   "avg_context_tokens": 2635.7,
+   "avg_search_ms": 873.5,
+   "avg_answer_ms": 5124.8,
+   "avg_total_ms": 17396.8,
+   "report_tokens": {
+    "totalTokens": 619230,
+    "basePromptTokens": 92083,
+    "contextTokens": 527147,
+    "avgTokensPerQuestion": 3096,
+    "avgBasePromptTokens": 460,
+    "avgContextTokens": 2636
+   },
+   "report_latency": {
+    "ingest": {
+     "mean": 169,
+     "median": 180,
+     "p95": 328
+    },
+    "indexing": {
+     "mean": 26,
+     "median": 24,
+     "p95": 35
+    },
+    "search": {
+     "mean": 874,
+     "median": 884,
+     "p95": 1386
+    },
+    "answer": {
+     "mean": 5125,
+     "median": 3325,
+     "p95": 16259
+    },
+    "evaluate": {
+     "mean": 11204,
+     "median": 8337,
+     "p95": 28282
+    },
+    "total": {
+     "mean": 17397,
+     "median": 14091,
+     "p95": 40618
+    }
+   },
+   "per_conversation": {
+    "conv-26": {
+     "n": 20,
+     "correct": 17,
+     "accuracy": 0.85
+    },
+    "conv-30": {
+     "n": 20,
+     "correct": 20,
+     "accuracy": 1.0
+    },
+    "conv-41": {
+     "n": 20,
+     "correct": 16,
+     "accuracy": 0.8
+    },
+    "conv-42": {
+     "n": 20,
+     "correct": 16,
+     "accuracy": 0.8
+    },
+    "conv-43": {
+     "n": 20,
+     "correct": 10,
+     "accuracy": 0.5
+    },
+    "conv-44": {
+     "n": 20,
+     "correct": 14,
+     "accuracy": 0.7
+    },
+    "conv-47": {
+     "n": 20,
+     "correct": 14,
+     "accuracy": 0.7
+    },
+    "conv-48": {
+     "n": 20,
+     "correct": 19,
+     "accuracy": 0.95
+    },
+    "conv-49": {
+     "n": 20,
+     "correct": 16,
+     "accuracy": 0.8
+    },
+    "conv-50": {
+     "n": 20,
+     "correct": 17,
+     "accuracy": 0.85
+    }
+   }
+  }
+ },
+ "paired": {
+  "n": 200,
+  "wins_a": 10,
+  "losses_a": 15,
+  "ties": 175,
+  "sign_p": 0.4244,
+  "acc_diff_a_minus_b": -0.025,
+  "conv_bootstrap95": [
+   -0.05,
+   0.0
+  ],
+  "seed": 31415,
+  "draws": 10000
+ }
+}

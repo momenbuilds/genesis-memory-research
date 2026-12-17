@@ -1,0 +1,15 @@
+[0m[2026-12-17T13:48:19.271Z] [36mINFO[0m Starting MemoryBench run: genesis_facts + locomo
+[0m[2026-12-17T13:48:19.274Z] [36mINFO[0m Run ID: mb-p18-dev-conv41-genesis_facts
+[0m[2026-12-17T13:48:19.274Z] [36mINFO[0m Judge: deepseek-v4.1-flash, Answering Model: deepseek-v4.1-flash-1214-uncensored
+[0m[2026-12-17T13:48:19.274Z] [36mINFO[0m Force: false, Phases: ingest, indexing, search, answer, evaluate, report
+[0m[2026-12-17T13:48:19.274Z] [36mINFO[0m Sampling config received: {"mode":"limit","limit":60}
+[0m[2026-12-17T13:48:19.274Z] [36mINFO[0m Limit: 60 questions
+[0m[2026-12-17T13:48:19.278Z] [36mINFO[0m Created checkpoint (initializing)
+[0m[2026-12-17T13:48:19.281Z] [36mINFO[0m Loaded 1 conversations from LoCoMo
+[0m[2026-12-17T13:48:19.282Z] [36mINFO[0m Processed 60 questions
+[0m[2026-12-17T13:48:19.283Z] [36mINFO[0m New run path: isNewRun=true, sampling={"mode":"limit","limit":60}, limit=undefined
+[0m[2026-12-17T13:48:19.283Z] [36mINFO[0m Using sampling mode: limit
+[0m[2026-12-17T13:48:19.283Z] [36mINFO[0m Sampling selected 60 questions from 60 total
+[0m[2026-12-17T13:48:19.288Z] [36mINFO[0m Ingesting 1 containers for 60 questions (concurrency: 1)...
+[0m[2026-12-17T13:48:19.288Z] [36mINFO[0m [ingest] Processing 1 items with concurrency 1
+[0m[2026-12-17T13:48:19.320Z] [36mINFO[0m Genesis ingested 1 session(s) as 16 turn chunks

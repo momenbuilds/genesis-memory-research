@@ -221,7 +221,11 @@ def load_state(sample_id, head):
     path = FACTS_DIR / (sample_id + ".json")
     if path.exists():
         state = json.load(open(path))
-        if state.get("head") == head and state.get("protocol", {}).get("name") == PROTOCOL["name"]:
+        prev = state.get("protocol", {})
+        if prev.get("name") == PROTOCOL["name"] and prev.get("prompt_sha256") == PROTOCOL["prompt_sha256"]:
+            # Resume by extraction protocol, not by repository HEAD: committing
+            # unrelated files must not discard cached complete sessions.
+            state["head"] = head
             return path, state
     return path, {"protocol": PROTOCOL, "head": head,
                   "conversations": {}, "spend_delta_usd": 0.0}

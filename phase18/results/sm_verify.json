@@ -1,0 +1,135 @@
+{
+ "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+ "namespaces": {
+  "locomo0": {
+   "sample_id": "conv-26",
+   "expected_docs": 19,
+   "actual_docs": 19,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 19
+   },
+   "memories": 360,
+   "chunks": 78,
+   "source_sha256": "554b967d7a1588ee816835dac444ba11b3b68e94055352ee120e4cc251433ae4"
+  },
+  "locomo1": {
+   "sample_id": "conv-30",
+   "expected_docs": 19,
+   "actual_docs": 19,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 19
+   },
+   "memories": 300,
+   "chunks": 60,
+   "source_sha256": "36c35843b175f3b6ef38117d24a2bd5ae9b90ce00b648a8651e87197209fc163"
+  },
+  "locomo2": {
+   "sample_id": "conv-41",
+   "expected_docs": 32,
+   "actual_docs": 32,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 32
+   },
+   "memories": 555,
+   "chunks": 116,
+   "source_sha256": "0da01e1f3298fcff751e4825daa6b7da9addac9225d4bcfa5ff651ca792843f7"
+  },
+  "locomo3": {
+   "sample_id": "conv-42",
+   "expected_docs": 29,
+   "actual_docs": 29,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 29
+   },
+   "memories": 542,
+   "chunks": 100,
+   "source_sha256": "15f21e0adeebb7ce4652cc01ef8dceda179e59cfb1fc4c8bb7ecabc76c94cdee"
+  },
+  "locomo4": {
+   "sample_id": "conv-43",
+   "expected_docs": 29,
+   "actual_docs": 29,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 29
+   },
+   "memories": 595,
+   "chunks": 114,
+   "source_sha256": "438c1f73121eeb2497f3bf38cc047cd578ac82b69fa3a89a8101e9a85ae227f8"
+  },
+  "locomo5": {
+   "sample_id": "conv-44",
+   "expected_docs": 28,
+   "actual_docs": 28,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 28
+   },
+   "memories": 521,
+   "chunks": 108,
+   "source_sha256": "f4cc79385f4fe649e0bdb8d49885b38058b5e7a579802d0fc4fdacd65a531a33"
+  },
+  "locomo6": {
+   "sample_id": "conv-47",
+   "expected_docs": 31,
+   "actual_docs": 31,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 31
+   },
+   "memories": 519,
+   "chunks": 109,
+   "source_sha256": "9d67ce4840a4a7e270b6e7db799ca7e2cc7bb40b83eb822f1ef10dd3fedd6383"
+  },
+  "locomo7": {
+   "sample_id": "conv-48",
+   "expected_docs": 30,
+   "actual_docs": 30,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 30
+   },
+   "memories": 539,
+   "chunks": 100,
+   "source_sha256": "b2642d68e9e501177684c553b1251687cc6e428fa33605c1e7466b6afbc53ca3"
+  },
+  "locomo8": {
+   "sample_id": "conv-49",
+   "expected_docs": 25,
+   "actual_docs": 25,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 25
+   },
+   "memories": 436,
+   "chunks": 84,
+   "source_sha256": "c8de42dc41300919fac0f4876a03df484f36ae4188e166d45569b2082c5246ef"
+  },
+  "locomo9": {
+   "sample_id": "conv-50",
+   "expected_docs": 30,
+   "actual_docs": 30,
+   "ids_exact": true,
+   "content_mismatches": [],
+   "statuses": {
+    "done": 30
+   },
+   "memories": 489,
+   "chunks": 106,
+   "source_sha256": "dba83bee83d4af67c718ca588c0a9c1a3e05ef89b1681b13e60db8e361f9ed12"
+  }
+ }
+}

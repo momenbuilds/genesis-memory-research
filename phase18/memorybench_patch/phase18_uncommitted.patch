@@ -1,0 +1,132 @@
+diff --git a/src/orchestrator/checkpoint.ts b/src/orchestrator/checkpoint.ts
+index 0cf0697..60b401a 100644
+--- a/src/orchestrator/checkpoint.ts
++++ b/src/orchestrator/checkpoint.ts
+@@ -84,7 +84,16 @@ function expandValue(value: unknown, tables: Record<string, unknown[]>): unknown
+ 
+ export class CheckpointManager {
+   private basePath: string
+-  private saveLock = new Map<string, Promise<void>>()
++  private saveLock = new Map<
++    string,
++    {
++      checkpoint: RunCheckpoint
++      dirty: boolean
++      busy: boolean
++      error: unknown
++      promise: Promise<void> | null
++    }
++  >()
+ 
+   constructor(basePath: string = RUNS_DIR) {
+     this.basePath = basePath
+@@ -126,15 +135,39 @@ export class CheckpointManager {
+   }
+ 
+   save(checkpoint: RunCheckpoint): void {
+-    const currentQueue = this.saveLock.get(checkpoint.runId) || Promise.resolve()
+-    const nextQueue = currentQueue.then(() => this._performSave(checkpoint))
+-    this.saveLock.set(checkpoint.runId, nextQueue)
+-
+-    nextQueue.finally(() => {
+-      if (this.saveLock.get(checkpoint.runId) === nextQueue) {
+-        this.saveLock.delete(checkpoint.runId)
++    const runId = checkpoint.runId
++    let state = this.saveLock.get(runId)
++    if (!state) {
++      state = { checkpoint, dirty: false, busy: false, error: null, promise: null }
++      this.saveLock.set(runId, state)
++    }
++    // Coalesce: if a save is already in flight, only one follow-up write of the
++    // latest checkpoint state is queued, instead of one full serialization per
++    // save() call (concurrent questions called save() dozens of times each).
++    state.checkpoint = checkpoint
++    state.dirty = true
++    if (state.busy) return
++
++    state.busy = true
++    const self = state
++    self.promise = (async () => {
++      try {
++        while (self.dirty) {
++          self.dirty = false
++          const snapshot = self.checkpoint
++          await this._performSave(snapshot)
++        }
++        self.busy = false
++        if (this.saveLock.get(runId) === self) this.saveLock.delete(runId)
++      } catch (e) {
++        self.error = e
++        self.busy = false
++        if (this.saveLock.get(runId) === self) this.saveLock.delete(runId)
++        throw e
+       }
+-    })
++    })()
++    // Never crash an unawaited save; flush() rethrows the stored error.
++    self.promise.catch(() => {})
+   }
+ 
+   private async _performSave(checkpoint: RunCheckpoint): Promise<void> {
+@@ -159,7 +192,7 @@ export class CheckpointManager {
+           Object.keys(tables).length > 0
+             ? { ...compacted, [DEDUPE_BLOCK]: { v: 1, tables } }
+             : compacted
+-        writeFileSync(tempPath, JSON.stringify(payload, null, 2))
++        writeFileSync(tempPath, JSON.stringify(payload))
+         renameSync(tempPath, path)
+         return // Success
+       } catch (e: any) {
+@@ -180,10 +213,16 @@ export class CheckpointManager {
+   }
+ 
+   async flush(runId?: string): Promise<void> {
+-    if (runId) {
+-      await this.saveLock.get(runId)
+-    } else {
+-      await Promise.all(Array.from(this.saveLock.values()))
++    for (;;) {
++      const states = runId
++        ? [this.saveLock.get(runId)].filter((s): s is NonNullable<typeof s> => !!s)
++        : Array.from(this.saveLock.values())
++      if (states.length === 0) return
++      await Promise.all(states.map((s) => (s.promise ?? Promise.resolve()).catch(() => {})))
++      for (const s of states) {
++        if (s.error) throw s.error
++      }
++      if (runId ? !this.saveLock.has(runId) : this.saveLock.size === 0) return
+     }
+   }
+ 
+diff --git a/src/providers/genesis_facts/index.ts b/src/providers/genesis_facts/index.ts
+index 714a072..efae367 100644
+--- a/src/providers/genesis_facts/index.ts
++++ b/src/providers/genesis_facts/index.ts
+@@ -173,7 +173,9 @@ export class GenesisFactsProvider extends Genesis7Provider {
+       return raw
+     }
+     const chunks: Chunk[] = []
++    const wanted = new Set(sessions.map((session) => session.sessionId))
+     for (const session of Object.values(conv.sessions)) {
++      if (!wanted.has(session.session_id)) continue
+       const sessionTurns = session.turns ?? []
+       for (const turn of sessionTurns) {
+         ;(turn.facts ?? []).forEach((fact, idx) => {
+diff --git a/src/providers/supermemory_existing/index.ts b/src/providers/supermemory_existing/index.ts
+index 5a7a35d..310eb24 100644
+--- a/src/providers/supermemory_existing/index.ts
++++ b/src/providers/supermemory_existing/index.ts
+@@ -24,6 +24,13 @@ const NAMESPACE_BY_SAMPLE: Record<string, string> = {
+   "conv-26": "locomo0",
+   "conv-30": "locomo1",
+   "conv-41": "locomo2",
++  "conv-42": "locomo3",
++  "conv-43": "locomo4",
++  "conv-44": "locomo5",
++  "conv-47": "locomo6",
++  "conv-48": "locomo7",
++  "conv-49": "locomo8",
++  "conv-50": "locomo9",
+ }
+ 
+ function namespaceFor(containerTag: string): string {

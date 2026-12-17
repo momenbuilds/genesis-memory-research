@@ -4,11 +4,17 @@ Audited long-conversation memory research. This repository contains the code,
 frozen protocols, run records, negative results, proofs and draft paper for the
 Genesis memory project. It is a research log, not a product release.
 
-**Status:** Phase 17.  Phase-16 sentence-index gain was withdrawn after a
-budget-reconstruction defect was reproduced.  Real-conversation extraction is
-now the measured bottleneck: strict tuple precision 0.464 / recall 0.394 on a
-100-turn audit, and a batched extractor failed on 224/260 requests.  **Genesis
-v7 remains the strongest validated default; v11 and v12 are unconfirmed.**
+**Status: final (Phase 18).**  Genesis v7 (compact dense turn retrieval) is
+the frozen final architecture.  On the final matched all-ten-conversation
+LoCoMo sample (200 questions) v7 scores 154/200 (77.0%) vs self-hosted
+Supermemory 159/200 (79.5%): paired 10-15, sign p=0.424, conversation-cluster
+bootstrap 95% CI [-5.0, 0.0] pp; **no competitive superiority is claimed**.
+v7 uses 39% fewer context tokens (1,605 vs 2,636).  The Phase-18 structured
+extraction arm-C scored 35/60 vs v7 44/60 on conv-41 dev60 and was rejected.
+Final ledger $18.7878 (reconciled $18.9176, cap $19.6995).  See
+`FINAL_RESEARCH_REPORT.md`, `SUPERMEMORY_COMPARISON.md`,
+`FINAL_ARCHITECTURE.md`, `FINAL_SCIENTIFIC_CLAIMS.md` and
+`genesis_research_paper.pdf`.
 
 ## What is actually demonstrated
 

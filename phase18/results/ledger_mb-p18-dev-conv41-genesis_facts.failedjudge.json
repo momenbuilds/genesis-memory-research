@@ -1,0 +1,34 @@
+{
+ "run_id": "mb-p18-dev-conv41-genesis_facts",
+ "system": "genesis_facts",
+ "data": "/Users/momen/Desktop/CODE/SaaS Development/research/memory/genesis/phase13/data/conv-41_dev60.json",
+ "data_sha256": "a2c05e5fabcf6bdf153716c78b5c080c1ebfd03b3875b9f445e709b2c4098c30",
+ "limit": 60,
+ "wall_s": 529.0,
+ "returncode": 1,
+ "ledger_offset_before": 2397907,
+ "new_ledger_entries": 211,
+ "delta_usd": 0.03482211,
+ "by_model": {
+  "text-embedding-3-small": {
+   "calls": 135,
+   "cost_usd": 0.00090426,
+   "prompt_tokens": 45213,
+   "completion_tokens": 0
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 60,
+   "cost_usd": 0.03391785,
+   "prompt_tokens": 70714,
+   "completion_tokens": 20008
+  },
+  "deepseek-v4.1-flash": {
+   "calls": 16,
+   "cost_usd": 0.0,
+   "prompt_tokens": 0,
+   "completion_tokens": 0
+  }
+ },
+ "reader": "deepseek-v4.1-flash-1214-uncensored",
+ "judge": "deepseek-v4.1-flash"
+}

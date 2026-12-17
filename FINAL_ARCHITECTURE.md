@@ -1,5 +1,27 @@
 # Final architecture (Genesis v7) — what survived, what was retired
 
+## Phase-18 final status (2026-12-17)
+
+**Frozen final architecture: Genesis v7 — compact dense turn memory.**
+Phase-18 evaluated the structured-extraction arm-C (`genesis_facts`: DeepSeek
+D1 fact extraction + fact index + coverage raw fallback) on the disjoint
+conv-41 dev60 protocol: 35/60 (58.3%) vs v7's 44/60 (73.3%) at 705 vs 1,635
+context tokens.  Arm-C was rejected; semantic extraction remains unvalidated
+end-to-end.  The final matched all-ten-conversation evaluation (200 questions)
+scored v7 154/200 (77.0%) vs self-hosted Supermemory 159/200 (79.5%);
+paired 10-15, sign p=0.424, conversation-cluster bootstrap 95% CI
+[-5.0, 0.0] pp; v7 uses 39% fewer context tokens.  There is no claim of
+beating Supermemory.
+
+Persistent assets: the embedding cache (`text-embedding-3-small`, content
+hash keyed) persists turn vectors across processes; Phase-18 invented no new
+retrieval layer beyond v7.  The tested/rejected components (sentence
+multi-vector, coverage retrieval, query-conditioned compiler, local encoders,
+rule-fact and LLM-fact semantic layers) remain documented in
+`NEGATIVE_RESULTS.md` and phase12–17 records.  Harness repair: checkpoint
+dedupe/coalescing (`phase18/memorybench_patch/`).  SDK: `sdk/genesis_memory.py`
+provides the dependency-free illustrative memory API used by CI.
+
 ## Genesis v7 (deployable core) = **compact dense turn memory**
 
 1. **Index** — one document per conversation turn: `[YYYY-MM-DD] Speaker: text`,
