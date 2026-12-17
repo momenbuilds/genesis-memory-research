@@ -1,0 +1,28 @@
+{
+ "run_id": "mb-p18-all20-supermemory_existing",
+ "system": "supermemory_existing",
+ "data": "/Users/momen/Desktop/CODE/SaaS Development/research/memory/genesis/evaluation/data/locomo_all20.json",
+ "data_sha256": "5e9f58a18dc349a390b80b7fb46bc0b9863f4598648d58b338449d08cc9fdde7",
+ "limit": 200,
+ "wall_s": 314.2,
+ "returncode": 0,
+ "ledger_offset_before": 2555149,
+ "new_ledger_entries": 598,
+ "delta_usd": 0.78262418,
+ "by_model": {
+  "deepseek-v4.1-flash-1214-uncensored": {
+   "calls": 200,
+   "cost_usd": 0.19266638,
+   "prompt_tokens": 622339,
+   "completion_tokens": 58489
+  },
+  "deepseek-v4.1-flash-1017": {
+   "calls": 398,
+   "cost_usd": 0.5899578,
+   "prompt_tokens": 600138,
+   "completion_tokens": 341597
+  }
+ },
+ "reader": "deepseek-v4.1-flash-1214-uncensored",
+ "judge": "deepseek-v4.1-flash-1017"
+}

@@ -54,11 +54,11 @@ main negative result is that Genesis does not beat Supermemory.
 \paragraph{Data.} LoCoMo \texttt{locomo10.json}, SHA-256
 \texttt{79fa87e9...698ff4}. Final subset: the first 20 original questions of
 each of the ten conversations (200 questions), file
-\texttt{phase18/data/locomo\_all20.json} (SHA-256
+\texttt{evaluation/data/locomo\_all20.json} (SHA-256
 \texttt{5e9f58a1...fdde7}), precommitted before any final run. Composition:
 79 multi-hop, 86 temporal, 31 open-domain, 4 single-hop, 0 adversarial. A
 precommitted question-only list/count subset (\texttt{is\_list} from
-Phase 17) contains 28 questions.
+prior definition) contains 28 questions.
 
 \paragraph{Gene\-sis v7.} Each turn is a document rendered
 \texttt{[date] speaker: text}, embedded with
@@ -71,7 +71,7 @@ content hash outside the repository.
 \texttt{supermemory-server} v0.0.9 binary (local \texttt{bge-base-en-v1.5}
 embeddings) over an encrypted local store; one namespace per conversation
 (\texttt{locomo0..9} for conv-26/30/41/42/43/44/47/48/49/50), one document
-per session in the exact Phase-7 format, queried read-only through
+per session in the established format, queried read-only through
 \texttt{/ns/\{ns\}/search} with the same limit 30 and its own formatter.
 No valid document was re-ingested. A stray pre-existing prefix in
 \texttt{locomo0/session\_1} was found, removed and re-ingested from the
@@ -86,7 +86,7 @@ alias returned a provider BYOK error before any final run, both systems used
 the pinned versioned judge \texttt{deepseek-v4.1-flash-1017} (same price
 table). Every paid call passes through the local accounting proxy into one
 ledger with a hard guard. The amendment is recorded in
-\texttt{phase18/PROTOCOL.md}.
+\texttt{evaluation/PROTOCOL.md}.
 
 \section{Final all-ten-conversation results}
 \begin{table}[h]
@@ -127,7 +127,7 @@ v7--RAG 17--12, $p=0.458$). Development conv-41 (60 q) gave v7 44/60 and
 Supermemory 44/60; v8 prompt 45/60; v9 coverage retrieval 46/60 at
 2.5$\times$ context ($p=0.687$); none justified frozen confirmation.
 
-Phase-18 tested a structured fact-index arm-C: DeepSeek V4.1 Flash extraction
+The final evaluation tested a structured fact-index arm-C: DeepSeek V4.1 Flash extraction
 (JSON array, max tokens 2000, reasoning none) of source-grounded facts, a
 fact index searched first, and raw-turn coverage fallback. The extractor
 parses reliably in this configuration (diagnostic 5/5), but semantic
@@ -136,13 +136,13 @@ reliability was not established (earlier audit precision 0.464, recall
 avg context tokens versus v7's 44/60 (73.3\%) at 1,635 tokens (multi-hop
 11/15, temporal 3/15, open-domain 4/8, single-hop 14/15, adversarial 3/7).
 Arm-C was rejected and v7 frozen. Other rejected components include sentence
-multi-vector indexing (its Phase-16 gain was withdrawn after a budget
+multi-vector indexing (its earlier reported gain was withdrawn after a budget
 reconstruction defect), coverage retrieval, query-conditioned compilation,
 rule-fact semantic memory (14/30 ties v7), and local encoders without
 reader-level validation.
 
 \section{Checkpoint and harness engineering}
-The Phase-18 checkpoint bottleneck was repeated full serialization of
+The checkpoint bottleneck was repeated full serialization of
 checkpoints with duplicated primitive arrays. Deduplication of repeated
 primitive arrays (SHA-1 table, backward compatible on load) reduced an
 869 MB checkpoint to 9.5 MB (829 MB real smoke checkpoint to 9.0 MB).
@@ -154,11 +154,11 @@ that 100 rapid saves collapse to 2 writes. Final 200-question checkpoints are
 4.9--11 MB.
 
 \section{Mathematical results}
-Proofs are preserved in \texttt{VERIFIED\_PROOFS.tex} (compiled PDF),
-\texttt{MEMORY\_FORMATION\_MATHEMATICS.tex},
-\texttt{MATHEMATICAL\_CONTRIBUTIONS.tex},
-\texttt{phase17/EXTRACTION\_UNCERTAINTY\_MATH.tex} and
-\texttt{phase13/COVERAGE\_MATH.tex}. Key corrected statements include:
+Proofs are preserved in \texttt{docs/proofs/VERIFIED\_PROOFS.tex} (compiled PDF),
+\texttt{docs/proofs/MEMORY\_FORMATION\_MATHEMATICS.tex},
+\texttt{docs/proofs/MATHEMATICAL\_CONTRIBUTIONS.tex},
+\texttt{docs/proofs/EXTRACTION\_UNCERTAINTY\_MATH.tex} and
+\texttt{docs/proofs/COVERAGE\_MATH.tex}. Key corrected statements include:
 \begin{itemize}
 \item Backward exhaustibility uses the initial-state term $b^\top p_0$
 (not $\sum b$), with executable counterexamples for zero-state and
@@ -187,12 +187,12 @@ All corrected statements are checked by the offline test suite (70 tests).
 \section{Costs and limitations}
 Final raw ledger: \$18.7878 (calls tracked by the proxy). Adding the
 historical \$0.1298 gives a reconciled \$18.9176, below the \$19.6995
-absolute cap; raw guard headroom is \$0.652. Phase-18 spend was \$10.3491:
+absolute cap; raw guard headroom is \$0.652. Final-evaluation spend was \$10.3491:
 facts/diagnostics \$0.6448; Supermemory new-document extraction \$7.9272;
 arm-C dev60 \$0.2121; final all20 Genesis \$0.7761; final all20 Supermemory
 \$0.7826; probes \$0.0063. Query cost per question is nearly identical
 (\$0.00388 vs \$0.00391); Supermemory's ingestion is dominated by LLM memory
-agents. Coding-agent inference is separately billed and excluded.
+extraction. Other tooling costs are outside this ledger.
 
 Limitations: 10 conversations and 200 questions give wide conversation-level
 intervals; one reader and one pinned judge; one self-hosted Supermemory
@@ -206,7 +206,7 @@ state-of-the-art or external-submission claim is made.
 All code, protocols, offline tests and archived final per-question rows are in
 the repository and review archive. Offline checks:
 \texttt{python3 -m unittest discover -s tests} and
-\texttt{python3 phase18/reproduce\_final.py}. The latter recomputes the final
+\texttt{python3 evaluation/reproduce\_final.py}. The latter recomputes the final
 200-question statistics from archived rows without network access. Source
 datasets, API keys, embedding caches and the cost ledger remain outside the
 archive by design. No credentials are stored in the repository.

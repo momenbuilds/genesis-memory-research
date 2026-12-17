@@ -1,166 +1,0 @@
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Starting MemoryBench run: genesis_c + locomo
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Run ID: mb-p13-conv-47-genesis_c
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Judge: deepseek-v4.1-flash, Answering Model: deepseek-v4.1-flash-1214-uncensored
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Force: false, Phases: ingest, indexing, search, answer, evaluate, report
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Sampling config received: {"mode":"limit","limit":20}
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Limit: 20 questions
-[0m[2026-12-16T14:48:05.024Z] [36mINFO[0m Created checkpoint (initializing)
-[0m[2026-12-16T14:48:05.026Z] [36mINFO[0m Loaded 1 conversations from LoCoMo
-[0m[2026-12-16T14:48:05.027Z] [36mINFO[0m Processed 20 questions
-[0m[2026-12-16T14:48:05.029Z] [36mINFO[0m New run path: isNewRun=true, sampling={"mode":"limit","limit":20}, limit=undefined
-[0m[2026-12-16T14:48:05.029Z] [36mINFO[0m Using sampling mode: limit
-[0m[2026-12-16T14:48:05.029Z] [36mINFO[0m Sampling selected 20 questions from 20 total
-[0m[2026-12-16T14:48:05.030Z] [36mINFO[0m Ingesting 1 containers for 20 questions (concurrency: 1)...
-[0m[2026-12-16T14:48:05.030Z] [36mINFO[0m [ingest] Processing 1 items with concurrency 1
-[0m[2026-12-16T14:48:07.397Z] [36mINFO[0m Genesis ingested 1 session(s) as 37 turn chunks
-[0m[2026-12-16T14:48:09.085Z] [36mINFO[0m Genesis ingested 1 session(s) as 21 turn chunks
-[0m[2026-12-16T14:48:12.473Z] [36mINFO[0m Genesis ingested 1 session(s) as 23 turn chunks
-[0m[2026-12-16T14:48:14.082Z] [36mINFO[0m Genesis ingested 1 session(s) as 25 turn chunks
-[0m[2026-12-16T14:48:15.648Z] [36mINFO[0m Genesis ingested 1 session(s) as 16 turn chunks
-[0m[2026-12-16T14:48:17.684Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:48:19.578Z] [36mINFO[0m Genesis ingested 1 session(s) as 21 turn chunks
-[0m[2026-12-16T14:48:21.821Z] [36mINFO[0m Genesis ingested 1 session(s) as 40 turn chunks
-[0m[2026-12-16T14:48:23.677Z] [36mINFO[0m Genesis ingested 1 session(s) as 25 turn chunks
-[0m[2026-12-16T14:48:25.384Z] [36mINFO[0m Genesis ingested 1 session(s) as 15 turn chunks
-[0m[2026-12-16T14:48:27.046Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:48:28.513Z] [36mINFO[0m Genesis ingested 1 session(s) as 14 turn chunks
-[0m[2026-12-16T14:48:30.350Z] [36mINFO[0m Genesis ingested 1 session(s) as 20 turn chunks
-[0m[2026-12-16T14:48:32.420Z] [36mINFO[0m Genesis ingested 1 session(s) as 34 turn chunks
-[0m[2026-12-16T14:48:33.916Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:48:35.690Z] [36mINFO[0m Genesis ingested 1 session(s) as 16 turn chunks
-[0m[2026-12-16T14:48:38.137Z] [36mINFO[0m Genesis ingested 1 session(s) as 37 turn chunks
-[0m[2026-12-16T14:48:39.678Z] [36mINFO[0m Genesis ingested 1 session(s) as 20 turn chunks
-[0m[2026-12-16T14:48:41.243Z] [36mINFO[0m Genesis ingested 1 session(s) as 17 turn chunks
-[0m[2026-12-16T14:48:43.317Z] [36mINFO[0m Genesis ingested 1 session(s) as 22 turn chunks
-[0m[2026-12-16T14:48:45.517Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:48:47.254Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:48:50.246Z] [36mINFO[0m Genesis ingested 1 session(s) as 21 turn chunks
-[0m[2026-12-16T14:48:51.837Z] [36mINFO[0m Genesis ingested 1 session(s) as 21 turn chunks
-[0m[2026-12-16T14:48:53.520Z] [36mINFO[0m Genesis ingested 1 session(s) as 25 turn chunks
-[0m[2026-12-16T14:48:55.325Z] [36mINFO[0m Genesis ingested 1 session(s) as 15 turn chunks
-[0m[2026-12-16T14:48:56.196Z] [36mINFO[0m Genesis ingested 1 session(s) as 14 turn chunks
-[0m[2026-12-16T14:48:58.255Z] [36mINFO[0m Genesis ingested 1 session(s) as 35 turn chunks
-[0m[2026-12-16T14:48:59.740Z] [36mINFO[0m Genesis ingested 1 session(s) as 16 turn chunks
-[0m[2026-12-16T14:49:02.175Z] [36mINFO[0m Genesis ingested 1 session(s) as 19 turn chunks
-[0m[2026-12-16T14:49:04.158Z] [36mINFO[0m Genesis ingested 1 session(s) as 25 turn chunks
-[36m[████████████████████][0m 100% Ingested conv-47-mb-p13-conv-47-genesis_c (59129ms)
-[32m✓[0m Ingest phase complete
-[0m[2026-12-16T14:49:04.190Z] [36mINFO[0m Awaiting indexing for 1 containers (20 questions), 689 episodes (concurrency: 1)...
-[36m[░░░░░░░░░░░░░░░░░░░░][0m 0% Indexing: 0/689 episodes[0m[2026-12-16T14:49:04.190Z] [36mINFO[0m [indexing] Processing 1 items with concurrency 1
-[36m[████████████████████][0m 100% Indexing: 689/689 episodes[36m[████████████████████][0m 100% Indexing: 689/689 episodes
-[32m✓[0m Indexing phase complete
-[0m[2026-12-16T14:49:04.245Z] [36mINFO[0m Searching 20 questions (concurrency: 1)...
-[0m[2026-12-16T14:49:04.245Z] [36mINFO[0m [search] Processing 20 items with concurrency 1
-[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Searched conv-47-q0 (959ms)[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Searched conv-47-q1 (969ms)[36m[███░░░░░░░░░░░░░░░░░][0m 15% Searched conv-47-q2 (986ms)[36m[████░░░░░░░░░░░░░░░░][0m 20% Searched conv-47-q3 (1040ms)[36m[█████░░░░░░░░░░░░░░░][0m 25% Searched conv-47-q4 (1069ms)[36m[██████░░░░░░░░░░░░░░][0m 30% Searched conv-47-q5 (3813ms)[36m[███████░░░░░░░░░░░░░][0m 35% Searched conv-47-q6 (862ms)[36m[████████░░░░░░░░░░░░][0m 40% Searched conv-47-q7 (818ms)[36m[█████████░░░░░░░░░░░][0m 45% Searched conv-47-q8 (1177ms)[36m[██████████░░░░░░░░░░][0m 50% Searched conv-47-q9 (842ms)[36m[███████████░░░░░░░░░][0m 55% Searched conv-47-q10 (2616ms)[36m[████████████░░░░░░░░][0m 60% Searched conv-47-q11 (967ms)[36m[█████████████░░░░░░░][0m 65% Searched conv-47-q12 (951ms)[36m[██████████████░░░░░░][0m 70% Searched conv-47-q13 (964ms)[36m[███████████████░░░░░][0m 75% Searched conv-47-q14 (847ms)[36m[████████████████░░░░][0m 80% Searched conv-47-q15 (860ms)[36m[█████████████████░░░][0m 85% Searched conv-47-q16 (925ms)[36m[██████████████████░░][0m 90% Searched conv-47-q17 (1038ms)[36m[███████████████████░][0m 95% Searched conv-47-q18 (876ms)[36m[████████████████████][0m 100% Searched conv-47-q19 (916ms)
-[32m✓[0m Search phase complete
-[0m[2026-12-16T14:49:27.956Z] [36mINFO[0m Generating answers for 20 questions using deepseek-v4.1-flash-1214-uncensored (concurrency: 1)...
-[0m[2026-12-16T14:49:27.956Z] [36mINFO[0m [answer] Processing 20 items with concurrency 1
-AI SDK Warning System: To turn off warning logging, set the AI_SDK_LOG_WARNINGS global to false.
-AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Answered conv-47-q0 (23132ms, 1299 tokens: 454 base + 845 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Answered conv-47-q1 (3099ms, 1834 tokens: 461 base + 1373 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███░░░░░░░░░░░░░░░░░][0m 15% Answered conv-47-q2 (18566ms, 1699 tokens: 459 base + 1240 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████░░░░░░░░░░░░░░░░][0m 20% Answered conv-47-q3 (8415ms, 1875 tokens: 454 base + 1421 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████░░░░░░░░░░░░░░░][0m 25% Answered conv-47-q4 (7694ms, 1992 tokens: 456 base + 1536 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████░░░░░░░░░░░░░░][0m 30% Answered conv-47-q5 (6843ms, 1886 tokens: 455 base + 1431 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████░░░░░░░░░░░░░][0m 35% Answered conv-47-q6 (7666ms, 1459 tokens: 452 base + 1007 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████░░░░░░░░░░░░][0m 40% Answered conv-47-q7 (3584ms, 2165 tokens: 459 base + 1706 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████░░░░░░░░░░░][0m 45% Answered conv-47-q8 (11893ms, 1984 tokens: 453 base + 1531 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████░░░░░░░░░░][0m 50% Answered conv-47-q9 (3351ms, 2206 tokens: 455 base + 1751 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████░░░░░░░░░][0m 55% Answered conv-47-q10 (3784ms, 1538 tokens: 452 base + 1086 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████░░░░░░░░][0m 60% Answered conv-47-q11 (7322ms, 1678 tokens: 459 base + 1219 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████████░░░░░░░][0m 65% Answered conv-47-q12 (2977ms, 1596 tokens: 457 base + 1139 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████████░░░░░░][0m 70% Answered conv-47-q13 (2853ms, 1621 tokens: 452 base + 1169 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████████░░░░░][0m 75% Answered conv-47-q14 (4823ms, 2060 tokens: 456 base + 1604 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████████░░░░][0m 80% Answered conv-47-q15 (5863ms, 1987 tokens: 454 base + 1533 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████████████░░░][0m 85% Answered conv-47-q16 (2312ms, 2080 tokens: 462 base + 1618 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████████████░░][0m 90% Answered conv-47-q17 (17205ms, 2107 tokens: 465 base + 1642 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████████████░][0m 95% Answered conv-47-q18 (7196ms, 1696 tokens: 454 base + 1242 context)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████████████][0m 100% Answered conv-47-q19 (9155ms, 1855 tokens: 454 base + 1401 context)
-[32m✓[0m Answer phase complete
-[0m[2026-12-16T14:52:05.910Z] [36mINFO[0m Initialized OpenAI judge with model: deepseek-v4.1-flash (deepseek-v4.1-flash)
-[0m[2026-12-16T14:52:05.911Z] [36mINFO[0m Evaluating 20 questions with openai (concurrency: 1)...
-[0m[2026-12-16T14:52:05.911Z] [36mINFO[0m [evaluate] Processing 20 items with concurrency 1
-AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█░░░░░░░░░░░░░░░░░░░][0m 5% Evaluated conv-47-q0: incorrect | Hit@10=0, MRR=0.00 (3389ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██░░░░░░░░░░░░░░░░░░][0m 10% Evaluated conv-47-q1: correct | Hit@10=0, MRR=0.00 (2296ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███░░░░░░░░░░░░░░░░░][0m 15% Evaluated conv-47-q2: incorrect | Hit@10=0, MRR=0.00 (2378ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████░░░░░░░░░░░░░░░░][0m 20% Evaluated conv-47-q3: correct | Hit@10=1, MRR=1.00 (13917ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████░░░░░░░░░░░░░░░][0m 25% Evaluated conv-47-q4: correct | Hit@10=1, MRR=0.33 (9312ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████░░░░░░░░░░░░░░][0m 30% Evaluated conv-47-q5: incorrect | Hit@10=1, MRR=0.17 (4354ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████░░░░░░░░░░░░░][0m 35% Evaluated conv-47-q6: incorrect | Hit@10=1, MRR=1.00 (2777ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████░░░░░░░░░░░░][0m 40% Evaluated conv-47-q7: correct | Hit@10=1, MRR=1.00 (2073ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████░░░░░░░░░░░][0m 45% Evaluated conv-47-q8: correct | Hit@10=1, MRR=0.17 (10810ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████░░░░░░░░░░][0m 50% Evaluated conv-47-q9: correct | Hit@10=0, MRR=0.00 (3108ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████░░░░░░░░░][0m 55% Evaluated conv-47-q10: correct | Hit@10=1, MRR=0.33 (2723ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████░░░░░░░░][0m 60% Evaluated conv-47-q11: incorrect | Hit@10=0, MRR=0.00 (2943ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████████░░░░░░░][0m 65% Evaluated conv-47-q12: correct | Hit@10=1, MRR=1.00 (13674ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████████░░░░░░][0m 70% Evaluated conv-47-q13: correct | Hit@10=1, MRR=0.33 (2869ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████████░░░░░][0m 75% Evaluated conv-47-q14: correct | Hit@10=1, MRR=1.00 (1924ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████████░░░░][0m 80% Evaluated conv-47-q15: correct | Hit@10=1, MRR=1.00 (7317ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[█████████████████░░░][0m 85% Evaluated conv-47-q16: correct | Hit@10=1, MRR=1.00 (1781ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[██████████████████░░][0m 90% Evaluated conv-47-q17: incorrect | Hit@10=1, MRR=0.10 (2935ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[███████████████████░][0m 95% Evaluated conv-47-q18: incorrect | Hit@10=1, MRR=1.00 (11536ms)AI SDK Warning: The "temperature" setting is not supported by this model - temperature is not supported for reasoning models
-[36m[████████████████████][0m 100% Evaluated conv-47-q19: incorrect | Hit@10=1, MRR=0.10 (3450ms)
-[32m✓[0m Evaluate phase complete
-[32m✓[0m Report saved to data/runs/mb-p13-conv-47-genesis_c/report.json
-
-============================================================
-MEMORYBENCH RESULTS
-============================================================
-Provider: genesis_c
-Benchmark: locomo
-Run ID: mb-p13-conv-47-genesis_c
-Data Source: mb-p13-conv-47-genesis_c
-Judge: deepseek-v4.1-flash
-Answering Model: deepseek-v4.1-flash-1214-uncensored
-------------------------------------------------------------
-
-SUMMARY:
-  Total Questions: 20
-  Correct: 12
-  Accuracy: 60.00%
-  Accuracy without adversarial: 60.00% (12/20, comparable to published numbers)
-
-  Quality:  60%
-  Latency:  1175ms (avg)
-  Tokens:   1,375 (avg context sent to answering model)
-
-  MemScore: 60% / 1175ms / 1375tok
-------------------------------------------------------------
-
-LATENCY (ms):
-                    min     max    mean  median     p95     p99
-  Ingest:         59129   59129   59129   59129   59129   59129
-  Indexing:           1       1       1       1       1       1
-  Search:           818    3813    1175     964    3813    3813
-  Answer:          2312   23132    7887    7196   23132   23132
-  Evaluate:        1781   13917    5278    3108   13917   13917
-  Total:          64148   86610   73470   73170   86610   86610
-------------------------------------------------------------
-
-RETRIEVAL QUALITY (K=10):
-  Hit@K:      75.0%
-  Precision:  15.0%
-  Recall:     75.0%
-  F1:         23.0%
-  MRR:        0.477
-  NDCG:       0.525
-------------------------------------------------------------
-
-BY QUESTION TYPE:
-  open-domain (Open-domain: needs commonsense/world knowledge):
-    Total: 7, Correct: 3, Accuracy: 42.86%
-    Latency: search=925ms, answer=7666ms, total=72651ms (median)
-    Retrieval: Hit@10=86%, P=10%, R=86%, MRR=0.60
-  temporal (Temporal reasoning):
-    Total: 7, Correct: 6, Accuracy: 85.71%
-    Latency: search=967ms, answer=4823ms, total=68253ms (median)
-    Retrieval: Hit@10=71%, P=10%, R=71%, MRR=0.43
-  multi-hop (Multi-hop: answer spread across sessions):
-    Total: 6, Correct: 3, Accuracy: 50.00%
-    Latency: search=1040ms, answer=8415ms, total=81060ms (median)
-    Retrieval: Hit@10=67%, P=27%, R=67%, MRR=0.39
-============================================================
-
-[32m✓[0m Run complete!

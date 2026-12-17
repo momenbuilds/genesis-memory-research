@@ -1,0 +1,119 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\title{Project Genesis --- Coverage-Oriented Retrieval:\\ a note for the study}
+\author{the study}
+\begin{document}
+\maketitle
+
+\section{Why top-$k$ ranking is the wrong objective for list questions}
+
+Let a question $q$ have a finite set of \emph{evidence items} $E(q)$: the
+distinct facts or answer items that a correct answer must contain.  Each item
+$a$ is supported by one or more source turns $\operatorname{supp}(a)$, because
+the same fact can be restated across sessions.  A retriever returns a set $S$
+of turns under a budget $B$ (characters or tokens).  For a list question all
+items are required; for a single-fact question one item suffices.  Selecting a
+turn is not the same as covering an item, and covering a turn is only a proxy
+for covering the fact it supports.
+
+\begin{definition}[Turn-proxy coverage]
+For weights $w_a\ge0$, define
+$\widehat C(S)=\sum_{a\in E(q)} w_a\,\mathbf 1[\operatorname{supp}(a)\cap S\ne\varnothing]$.
+The \emph{full item-coverage event} is $\widehat C(S)=\sum_a w_a$; it is
+covering every item with $w_a>0$. Items with zero weight are unconstrained.
+At deployment $E(q)$ and $\operatorname{supp}(a)$ are unknown; any computable
+objective replaces them by an estimate $\widehat E(q)$, and a guarantee for the
+estimate is not a guarantee for true answer completeness.
+\end{definition}
+
+Ranking by query--turn similarity maximises the expected similarity of the
+returned turns, not $C(S)$.  The two objectives coincide only when each
+evidence atom occupies a distinct top rank, which fails whenever one answer
+item is spread over several sessions or shares few surface terms with the
+question.
+
+\begin{proposition}[Cardinality-only greedy guarantee]
+$\widehat C$ is monotone and submodular.  If every selected turn has unit cost
+and the budget is a cardinality $k$, the greedy selection that repeatedly adds
+the turn with the largest marginal coverage satisfies
+\[
+\widehat C(S_{\text{greedy}})\ \ge\ \Bigl(1-\frac1e\Bigr)\,\widehat C(S^\star).
+\]
+This is the classical Nemhauser--Wolsey--Fisher result.  The guarantee does
+\emph{not} carry over unchanged to arbitrary knapsack costs: with unequal turn
+costs the problem is NP-hard, cost-effectiveness greedy has only a weaker
+guarantee (or none), and our character budget is a knapsack, not a cardinality
+constraint.  We therefore use coverage greedy as a heuristic, not as a
+certified optimum.
+\end{proposition}
+\begin{proof}[Sketch]
+Monotonicity and diminishing returns are immediate from the indicator
+definition; the unit-cost bound is Nemhauser--Wolsey--Fisher.  For arbitrary
+costs, reducing from max coverage gives NP-hardness, and the unit-cost proof
+does not apply because marginal gain per unit cost need not diminish.
+\end{proof}
+
+\begin{proposition}[Independently covered items]
+\emph{Assume} a retriever returns a fixed set of $m$ items and each item is
+covered independently with the same probability $p$.  Then the full-coverage
+probability is $p^m$; for $m=5$, $p=0.8$, it is $0.33$.
+\end{proposition}
+
+\begin{proposition}[Coupon collector: a different model]
+\emph{Assume} independent uniform draws with replacement from $m$ item types,
+and ask for the number of draws until every type has appeared.  The expected
+number is $mH_m$.  This is \emph{not} the same experiment as independent
+per-item coverage of a fixed set, and it requires uniform sampling.
+\end{proposition}
+\noindent Neither proposition is a property of dense retrieval.  Real
+retrieval is dependent across turns, heterogeneous across items, and
+non-uniform; the calculations only illustrate why full coverage can decay
+quickly with list length.
+
+\paragraph{Consequence.}
+A retriever evaluated by hit@$k$ (at least one evidence turn) can look strong
+while failing list questions systematically.  the study's frozen protocol
+shows exactly this: of 34 v7 errors, 12 are list/count questions, and in all
+12 the retrieved context contains only a strict subset of the gold items
+(average 1.7 of 3.4).  Hit@$k$ on those same questions is not the relevant
+statistic; coverage is.
+
+\section{A heuristic coverage-oriented selection rule}
+
+For a query with entity terms $T(q)$ (persons, places, objects), select
+\[
+S \;=\; \underbrace{\operatorname{top}\text{-}k}_{\text{relevance}}\;\cup\;
+\underbrace{\bigcup_{r\in \operatorname{top}\text{-}k}\ \text{window}_{\pm2}(r)}_{\text{local context}}\;\cup\;
+\underbrace{\operatorname{BM25}(T(q))}_{\text{lexical sweep}},
+\]
+deduplicated and truncated by estimated marginal coverage under $B$.  The
+first term preserves precision, the second recovers adjacent turns that may
+carry the rest of an enumeration, and the third recovers turns that share an
+entity but not the question's wording.  Because $E(q)$ is unknown and the
+budget is a knapsack, this is a heuristic: it inherits no $(1-1/e)$ guarantee,
+and its estimated coverage is not true answer completeness.
+
+\paragraph{Testable prediction.}
+On the development conversation (conv-41, disjoint from the frozen six), a
+coverage retriever with a fixed character budget should raise full-coverage
+rate on list questions without lowering single-fact accuracy, at a context
+cost below the RAG baseline's $\approx 9{,}000$ tokens.
+
+\section{Date-granularity corollary}
+
+Correctness of a temporal answer is task-defined.  One benchmark may accept
+any prediction whose interval intersects the gold interval, another may require
+containment at the asked granularity, and another allows an explicit
+off-by-one tolerance.  Under a containment rule, if the gold answer is an
+interval $I$ at granularity $g$ and the prediction is $\hat I$, the prediction
+is correct only if $\hat I\subseteq I$ (or the judge's stated tolerance).  A
+coarse answer (month when week is asked) can then be a set mismatch rather
+than rounding.  the study observed temporal misses concentrated at one
+week/month offsets, but the appropriate acceptance rule must be read from the
+benchmark, not assumed universal.
+
+\end{document}

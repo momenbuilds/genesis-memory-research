@@ -4,5 +4,3 @@ __pycache__/
 .venv/
 *.zip
 *.gguf
-phase13/data/locomo10.original.json
-phase13/data/locomo10.current.json

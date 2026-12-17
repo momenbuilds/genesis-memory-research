@@ -1,8 +1,0 @@
-# Three competing responses to missing evidence
-The first 25 development oracle rows include a hybrid failure rescued by both oracle views (207) and a marked-turn failure with full-session success (127). Older flags cannot identify disjoint causes. Preserve local context without assuming every related session is needed.
-
-A. Factorize the evidence utility on turn selections. Model dependencies within a three-turn window. Estimate value from the same hybrid ranks as the controls. Exact cardinality optimization by dynamic programming. Failure mode is spending the budget on a local conversation at the expense of a second session. Compare an otherwise identical zero-interaction variant. Try once on dev. Freeze for a falsification run if it achieves >=8/12 and halves mean reader inputs. Otherwise reject as primary but report it as experimental.
-B. Track missing, disputed and observed event slots. Prove answer invariance only over known exhaustive keys and domains. An open question lacks such a guarantee. No use of answer annotations as deployable constraints.
-C. Compile revisions into event records and compute union, sums and ranges deterministically. A closed-schema experiment can test B/C directly. No trustworthy natural-language parser was established. Do not treat a synthetic success as LongMemEval success.
-
-Primary challenger A uses top 10 sessions, 20 turns. A user gets full rank weight and an assistant .64. Add .48 of the better endpoint weight for adjacent turns and .30 of the better outer weight for a complete triple. No further coefficient search. All readers have the same prompt, model and output limit. Count reader input and output separately, judge excluded from model costs. Shared indexing is charged on the ledger.

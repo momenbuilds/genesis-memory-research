@@ -1,0 +1,181 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm,longtable}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Project Genesis — Mathematical contributions across the project}
+\author{Genesis research}
+\begin{document}
+\maketitle
+
+\section*{Status legend}
+\textbf{Est.} = established mathematics applied here (cite); \textbf{App.} =
+explicit application/derivation here, not claimed as new mathematics;
+\textbf{Neg.} = negative result / refutation; \textbf{Open} = unresolved.
+All proofs are in \texttt{VERIFIED\_PROOFS.tex}; all counterexamples are
+executable in the code.  the corrected analysis downgrades earlier ``Ours'' labels where the
+statement is elementary or standard; see the novelty audit below.
+
+\begin{longtable}{p{0.52\textwidth}p{0.11\textwidth}p{0.30\textwidth}}
+\hline
+Result & Status & Where verified \\ \hline
+Backward sign certificate: backward scan with sign test before applying a
+positive diagonal returns the forward action (Prop.\ 1), provided the realised
+prefix state is nonzero; arbitrary nonnegative transitions can fail (zero-state
+counterexample) & Est. (pointwise dominance) + Neg. & earlier
+\texttt{tests/test\_filter.py}, \texttt{tests/test\_certificate\_nonnegative.py} \\
+Shortest contiguous suffix under rectangular independent intervals (Prop.\ 2) &
+Est. & earlier \texttt{tests/test\_bounds.py} \\
+Minimality fails for the paired alphabet & \textbf{Neg.} & earlier counterexample (K=4,5 rows) \\
+Majority $>1/2$ determines every binary query (Prop.\ 3) & Est. & earlier tests \\
+Exact single-edit influence identity: score is linear in each emission,
+$s(e_j)=\sum_k c_{j,k}a_{j-1,k}e_{j,k}$ (elementary multilinearity) & Est./App. &
+earlier \texttt{tests/test\_influence.py}, exhaustive \\
+Sound multi-edit bounds: interval, symmetric influence, affine (zonotope) &
+Est./App. & earlier \texttt{tests/test\_robust.py} \\
+Triangle bound with fixed-point influences is unsound (multi-affine cross
+terms) & \textbf{Neg.} & earlier, rejected; generic $f(x,y)=xy$ \\
+Coupled full robustness envelope can have $\sim 2^{Kt}$ vertices; independent
+rectangular boxes have exact two-endpoint extrema (earlier audit), so the
+exponential count is not a lower bound for that model & \textbf{Neg.} & earlier
+counts; earlier audit \\
+Step matrix $=aD_i+\mathbf 1 d_i^\top$ (diag+rank1); correct composition
+$M_iP=aD_iP+\mathbf 1(d_iP)$; arithmetic-operation counts (not bit complexity;
+bit length includes emission magnitudes $E$) : sequential $O(K^2t)$, tree
+build $O(K^3t)$, matvec query $O(K^2\log t)$ &
+Est./App. & earlier \texttt{tests/test\_matrix.py} \\
+Certificate exact for precomputable adaptive schedules under the nonzero-prefix
+condition; breaks for arbitrary nonnegative zero-state transitions and for
+causal-past evidence-dependent schedules; family-robust endpoint test &
+App./Neg. & earlier; earlier and the corrected analysis counterexamples \\
+Per-query certificate suffix is not composable (not sufficient for other
+queries/future updates); state is task-sufficient for all sign queries and
+updates, but minimality is not claimed & App. & earlier counterexample; earlier
+Prop.~(C); the corrected analysis correction \\
+Hierarchical block-skip certificate (rectangular envelope per unread block) &
+App. & earlier Prop.\ 5 \\
+Non-additive (conjunctive) utility cannot be represented by additive filter &
+\textbf{Neg.} & earlier lock/code example; earlier \\
+Memory formation: elementary no-universal-lossless-compressor observation;
+finite query-family answer vector (at most $K$ bits) suffices; correct
+Fano/chain bound $I(X;M)\ge H(Y)-\sum_i h(\varepsilon_i)$; certificate suffix
+union is task-sufficient under positive transitions; coding caveat for
+non-prefix one-shot codes & Est./App. (not novel) & earlier
+\texttt{MEMORY\_FORMATION\_MATHEMATICS.tex} \\
+Identity: exact possible-world extrema via distinct-matching (Hungarian);
+sound resolution beats intervals; zero wrong under contract (model-specific) &
+Est. (assignment problem) & earlier the test suite, tests, earlier
+replication \\
+\hline
+\end{longtable}
+
+\section*{Novelty audit (the corrected analysis)}
+No new mathematical theorem is claimed.  The backward certificate is the
+standard pointwise-dominance test for a finite-state credal/hidden-Markov model;
+the single-edit identity is multilinearity; the diagonal-plus-rank-one matrix is
+elementary linear algebra; the Fano and source-coding bounds are standard
+information theory; the identity extrema are an assignment problem.  What is
+contributed here is (i) an explicit, tested audit of the boundary cases
+(zero-state transitions, coding assumptions, minimality), (ii) negative results
+and counterexamples, (iii) a correct composition recurrence and a separation of
+arithmetic-operation from bit complexity, and (iv) measured evidence about what
+survives in a real memory store.  The earlier ``Ours'' labels are therefore
+downgraded to ``Est./App.'' unless a specific negative result is claimed.
+
+\section*{Level 1: complete beginner}
+\begin{itemize}
+\item \textbf{Backward certificate.} A committee of $K$ experts votes. Weights
+are updated after each round. To answer a question we could replay every past
+round; the certificate reads rounds from newest to oldest and stops as soon as
+the weighted vote cannot be reversed even by making every unread round
+disagree. If all remaining signs point the same way, stop.
+\item \textbf{Single edit.} Because each round's evidence enters the score once,
+changing one round changes the score in a perfectly straight-line way: score
+new $=$ score old $+$ influence$\cdot$(change). No approximation.
+\item \textbf{Multi-edit.} Changing several rounds is not straight-line
+(interactions), so we use safe over-estimates; the simplest is a triangle
+inequality, which is only safe if done at the worst corner, not the current
+point.
+\item \textbf{Adaptive transitions.} If the probability the world changed
+depends only on the clock (time gaps), the same stopping rule still works. If
+it depends on old rounds you have not read yet, it does not.
+\item \textbf{Memory formation.} No magician can shrink a diary and still
+answer every possible question about it: you could just ask ``what did the diary
+say on line 5?''. The only possible compression is for the kinds of questions
+you actually expect (task-aware), and losing nothing still needs knowing the
+answers to those questions.
+\end{itemize}
+
+\section*{Level 2: software engineer}
+\begin{itemize}
+\item \textbf{Certificate.} Unnormalised state $p_i = T D_i p_{i-1}$,
+$T=(1-1/r)I+\frac1{Kr}\mathbf1\mathbf1^\top$; decision sign$(d^\top p_t)$,
+$d=2x-\mathbf1$. Backward: $b\leftarrow d$; for $i=t..1$: $b\leftarrow T^\top b$;
+if all $b_j\ge0$ return 1; if all $b_j<0$ return 0; else $b\leftarrow D_i b$;
+at the end return [$\sum b_j\ge0$]. Integers; no floating point needed.  The
+strict-negative exit needs a nonzero prefix state; fixed-share transitions have
+positive entries, so it is safe there.  For arbitrary nonnegative transitions,
+use the safe fallback or check the prefix support (the corrected analysis).
+\item \textbf{Influence.} Even simpler: $s=\sum_k c_{j,k}a_{j-1,k}e_{j,k}$,
+where $a_{j-1}$ is the forward state before event $j$ and $c_j$ the backward
+co-vector before $D_j$; $I_j=c_j\odot a_{j-1}$ gives exact single-edit
+range in $O(K)$.
+\item \textbf{Scaling.} One step matrix $M_i=T D_i=aD_i+\mathbf1 d_i^\top$ is
+diagonal + rank-1; the correct recurrence is $M_iP=aD_iP+\mathbf1(d_iP)$;
+products of many steps are dense; with a segment tree build $O(K^3t)$, query
+vector $O(K^2\log t)$; direct replay $O(Kt)$.  These are arithmetic-operation
+counts; exact integer bit lengths grow with $t$, so they are not bit-complexity
+bounds.
+\item \textbf{Memory formation as information.} For a finite family of $K$
+yes/no questions, the answer vector is $K$ bits and suffices; for all possible
+questions you need the whole source. A per-query certificate is a local
+reasoning shortcut, not a global compressor.
+\end{itemize}
+
+\section*{Level 3: academic}
+\begin{itemize}
+\item The backward scan is the pointwise-dominance test for a finite-state
+hidden Markov/credal model (De Bock 2017; Sanner 2010), specialised to
+shared-memory counterfactual replay with record-skipping; same-decision
+probability (Chen--Choi--Darwiche, JAIR 2014) is the decision-theoretic
+cousin. Our statements are: exact linearity in each emission (multi-affine map,
+each $D_i$ appears once), the exact $O(K)$ edit-robustness identity, sound
+interval/affine/influence envelopes for the multi-edit problem (cross-term
+obstruction; the triangle bound is invalid in general), the diagonal+rank-1
+matrix calculus and its complexity, certificate invariance under nonnegative
+precomputable adaptive schedules with the nonzero-prefix condition and failure
+under causal-past schedules, the
+non-composability of query-specific certificates versus the sufficient filter
+state, and the rate-distortion/Fano view of memory formation with the
+certificate-suffix union as task-sufficient for a finite query family, with
+the positive-transition caveat.
+\item The memory-formation impossibility is elementary (injectivity on a finite
+support with all point queries); the correct lower bound is
+$I(X;M)\ge I(Y;M)=H(Y)-H(Y|M)\ge H(Y)-\sum_i h(\varepsilon_i)$ (data processing
++ chain rule + Fano).  The useful restricted object is the task-aware statistic
+$Y=F_{Q_K}(X)$ and its suffix/certificate refinement; no minimality of the
+state is claimed, and the coding bound needs fixed-length or uniquely decodable
+encoding.
+\item The identity-uncertainty result: for the specified model (fixed candidate
+sets, distinct identities, additive value in a subset), the possible-world sum
+range is an assignment problem, solved exactly by Hungarian shortest augmenting
+paths in $O(n^3)$ arithmetic operations; interval relaxation (drop distinctness)
+is a superset; safe resolution = decision if the exact range lies on one side of
+the threshold.  This is a standard assignment formulation, not a new theorem.
+\end{itemize}
+
+\section*{Counterexamples (executable)}
+\begin{enumerate}
+\item Minimality of the suffix (paired alphabet): $\log$ tail $((9,1,9,9,1,9,1,1),\dots)$,
+$K=4$, $r=32$; rectangular minimum 5 vs paired 4.
+\item Naive triangle bound unsound in general (multi-affine $xy$ at $(0,0)$).
+\item Adaptive evidence-dependent transition: $K=2,r=32$ vs
+$\alpha=(1/32,1)$, log $((1,1),(1,9))$: fixed 0, adaptive 1.
+\item Non-composability of suffix: same suffix, different prefix, different
+decision for a new query.
+\item Conjunctive utility: lock/code—each item alone yields 0, together 1.
+\item Diminishing returns fail; additive utility invalid.
+\item Certificate $\ne$ correctness: same-decision probability / depth does not
+beat posterior probability as a correctness signal (earlier margin study).
+\end{enumerate}
+\end{document}

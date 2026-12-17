@@ -34,7 +34,7 @@ def bounded(log,votes,cap,reset=32,depth=None):
 def rectangular_extrema(log, votes, lo, hi, reset=32):
     """Exact min/max score over independent per-entry intervals [lo,hi].
 
-    This is the multi-edit rectangular bound of mathematics/phase6_audit.tex.
+    This is the multi-edit rectangular bound of the proof notes.
     It is exact for independent entries and fixed-share transitions; coupled
     entries (for example the paired alphabet) can make it only a bound.
     """

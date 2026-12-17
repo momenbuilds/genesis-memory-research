@@ -1,8 +1,0 @@
-{
- "purpose": "procedurally generated held-out mechanism test; not a standard benchmark",
- "seed": 20261216,
- "n_conversations": 5,
- "n_questions": 50,
- "sha256": "51ac4feb4bc745b73a242b9184eb0b918bc6be000ca2be5aa4a8421084393c09",
- "status": "frozen before paid evaluation"
-}

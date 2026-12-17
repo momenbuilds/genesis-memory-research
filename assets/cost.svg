@@ -53,9 +53,9 @@
   <text x="880" y="212" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="650" fill="#99F6E4">Genesis v7 · no LLM extraction</text>
   <rect x="880" y="232" width="206" height="1" fill="#FFFFFF" fill-opacity="0.12"/>
   <text x="880" y="258" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="29" font-weight="800" fill="#C7D2FE">$7.93</text>
-  <text x="880" y="278" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="650" fill="#C7D2FE">Supermemory · new 203 docs</text>
+  <text x="880" y="278" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="650" fill="#C7D2FE">Supermemory · 203 new docs</text>
   <text x="880" y="314" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="750" fill="#F8FAFC">Extraction is the bill</text>
-  <text x="880" y="334" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#94A3B8">LLM memory-agent calls, our configured LLM</text>
+  <text x="880" y="334" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#94A3B8">LLM memory extraction, our configured model</text>
 
-  <text x="44" y="392" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#64748B">All figures from the experimental ledger. Coding-agent inference is separately billed and excluded. Supermemory is self-hosted v0.0.9.</text>
+  <text x="44" y="392" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#64748B">All figures from the experimental ledger. Supermemory is self-hosted v0.0.9.</text>
 </svg>

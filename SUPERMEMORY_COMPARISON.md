@@ -1,12 +1,12 @@
 # Genesis v7 vs self-hosted Supermemory — final matched comparison
 
-Date: 2026-12-17. Precommit: `phase18/PROTOCOL.md` (plus pre-run judge amendment).
+Date: 2026-12-17. Precommit: `evaluation/PROTOCOL.md` (plus pre-run judge amendment).
 No tuning against these 200 final questions.
 
 ## Design
 
 - **Questions:** first 20 original LoCoMo questions in each of all ten
-  conversations = 200 questions (`phase18/data/locomo_all20.json`, SHA-256
+  conversations = 200 questions (`evaluation/data/locomo_all20.json`, SHA-256
   `5e9f58a18dc349a390b80b7fb46bc0b9863f4598648d58b338449d08cc9fdde7`;
   source `locomo10.json` SHA-256 `79fa87e9…698ff4`). Identical question sets,
   reader, prompts, search limit 30 and judge for both systems.
@@ -32,12 +32,12 @@ No tuning against these 200 final questions.
 | status | all documents `done` |
 | memory extraction completeness | every document has ≥1 memory; total 4,856 memories stable 90 s; all 10 namespaces >0 |
 | re-ingestion avoided | valid existing docs skipped; one contaminated `locomo0/session_1` repaired and re-extracted |
-| server mode | local binary, local embeddings; LLM memory agents via accounting proxy |
+| server mode | local binary, local embeddings; LLM extraction via accounting proxy |
 
-The earlier Phase-7 confound was honored: document status `done` is not
+The earlier store confound was honored: document status `done` is not
 extraction completion. Completion was verified via per-document
 `include=memories`, zero-memory checks, and stable memory totals
-(`phase18/results/sm_verify.json`, `sm_store_state.json`, `sm_snapshot.json`).
+(`evaluation/results/sm_verify.json`, `sm_store_state.json`, `sm_snapshot.json`).
 
 ## Results
 
@@ -65,15 +65,15 @@ Win/loss/ties: 10/15/175; accuracy difference (Genesis − Supermemory)
 - **Query costs (200 questions):** Genesis $0.7761 (reader $0.1510, judge
   $0.6251, new embeddings $0.000009); Supermemory $0.7826 (reader $0.1927,
   judge $0.5900; local embeddings $0).
-- **Ingestion:** Supermemory Phase-18 new-document LLM extraction window
+- **Ingestion:** Supermemory final-evaluation new-document LLM extraction window
   measured **$7.9272** for 203 submitted docs (including the repaired session;
   16 recently completed docs were retried after a server restart). Genesis v7
   performs no LLM extraction; all turn embeddings were already cached from
-  earlier phases (incremental new embedding cost $0.000009 in the final run;
+  earlier runs (incremental new embedding cost $0.000009 in the final run;
   full 5,582-turn embedding build cost is negligible at $0.02/M tokens).
 - **Storage:** Supermemory encrypted store `sm-data/data` = 42 MB
   (`sm-data` with bundled runtime/models = 426 MB); Genesis persistent
-  embedding cache = 321 MB for 7,782 cached vectors (shared across phases).
+  embedding cache = 321 MB for 7,782 cached vectors (shared across runs).
   Genesis index is in-memory per run; Supermemory database persists on disk.
 
 ## Verdict
@@ -85,4 +85,4 @@ LLM-extraction ingestion bill. Genesis v7's countervailing advantages are
 39% lower context tokens, no extraction pipeline, deterministic turn-level
 provenance, and much lower ingestion cost. The honest scientific conclusion is
 **competitive parity with different cost profiles**, not competitive
-superiority. This repeats the Phase 10/12/13 and all development evidence.
+superiority. This repeats all prior development and frozen-partition evidence.

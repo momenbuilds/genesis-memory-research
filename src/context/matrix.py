@@ -12,7 +12,7 @@ That is "diagonal plus rank-one". The rank-one structure makes products cheap:
   * a segment tree over KxK sub-range products gives O(K^2 log t) state
     reconstruction after a single edit, versus O(Kt) full replay.
 
-This *refines* the Phase-2 claim "no sublinear incremental update": true for the
+This refines the earlier claim "no sublinear incremental update": true for the
 O(K) warm point-state, but a richer O(K^2) matrix state does support sublinear
 (edit-time) reconstruction. The trade is storage: O(K^2) per node vs O(K).
 
@@ -50,7 +50,7 @@ def compose_recurrence(log, reset=32):
     """M = M_t ... M_1 via the correct O(K^2)-per-step recurrence.
 
     M_i P = a D_i P + 1 (d_i P), with d_i the row diag(D_i).  This is the
-    recurrence documented in VERIFIED_PROOFS.tex Phase 11; it is tested against
+    recurrence documented in `docs/proofs/VERIFIED_PROOFS.tex`; it is tested against
     the generic dense product.
     """
     if not log:

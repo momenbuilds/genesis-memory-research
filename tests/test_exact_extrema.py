@@ -38,7 +38,7 @@ class TestExactExtrema(unittest.TestCase):
 
     def test_identity_extrema_bruteforce(self):
         import itertools as it
-        from phase7.assignment import bounds
+        from src.baselines.assignment import bounds
         rng = random.Random(5)
         for n in (3, 4):
             for _ in range(20):

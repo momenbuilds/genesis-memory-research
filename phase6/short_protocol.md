@@ -1,2 +1,0 @@
-# Format sensitivity
-All 19 failed first-probe rows had invalid format. No repeats. New seeds 16240..16279. Same program and conditions. Replace the instruction to check rows and end with a final line with an instruction to output just the label. Count exact YES, NO, UNKNOWN, separately identify invalid, and test every reference by enumeration. Descriptive comparison only. Different inputs and prompting, no claim of isolating a causal prompt effect. No use of these results for S.

@@ -19,7 +19,7 @@ def fixed_share_transitions(K, reset, t):
 
 class TestNonnegativeCertificate(unittest.TestCase):
     def test_zero_state_counterexample(self):
-        # Phase 11 counterexample: T1 has zero columns, T2 maps to a zero state.
+        # Initial-state counterexample: T1 has zero columns, T2 maps to a zero state.
         T1 = [[0, 0], [0, 0]]
         T2 = [[1, 1], [0, 0]]
         log = [(1, 1), (1, 1)]

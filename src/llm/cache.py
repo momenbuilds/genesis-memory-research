@@ -1,8 +1,7 @@
 """Disk cache and cost ledger for LLM/embedding calls.
 
 Never pays twice for an identical request: responses are keyed by a SHA-256 of
-the request payload and stored outside the archive (AGENTS.md keeps caches out
-of the repo). A ledger records every *actual* (non-cached) call's tokens and
+the request payload and stored outside the repository. A ledger records every *actual* (non-cached) call's tokens and
 cost. No credentials are written here.
 """
 import contextlib

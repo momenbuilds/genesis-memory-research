@@ -38,9 +38,8 @@ EMBED_PRICES = {  # USD per 1M input tokens
 }
 
 BUDGET_USD = float(os.environ.get("GENESIS_BUDGET_USD", "19.44"))
-# Separately billed coding-agent inference, reconciled against the owner's
-# authorization. Subtracted from the local ledger cap so the reconciled total
-# still fits the absolute budget.
+# Optional historical ledger adjustment. Subtracted from the local ledger cap
+# so the reconciled total still fits the absolute budget.
 BASE_ADJUSTMENT_USD = float(os.environ.get("GENESIS_LEDGER_ADJUSTMENT_USD",
                                            "0.1298"))
 

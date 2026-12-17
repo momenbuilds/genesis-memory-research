@@ -1,0 +1,286 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+\title{Project Genesis — verified proofs and counterexamples (the project)}
+\author{Genesis research}
+\begin{document}
+\maketitle
+
+\section{Setup}
+$K$ procedures; unnormalised state $p_i = T D_i p_{i-1}$, $p_0=\mathbf1$,
+$D_i=\operatorname{diag}(e_i)$ positive, $T$ a nonnegative transition
+($T=(1-1/r)I+\frac1{Kr}\mathbf1\mathbf1^\top$ for fixed share in unscaled
+integer form $v\mapsto K(r-1)v+(\sum_jv_j)\mathbf1$). Score
+$s=d^\top T D_t\cdots T D_1\mathbf1$, $d=2x-\mathbf1$. Decision
+$\mathbf1\{s\ge0\}$. Backward scan: $b\leftarrow d$; for $i=t,\dots,1$:
+$b\leftarrow T_i^\top b$; if $\min_j b_j\ge0$ return 1; if $\max_jb_j<0$
+return 0; else $b\leftarrow D_i b$; at exhaustion return
+$\mathbf1\{\sum_jb_j\ge0\}$.
+
+\begin{proposition}[Backward certificate; nonzero prefix state]
+Let $T_1,\dots,T_t$ be nonnegative, $D_i$ positive diagonal, and $p_0\ge0$ nonzero.
+If at every strict-negative test (step (ii) with $\max_jb_j<0$) the realised
+prefix state $p_{i-1}$ is nonzero, the backward scan returns
+$\mathbf1\{s\ge0\}$.  In particular this holds if $p_0\ne0$ and every $T_i$ has
+no zero column (positive column sums), or if $p_0>0$ (strictly positive) and
+every $T_i$ has no zero row.  The no-zero-row condition alone is not enough
+when $p_0$ has zeros: the state can die before a strict-negative test.
+\end{proposition}
+\begin{proof}
+Let $R_i$ be the unread prefix product.  At the test after
+$b\leftarrow T_i^\top b$, associativity gives $s=b^\top D_iR_{i-1}$.  If
+$b\ge0$, then $D_iR_{i-1}\ge0$, so $s\ge0$ for every admissible unread
+prefix.  If $b<0$ and $p_{i-1}\ne0$, then $D_ip_{i-1}$ has a positive entry and
+$s=b^\top D_ip_{i-1}<0$; the strict-negative exit is then licensed.  If
+$p_{i-1}=0$, the score is $0$ and returning $0$ is wrong, so the hypothesis is
+needed.  Otherwise multiply by $D_i$ and continue; the invariant is preserved.
+At exhaustion $p_0=\mathbf1$ and the test is $\sum_jb_j\ge0$.
+For the structural conditions: if $p_{i-1}\ne0$ and $T_i$ has no zero column,
+choose $j$ with $(D_ip_{i-1})_j>0$; column $j$ of $T_i$ has a positive entry,
+so $p_i\ne0$.  If $p_{i-1}>0$ and every row of $T_i$ has a positive entry,
+then every component of $T_iD_ip_{i-1}$ is positive; this needs the strictly
+positive induction start, not merely a nonzero one.
+\end{proof}
+
+\begin{proposition}[Sharpness for arbitrary nonnegative transitions]
+The hypothesis in Proposition~1 cannot be dropped.  Take $K=2$,
+$p_0=(1,1)$, $D_1=D_2=I$, $d=(-1,1)$,
+\[
+T_1=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad
+T_2=\begin{pmatrix}1&1\\0&0\end{pmatrix}.
+\]
+Then $p_1=T_1p_0=0$, $p_2=T_2p_1=0$, so $s=d^\top p_2=0$ and the forward
+decision is $1$.  The backward scan gives $b\leftarrow T_2^\top d=(-1,-1)$,
+whose maximum is negative, and returns $0$.  The zero prefix state is the
+obstruction: the strict-negative test treats $b<0$ as forcing $s<0$, but
+$s=b^\top D_2p_1=0$.
+
+The same obstruction defeats the no-zero-row condition with a non-strictly
+positive start.  Take $K=2$, $p_0=(1,0)$, $D_1=D_2=I$, $d=(-1,-1)$,
+$T_1=\begin{pmatrix}0&1\\0&1\end{pmatrix}$ and
+$T_2=\begin{pmatrix}1&1\\1&1\end{pmatrix}$.  Every row of both matrices has a
+positive entry, but $p_1=T_1p_0=0$ and $p_2=0$, so the forward score is $0$
+(decision 1).  The backward scan first computes
+$b\leftarrow T_2^\top d=(-2,-2)$, whose maximum is negative, and returns 0.
+The positive-row statement therefore requires $p_0>0$, not just $p_0\ge0$
+nonzero.
+\end{proposition}
+
+\begin{proposition}[Shortest contiguous suffix under independent rectangular
+intervals]
+If unread emissions range independently over $[1,R]^K$ (per coordinate), the
+envelope with lower/upper maps $\ell_j\leftarrow\min(v_j,Rv_j)$,
+$u_j\leftarrow\max(v_j,Rv_j)$ and nonnegative transitions attains the exact
+extrema; scanning suffixes in order yields the shortest certifying contiguous
+suffix for this information restriction.
+\end{proposition}
+\begin{proof}
+Extrema of a multi-affine function over a box are attained at vertices, and the
+independent coordinate choice makes the extremal endpoints jointly attainable;
+nonnegative maps preserve the order and map attained extrema to attained
+extrema (induction). The first suffix whose exact range lies one side of zero
+is the shortest by order.  The early sign exit returns a certificate, not the
+numerical extrema of the final score; the final scalar extrema are obtained by
+carrying the interval to the end (\texttt{rectangular\_extrema}).  Coupled
+coordinates are not covered.
+\end{proof}
+
+\noindent\textbf{Negative (minimality fails for the paired alphabet).} For
+$K=4$, $r=32$, the tail
+$((9,1,9,9,1,9,1,1),(9,1,1,1,1,9,9,9),(1,9,9,1,9,1,1,9),(1,9,1,1,9,1,9,9))$:
+all 16 paired completions of a 4-row suffix give 0, but unrestricted endpoints
+already give both outcomes with 4 rows known, so rectangular minimum is 5 and
+paired minimum 4.  ($\mathrm{paired}$ alphabet couples $1$/$9$ complements.)
+
+\begin{proposition}[Majority]
+If some rule has weight $>1/2$ of the total, its vote determines the decision
+for every binary query.
+\end{proposition}
+\begin{proof}
+Total opposing mass $<p_j$ for either vote; sign test with contrast
+$2e^{(j)}-\mathbf1$ is strict.
+\end{proof}
+
+\begin{proposition}[Exact single-edit influence]
+$s$ is exactly linear in each emission: $\partial s/\partial e_{j,k}=
+c_{j,k}a_{j-1,k}$ where $a_{j-1}=T_{j-1}\cdots D_1\mathbf1$ and
+$c_j^\top=d^\top T_t\cdots D_{j+1}T_j$; hence
+$s(e_j)=\sum_kc_{j,k}a_{j-1,k}e_{j,k}$ exactly, and the range over a box for
+the coordinate is $\sum_k I_{j,k}[\text{endpoint}]$ in $O(K)$.
+\end{proposition}
+\begin{proof}
+Each scalar $e_{j,k}$ appears in exactly one factor $D_j$; the map is affine
+in that scalar. The coefficient is the product of the left co-vector and right
+state.
+\end{proof}
+
+\begin{proposition}[Multi-edit bounds]
+Interval arithmetic and the symmetric influence bound
+$(hi-lo)\sum_{j,k}|c_{j,k}|a^{(hi)}_{j-1,k}$ (with earlier uncertain events
+raised to $hi$ for the forward state) are sound; the affine (zonotope) domain
+is sound; the naive triangle bound using influences at the original point is
+unsound in general (cross terms; counterexample $f(x,y)=xy$ at $(0,0)$).
+\end{proposition}
+\begin{proof}
+Soundness of the first two by monotone envelope induction; affinity of
+$T(\alpha)$. Rejection: the generic counterexample; exhaustive search found no
+violation for fixed-share up to $K=2,n=4$ but no proof exists.
+\end{proof}
+
+\begin{proposition}[Matrix calculus and operation counts]
+Write $r_i$ for the row $\operatorname{diag}(D_i)$ and $a=K(r-1)$, so
+$M_i=T D_i=aD_i+\mathbf1 r_i$ (diagonal plus rank one).  The correct
+composition recurrence is
+\[
+  M_iP=aD_iP+\mathbf1\,(r_iP),
+\]
+not $\mathbf1(r_i^\top P)$ or $d_i(\mathbf1^\top P)$; the second term is the
+outer product of the column $\mathbf1$ with the row $r_iP$.  It costs $O(K^2)$
+per step and gives $O(K^2t)$ arithmetic operations for the full product.  The
+residual relative to $a^iD_i\cdots D_1$ has rank at most $\min(i,K)$, so the
+product is generically dense for $i\ge K$.  A segment tree with dense nodes costs
+$O(K^3t)$ arithmetic operations to build, $O(K^2\log t)$ for a sub-range
+matrix--vector query, $O(K^3\log t)$ for a full sub-range matrix, and replay is
+$O(Kt)$.
+\end{proposition}
+\begin{proof}
+Distributivity gives the recurrence; multiply a $K\times K$ matrix by the
+diagonal $D_i$ and add the outer product.  Rank grows by at most one per step.
+Tree-node counts are standard.
+\end{proof}
+
+\begin{remark}[Arithmetic versus bit complexity]
+The counts above are unit-cost arithmetic operations on exact integers, not
+bit operations.  Let $E=\max_{j,k}e_{j,k}\ge1$ bound the emission magnitudes.
+After $i$ steps the entries of the state and of $M^{(i)}$ are sums of products
+of at most $i$ emissions and $i$ factors $a=K(r-1)$ (plus a $\log K$ term for
+the row sums), so their bit length is
+$L_i=O(\log K+i(\log(Kr)+\log E))$.  At depth $t$, a state has $O(KL_t)$ bits
+and a dense matrix $O(K^2L_t)$ bits.  Exact multiplication/addition costs a
+factor depending on this bit length (for schoolbook arithmetic, roughly
+quadratic in it), and merely storing the dense product costs $O(K^2L_t)$ bits
+(segment-tree storage is $O(K^2\sum_d n_dL_d)$, bounded by $O(K^2tL_t)$).  The
+$O(K^2t)$, $O(K^3t)$ and $O(K^2\log t)$ expressions are operation counts, not
+wall-clock or bit-complexity bounds; measured timings on machine integers or
+floats do not establish the bit-complexity claims.  Large emission magnitudes
+increase $L_t$ and therefore all bit costs, even when the operation counts are
+unchanged.
+\end{remark}
+
+\begin{proposition}[Adaptive transitions]
+(i) The certificate is exact for a precomputable nonnegative schedule $T_i$
+(e.g.\ timestamps) provided the nonzero-prefix condition of Proposition~1
+holds at every strict-negative test.  Positive-column or fixed-share schedules
+satisfy it automatically.
+(ii) If $T_i$ depends on $e_{<i}$ (unread at backward step $i$), the backward
+scan cannot evaluate $T_i^\top b$; using a nominal $T$ can change the decision.
+(iii) If $T_i\in\mathcal T$ is only known to lie in a family, the sign test is
+sound if it holds for all $T\in\mathcal T$ (for the affine family
+$(1-\alpha)I+\alpha\mathbf1\mathbf1^\top/K$, endpoints suffice by affinity).
+A nonnegative sign-fixed $b$ ($b\ge0$) is preserved by any nonnegative $T$;
+a strict-negative sign is preserved only if $T$ has no zero column (otherwise
+$T^\top b$ can have a zero coordinate and the strict test is not licensed).
+\end{proposition}
+\begin{proof}
+(i) Prop.~1 with the realised nonnegative sequence and the prefix condition.
+(iii) Affinity and nonnegativity; for strict negativity, a zero column can map
+the corresponding component to zero, which is a tie, not a negative score.
+(ii) Counterexample: $K=2$, $r=32$, $d=(1,-1)$, $\log=((1,1),(1,9))$; fixed
+share gives decision $0$, adaptive $\alpha=(1/32,1)$ gives $1$.
+\end{proof}
+
+\begin{proposition}[Non-composability and task-sufficiency of the state]
+For fixed-share (or any positive-column $T_i$), the state $p_t$ (or its positive
+normalisation, $O(K)$ numbers) determines every sign query and every future
+update up to a positive scale.  A suffix certified for one $d$ is not in
+general sufficient for another $d'$ or for future updates.  For a finite family
+$D$, the union of the per-query suffixes is a (longest) suffix and is
+task-sufficient: every query in $D$ gets the same answer.  The state is a
+sufficient statistic for these tasks, but \emph{minimality is not claimed}; the
+vector of signs of all $2^K$ contrasts is a coarser sufficient statistic.
+\end{proposition}
+\begin{proof}
+Sign$(d^\top p_t)$ and $p_{t+1}=T D_{t+1}p_t$ are functions of $p_t$; positive
+rescaling leaves every sign unchanged.  Suffix non-composability is the earlier
+counterexample.  If the union is the longest certified suffix, each shorter
+certificate stops before the extra rows and its sign is independent of the
+positive prefix, so replaying the longest suffix gives the same decision.
+Dropping an interior (non-prefix) row, or deleting rows under a zero-state
+transition, is not covered by this argument.
+\end{proof}
+
+\begin{proposition}[Memory formation: impossibility and task-aware sufficiency]
+Let $\mathcal X$ be finite and uniform, and include all point tests
+$\mathbf1\{X=x\}$.  If a finite-valued $F$ has zero error for all tests, it is
+injective on $\mathcal X$, so any fixed-length or uniquely decodable
+(equivalently prefix-free) binary code has expected length at least
+$\log_2|\mathcal X|$ bits.  A merely injective one-shot assignment of distinct
+strings need not satisfy this bound: for five equiprobable symbols, lengths
+$1,2,2,3,3$ average $2.2<\log_2 5\approx2.32$.  For a fixed finite family
+$\mathcal Q_K$ of binary queries with answer vector $Y=(Y_1,\dots,Y_K)$, $Y$ is
+task-sufficient: fixed-length one-shot storage needs
+$\lceil\log_2|\mathcal Y|\rceil$ bits, and an optimal prefix code has expected
+length in $[H(Y),H(Y)+1)$; block coding approaches $H(Y)$ per symbol
+asymptotically.  $H(Y)$ is not a literal one-shot bit count.
+If a reader seeing $M$ has error $\varepsilon_i$ on $Y_i$, then
+\[
+  H(Y\mid M)\le \sum_{i=1}^K h(\varepsilon_i),\qquad
+  I(X;M)\ge I(Y;M)=H(Y)-H(Y\mid M)\ge H(Y)-\sum_i h(\varepsilon_i).
+\]
+For equal errors $\varepsilon$, this is $I(X;M)\ge H(Y)-K h(\varepsilon)$;
+for one balanced query it is $1-h(\varepsilon)$.  The inequality
+$I(X;M)\ge H(Y\mid M)$ is false in general: take $M$ constant and $Y=X$.
+\end{proposition}
+\begin{proof}
+Pigeonhole gives injectivity and the uniform code-length bound.  $Y-X-M$ is a
+Markov chain, so data processing gives $I(Y;M)\le I(X;M)$.  The chain rule is
+$H(Y\mid M)=\sum_i H(Y_i\mid Y_{<i},M)$.  For each context
+$(y_{<i},m)$ let $e_i(y_{<i},m)$ be the conditional error; Fano gives
+$H(Y_i\mid Y_{<i}=y_{<i},M=m)\le h(e_i(y_{<i},m))$.  Averaging over the
+context and using concavity of $h$ (Jensen) gives
+$H(Y_i\mid Y_{<i},M)\le h(\mathbb E e_i)=h(\varepsilon_i)$, where
+$\varepsilon_i$ is the marginal per-query error.  The counterexample has
+$I(X;M)=0$ and $H(Y\mid M)=H(X)>0$.
+\end{proof}
+\begin{remark}[Coding regimes]
+``Bits'' in the entropy bound are an expected/asymptotic rate, not a
+fixed-length storage promise.  For one realisation: fixed-length needs
+$\lceil\log_2|\mathcal Y|\rceil$ bits; an optimal prefix code has expected
+length between $H(Y)$ and $H(Y)+1$; a block code of $n$ symbols can approach
+$H(Y)$ bits per symbol as $n\to\infty$.  The entropy lower bound applies to
+uniquely decodable/prefix codes; the one-shot injective counterexample above
+shows why.
+\end{remark}
+
+\begin{proposition}[Identity: exact possible-world extrema]
+For a bipartite constraint (row $i$ chooses a candidate identity in a set,
+distinct identities, additive value in a subset $G$, threshold $t$), the
+possible-world sum range is the pair of optimal assignment costs (min/max),
+computed exactly by Hungarian shortest augmenting paths in $O(n^3)$; interval
+relaxation (drop distinctness) gives a superset; decision $=1$ if $\min\ge t$,
+$=0$ if $\max<t$, else unresolved; under the contract every returned answer is
+correct (zero wrong verified on exhaustive permutations in dev and in the
+earlier independent replication).
+\end{proposition}
+\begin{proof}
+The distinct assignment is a permutation; extrema of a linear objective over
+permutations are assignment problems; Hungarian returns exact optima (primal
+witness plus dual certificate checked in code). Soundness w.r.t.\ truth: the
+real world is one of the worlds enumerated by the constraints, so it lies in
+the range.
+\end{proof}
+
+\section{Counterexamples (all executable/verified in code)}
+\begin{enumerate}
+\item paired-alphabet minimality: rectangular min 5 vs paired min 4 (test).
+\item naive triangle bound: unsound in general (multi-affine cross terms).
+\item adaptive evidence-dependent transition: fixed 0 vs adaptive 1.
+\item nested non-composable suffix vs state.
+\item lock+code (diminishing returns fails; additive utility invalid).
+\item same-decision probability/depth does not beat posterior probability for
+correctness prediction (earlier margin study).
+\end{enumerate}
+\end{document}

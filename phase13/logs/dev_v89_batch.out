@@ -1,4 +1,0 @@
-RUN mb-dev-genesis8-dev1 ledger=6.5562
-DONE mb-dev-genesis8-dev1 ledger=6.7575
-RUN mb-dev-genesis9-dev1 ledger=6.7575
-DONE mb-dev-genesis9-dev1 ledger=6.9933
